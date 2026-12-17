@@ -1,0 +1,151 @@
+{
+  "perfil_id": "B075",
+  "oferta_id": "BOf200",
+  "prediccion": {
+    "compatibilidad": "alta",
+    "probabilidades": {
+      "alta": 0.9602071733950713,
+      "baja": 7.278785095194382e-05,
+      "media": 0.039720038753976616
+    }
+  },
+  "advertencia": "Modelo experimental: etiquetas sintéticas basadas en reglas; probabilidades no calibradas, no probabilidad de contratación.",
+  "caracteristicas": {
+    "skills_obligatorias": 1.0,
+    "skills_deseables": 1.0,
+    "experiencia_candidato": 1,
+    "experiencia_requerida": 0,
+    "titulacion_compatible": 1,
+    "idiomas_compatibles": 1,
+    "ubicacion_compatible": 1,
+    "jornada_compatible": 1,
+    "modalidad_compatible": 1,
+    "salario_compatible": 1,
+    "requisitos_incumplidos": 0,
+    "requisitos_desconocidos": 0
+  },
+  "analisis": {
+    "cumplidas": [
+      "Hardware",
+      "ITIL",
+      "Office",
+      "Redes"
+    ],
+    "faltantes": [],
+    "fuentes": [
+      "perfil:B075:tecnica:06ecf408906c45be",
+      "oferta:BOf200:tecnica:895ba33199fb5027"
+    ]
+  },
+  "recomendaciones": [
+    "Revisar los requisitos y condiciones antes de decidir si presentar candidatura."
+  ],
+  "fuentes": [
+    "perfil:B075:formacion:346e2785d6e01c1f",
+    "perfil:B075:tecnica:06ecf408906c45be",
+    "perfil:B075:preferencias:c8c26c47f438afa0",
+    "oferta:BOf200:formacion:fa9496cbccfb3eaf",
+    "oferta:BOf200:tecnica:895ba33199fb5027",
+    "oferta:BOf200:condiciones:35c6c9fbf685dd6e"
+  ],
+  "evidencias": [
+    {
+      "id": "perfil:B075:formacion:346e2785d6e01c1f",
+      "owner": "B075",
+      "type": "perfil",
+      "section": "formacion",
+      "text": "{\"experiencia\": 1, \"ingles\": 2, \"titulacion\": null}",
+      "score": 0.6159925
+    },
+    {
+      "id": "perfil:B075:tecnica:06ecf408906c45be",
+      "owner": "B075",
+      "type": "perfil",
+      "section": "tecnica",
+      "text": "{\"area\": \"soporte\", \"skills\": [\"Active Directory\", \"Hardware\", \"ITIL\", \"Linux\", \"Office\", \"Redes\", \"Ticketing\", \"Windows\"]}",
+      "score": 0.5573101
+    },
+    {
+      "id": "perfil:B075:preferencias:c8c26c47f438afa0",
+      "owner": "B075",
+      "type": "perfil",
+      "section": "preferencias",
+      "text": "{\"ciudades\": [\"Barcelona\", \"Valencia\", \"Madrid\"], \"jornadas\": [\"parcial\"], \"modalidades\": [\"presencial\", \"remoto\", \"hibrido\"], \"salario_min\": 22000}",
+      "score": 0.5514002
+    },
+    {
+      "id": "oferta:BOf200:formacion:fa9496cbccfb3eaf",
+      "owner": "BOf200",
+      "type": "oferta",
+      "section": "formacion",
+      "text": "{\"experiencia\": 0, \"ingles\": 0, \"titulaciones\": []}",
+      "score": 0.63375646
+    },
+    {
+      "id": "oferta:BOf200:tecnica:895ba33199fb5027",
+      "owner": "BOf200",
+      "type": "oferta",
+      "section": "tecnica",
+      "text": "{\"area\": \"soporte\", \"deseables\": [\"Ticketing\", \"Linux\"], \"obligatorias\": [\"ITIL\", \"Office\", \"Redes\", \"Hardware\"], \"puesto\": \"Soporte junior\"}",
+      "score": 0.60322523
+    },
+    {
+      "id": "oferta:BOf200:condiciones:35c6c9fbf685dd6e",
+      "owner": "BOf200",
+      "type": "oferta",
+      "section": "condiciones",
+      "text": "{\"ciudad\": \"Barcelona\", \"jornada\": \"parcial\", \"modalidad\": \"remoto\", \"salario\": 24000}",
+      "score": 0.53323203
+    }
+  ],
+  "traza": [
+    {
+      "etapa": "rag",
+      "estado": "recuperado",
+      "fuentes": [
+        "perfil:B075:formacion:346e2785d6e01c1f",
+        "perfil:B075:tecnica:06ecf408906c45be",
+        "perfil:B075:preferencias:c8c26c47f438afa0",
+        "oferta:BOf200:formacion:fa9496cbccfb3eaf",
+        "oferta:BOf200:tecnica:895ba33199fb5027",
+        "oferta:BOf200:condiciones:35c6c9fbf685dd6e"
+      ]
+    },
+    {
+      "etapa": "analisis",
+      "estado": "validado",
+      "metodo": "python_determinista",
+      "resultado": {
+        "cumplidas": [
+          "Hardware",
+          "ITIL",
+          "Office",
+          "Redes"
+        ],
+        "faltantes": [],
+        "fuentes": [
+          "perfil:B075:tecnica:06ecf408906c45be",
+          "oferta:BOf200:tecnica:895ba33199fb5027"
+        ]
+      }
+    },
+    {
+      "etapa": "ml",
+      "estado": "predicho",
+      "resultado": {
+        "compatibilidad": "alta",
+        "probabilidades": {
+          "alta": 0.9602071733950713,
+          "baja": 7.278785095194382e-05,
+          "media": 0.039720038753976616
+        }
+      }
+    },
+    {
+      "etapa": "recomendacion",
+      "intento": 1,
+      "estado": "validado",
+      "respuesta": "{\"acciones\":[\"revisar\"],\"fuentes\":[\"E1\",\"E2\",\"E3\",\"E4\",\"E5\",\"E6\"]}"
+    }
+  ]
+}

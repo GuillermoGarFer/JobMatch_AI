@@ -1,0 +1,146 @@
+{
+  "perfil_id": "U0140baf7baa8",
+  "oferta_id": "BOf483",
+  "prediccion": {
+    "compatibilidad": "media",
+    "probabilidades": {
+      "alta": 0.05475998198704165,
+      "baja": 0.0005633765478140139,
+      "media": 0.9446766414651444
+    }
+  },
+  "advertencia": "Modelo experimental: etiquetas sintéticas basadas en reglas; probabilidades no calibradas, no probabilidad de contratación.",
+  "caracteristicas": {
+    "skills_obligatorias": 1.0,
+    "skills_deseables": 1.0,
+    "experiencia_candidato": 6,
+    "experiencia_requerida": 1,
+    "titulacion_compatible": 1,
+    "idiomas_compatibles": 1,
+    "ubicacion_compatible": 1,
+    "jornada_compatible": 1,
+    "modalidad_compatible": 1,
+    "salario_compatible": -1,
+    "requisitos_incumplidos": 0,
+    "requisitos_desconocidos": 0
+  },
+  "analisis": {
+    "cumplidas": [
+      "Linux"
+    ],
+    "faltantes": [],
+    "fuentes": [
+      "perfil:U0140baf7baa8:tecnica:9d520a3149d7ff03",
+      "oferta:BOf483:tecnica:b283928472a91c1f"
+    ]
+  },
+  "recomendaciones": [
+    "Confirmar salario.",
+    "Revisar los requisitos y condiciones antes de decidir si presentar candidatura."
+  ],
+  "fuentes": [
+    "perfil:U0140baf7baa8:formacion:6b6d168a9b3c86f6",
+    "perfil:U0140baf7baa8:tecnica:9d520a3149d7ff03",
+    "perfil:U0140baf7baa8:preferencias:33004fb2c5a4ac47",
+    "oferta:BOf483:formacion:288572e7501bf785",
+    "oferta:BOf483:tecnica:b283928472a91c1f",
+    "oferta:BOf483:condiciones:12693a637a688685"
+  ],
+  "evidencias": [
+    {
+      "id": "perfil:U0140baf7baa8:formacion:6b6d168a9b3c86f6",
+      "owner": "U0140baf7baa8",
+      "type": "perfil",
+      "section": "formacion",
+      "text": "{\"experiencia\": 6, \"ingles\": null, \"titulacion\": \"ASIR\"}",
+      "score": 0.5947551
+    },
+    {
+      "id": "perfil:U0140baf7baa8:tecnica:9d520a3149d7ff03",
+      "owner": "U0140baf7baa8",
+      "type": "perfil",
+      "section": "tecnica",
+      "text": "{\"area\": \"sistemas\", \"skills\": [\"Bash\", \"Active Directory\", \"Docker\", \"Firewall\", \"Hardware\", \"Linux\", \"Pandas\", \"Windows\", \"Ticketing\"]}",
+      "score": 0.57027286
+    },
+    {
+      "id": "perfil:U0140baf7baa8:preferencias:33004fb2c5a4ac47",
+      "owner": "U0140baf7baa8",
+      "type": "perfil",
+      "section": "preferencias",
+      "text": "{\"ciudades\": [\"Barcelona\", \"Madrid\", \"Valencia\"], \"jornadas\": [\"completa\", \"parcial\"], \"modalidades\": [\"presencial\", \"hibrido\", \"remoto\"], \"salario_min\": null}",
+      "score": 0.55209523
+    },
+    {
+      "id": "oferta:BOf483:formacion:288572e7501bf785",
+      "owner": "BOf483",
+      "type": "oferta",
+      "section": "formacion",
+      "text": "{\"experiencia\": 1, \"ingles\": 0, \"titulaciones\": []}",
+      "score": 0.63331234
+    },
+    {
+      "id": "oferta:BOf483:tecnica:b283928472a91c1f",
+      "owner": "BOf483",
+      "type": "oferta",
+      "section": "tecnica",
+      "text": "{\"area\": \"sistemas\", \"deseables\": [\"Windows\", \"Bash\"], \"obligatorias\": [\"Linux\"], \"puesto\": \"Sistemas junior\"}",
+      "score": 0.55873334
+    },
+    {
+      "id": "oferta:BOf483:condiciones:12693a637a688685",
+      "owner": "BOf483",
+      "type": "oferta",
+      "section": "condiciones",
+      "text": "{\"ciudad\": \"Barcelona\", \"jornada\": \"completa\", \"modalidad\": \"remoto\", \"salario\": 34000}",
+      "score": 0.55714846
+    }
+  ],
+  "traza": [
+    {
+      "etapa": "rag",
+      "estado": "recuperado",
+      "fuentes": [
+        "perfil:U0140baf7baa8:formacion:6b6d168a9b3c86f6",
+        "perfil:U0140baf7baa8:tecnica:9d520a3149d7ff03",
+        "perfil:U0140baf7baa8:preferencias:33004fb2c5a4ac47",
+        "oferta:BOf483:formacion:288572e7501bf785",
+        "oferta:BOf483:tecnica:b283928472a91c1f",
+        "oferta:BOf483:condiciones:12693a637a688685"
+      ]
+    },
+    {
+      "etapa": "analisis",
+      "estado": "validado",
+      "metodo": "python_determinista",
+      "resultado": {
+        "cumplidas": [
+          "Linux"
+        ],
+        "faltantes": [],
+        "fuentes": [
+          "perfil:U0140baf7baa8:tecnica:9d520a3149d7ff03",
+          "oferta:BOf483:tecnica:b283928472a91c1f"
+        ]
+      }
+    },
+    {
+      "etapa": "ml",
+      "estado": "predicho",
+      "resultado": {
+        "compatibilidad": "media",
+        "probabilidades": {
+          "alta": 0.05475998198704165,
+          "baja": 0.0005633765478140139,
+          "media": 0.9446766414651444
+        }
+      }
+    },
+    {
+      "etapa": "recomendacion",
+      "intento": 1,
+      "estado": "validado",
+      "respuesta": "{\"acciones\":[\"salario_compatible\",\"revisar\"],\"fuentes\":[\"E1\",\"E2\",\"E3\",\"E4\",\"E5\",\"E6\"]}"
+    }
+  ]
+}

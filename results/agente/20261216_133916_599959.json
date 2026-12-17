@@ -1,0 +1,145 @@
+{
+  "perfil_id": "B284",
+  "oferta_id": "BOf653",
+  "prediccion": {
+    "compatibilidad": "baja",
+    "probabilidades": {
+      "alta": 8.276964403663602e-16,
+      "baja": 0.9999999985913914,
+      "media": 1.4086076416138223e-09
+    }
+  },
+  "advertencia": "Modelo experimental: etiquetas sintéticas basadas en reglas; probabilidades no calibradas, no probabilidad de contratación.",
+  "caracteristicas": {
+    "skills_obligatorias": 0.0,
+    "skills_deseables": 0.0,
+    "experiencia_candidato": 0,
+    "experiencia_requerida": 0,
+    "titulacion_compatible": -1,
+    "idiomas_compatibles": 1,
+    "ubicacion_compatible": 0,
+    "jornada_compatible": 0,
+    "modalidad_compatible": 1,
+    "salario_compatible": 0,
+    "requisitos_incumplidos": 2,
+    "requisitos_desconocidos": 1
+  },
+  "analisis": {
+    "cumplidas": [],
+    "faltantes": [
+      "Linux",
+      "Hardware"
+    ],
+    "fuentes": [
+      "perfil:B284:tecnica:dad5ba32a02f17c7",
+      "oferta:BOf653:tecnica:898fb5d8360308bf"
+    ]
+  },
+  "recomendaciones": [
+    "Desarrollar o acreditar Hardware.",
+    "Desarrollar o acreditar Linux.",
+    "Valorar formación opcional en ITIL.",
+    "Valorar formación opcional en Redes.",
+    "Confirmar titulación.",
+    "Revisar incompatibilidad de ubicación.",
+    "Revisar incompatibilidad de jornada.",
+    "Revisar incompatibilidad de salario.",
+    "Revisar los requisitos y condiciones antes de decidir si presentar candidatura."
+  ],
+  "fuentes": [
+    "perfil:B284:formacion:49b14775d573917b",
+    "perfil:B284:tecnica:dad5ba32a02f17c7",
+    "perfil:B284:preferencias:25bed7d68f3407e8",
+    "oferta:BOf653:formacion:3cc069c2d9a2f5cf",
+    "oferta:BOf653:tecnica:898fb5d8360308bf",
+    "oferta:BOf653:condiciones:aa1baa2681a70dca"
+  ],
+  "evidencias": [
+    {
+      "id": "perfil:B284:formacion:49b14775d573917b",
+      "owner": "B284",
+      "type": "perfil",
+      "section": "formacion",
+      "text": "{\"experiencia\": 0, \"ingles\": 3, \"titulacion\": null}",
+      "score": 0.61576355
+    },
+    {
+      "id": "perfil:B284:tecnica:dad5ba32a02f17c7",
+      "owner": "B284",
+      "type": "perfil",
+      "section": "tecnica",
+      "text": "{\"area\": \"desarrollo\", \"skills\": [\"Docker\", \"Git\", \"Java\", \"Python\", \"REST\", \"Spring\"]}",
+      "score": 0.5622326
+    },
+    {
+      "id": "perfil:B284:preferencias:25bed7d68f3407e8",
+      "owner": "B284",
+      "type": "perfil",
+      "section": "preferencias",
+      "text": "{\"ciudades\": [\"Valencia\"], \"jornadas\": [\"parcial\"], \"modalidades\": [\"hibrido\", \"remoto\"], \"salario_min\": 34000}",
+      "score": 0.53675485
+    },
+    {
+      "id": "oferta:BOf653:formacion:3cc069c2d9a2f5cf",
+      "owner": "BOf653",
+      "type": "oferta",
+      "section": "formacion",
+      "text": "{\"experiencia\": 0, \"ingles\": 0, \"titulaciones\": [\"Grado\"]}",
+      "score": 0.6613341
+    },
+    {
+      "id": "oferta:BOf653:tecnica:898fb5d8360308bf",
+      "owner": "BOf653",
+      "type": "oferta",
+      "section": "tecnica",
+      "text": "{\"area\": \"soporte\", \"deseables\": [\"ITIL\", \"Redes\"], \"obligatorias\": [\"Linux\", \"Hardware\"], \"puesto\": \"Soporte junior\"}",
+      "score": 0.60750455
+    },
+    {
+      "id": "oferta:BOf653:condiciones:aa1baa2681a70dca",
+      "owner": "BOf653",
+      "type": "oferta",
+      "section": "condiciones",
+      "text": "{\"ciudad\": \"Barcelona\", \"jornada\": \"completa\", \"modalidad\": \"hibrido\", \"salario\": 24000}",
+      "score": 0.5544927
+    }
+  ],
+  "traza": [
+    {
+      "etapa": "rag",
+      "estado": "recuperado",
+      "fuentes": [
+        "perfil:B284:formacion:49b14775d573917b",
+        "perfil:B284:tecnica:dad5ba32a02f17c7",
+        "perfil:B284:preferencias:25bed7d68f3407e8",
+        "oferta:BOf653:formacion:3cc069c2d9a2f5cf",
+        "oferta:BOf653:tecnica:898fb5d8360308bf",
+        "oferta:BOf653:condiciones:aa1baa2681a70dca"
+      ]
+    },
+    {
+      "etapa": "analisis",
+      "intento": 1,
+      "estado": "validado",
+      "respuesta": "{\"cumplidas\":[],\"faltantes\":[\"Linux\",\"Hardware\"],\"fuentes\":[\"E2\",\"E5\"]}"
+    },
+    {
+      "etapa": "ml",
+      "estado": "predicho",
+      "resultado": {
+        "compatibilidad": "baja",
+        "probabilidades": {
+          "alta": 8.276964403663602e-16,
+          "baja": 0.9999999985913914,
+          "media": 1.4086076416138223e-09
+        }
+      }
+    },
+    {
+      "etapa": "recomendacion",
+      "intento": 1,
+      "estado": "validado",
+      "respuesta": "{\"acciones\":[\"skill:Hardware\",\"skill:Linux\",\"deseable:ITIL\",\"deseable:Redes\",\"titulacion_compatible\",\"ubicacion_compatible\",\"jornada_compatible\",\"salario_compatible\",\"revisar\"],\"fuentes\":[\"E1\",\"E2\",\"E3\",\"E4\",\"E5\",\"E6\"]}"
+    }
+  ]
+}

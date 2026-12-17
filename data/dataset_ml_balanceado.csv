@@ -1,0 +1,901 @@
+perfil_id,oferta_id,skills_obligatorias,skills_deseables,experiencia_candidato,experiencia_requerida,titulacion_compatible,idiomas_compatibles,ubicacion_compatible,jornada_compatible,modalidad_compatible,salario_compatible,requisitos_incumplidos,requisitos_desconocidos,compatibilidad,justificacion
+B075,BOf280,1.0,0.5,1,3,1,1,1,1,1,-1,1,0,media,Tiene 1 años frente a 3 solicitados; Falta confirmar la compatibilidad salarial.
+B265,BOf535,1.0,0.5,7,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Wireshark.
+B326,BOf673,1.0,1.0,5,5,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B331,BOf656,0.75,0.5,7,1,1,1,1,1,1,-1,1,0,media,No acredita Hardware; Falta confirmar la compatibilidad salarial.
+B132,BOf348,0.5,0.0,7,0,1,1,1,0,1,-1,2,0,baja,"No acredita IAM, Python; La jornada completa no figura entre las aceptadas; Falta confirmar la compatibilidad salarial."
+B106,BOf263,0.5,0.0,7,2,1,1,1,1,1,1,1,0,media,No acredita AWS.
+B308,BOf607,0.5,1.0,5,2,1,1,1,1,1,1,1,0,media,No acredita Python.
+B353,BOf613,0.0,0.0,2,6,1,1,1,1,1,1,4,0,baja,"No acredita Pandas, Power BI, Spark; Tiene 2 años frente a 6 solicitados."
+B032,BOf034,1.0,1.0,5,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B176,BOf300,1.0,0.0,5,0,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B169,BOf315,0.75,0.5,5,0,-1,1,1,1,1,-1,1,1,media,No acredita Linux; No consta la titulación; Falta confirmar la compatibilidad salarial.
+B063,BOf285,0.0,0.0,2,0,0,1,1,1,1,-1,5,0,baja,"No acredita AWS, Bash, Kubernetes, Redes; La titulación no figura entre las admitidas; Falta confirmar la compatibilidad salarial."
+B134,BOf220,1.0,1.0,3,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B078,BOf137,0.0,0.0,7,2,1,-1,1,1,0,-1,4,1,baja,"No acredita ETL, Excel, Pandas, Spark; La modalidad remoto no figura entre las aceptadas; No consta el nivel de inglés; Falta confirmar la compatibilidad salarial."
+B246,BOf558,0.5,0.5,2,0,-1,-1,1,1,1,-1,1,2,media,No acredita IAM; No consta la titulación; No consta el nivel de inglés; Falta confirmar la compatibilidad salarial.
+B112,BOf251,1.0,1.0,7,2,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B071,BOf131,1.0,1.0,3,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B008,BOf136,1.0,0.5,7,6,1,-1,1,1,1,-1,0,1,media,No consta el nivel de inglés; Falta confirmar la compatibilidad salarial.
+B132,BOf249,1.0,1.0,7,5,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B123,BOf276,1.0,1.0,5,2,1,0,1,1,1,1,1,0,media,El nivel de inglés es inferior al solicitado.
+B176,BOf354,1.0,0.5,5,6,-1,1,1,1,1,1,1,1,media,Tiene 5 años frente a 6 solicitados; No consta la titulación.
+B030,BOf065,1.0,0.5,1,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Docker.
+B347,BOf684,0.5,0.5,5,6,1,-1,1,1,1,1,2,1,media,No acredita Docker; Tiene 5 años frente a 6 solicitados; No consta el nivel de inglés.
+B240,BOf492,0.0,0.5,7,6,0,0,1,0,1,-1,3,0,baja,No acredita Docker; La titulación no figura entre las admitidas; La jornada completa no figura entre las aceptadas; El nivel de inglés es inferior al solicitado; Falta confirmar la compatibilidad salarial.
+B033,BOf177,0.0,0.0,3,0,1,1,0,1,0,1,1,0,baja,No acredita Linux; La ciudad Valencia no figura entre las aceptadas; La modalidad presencial no figura entre las aceptadas.
+B370,BOf702,0.0,0.5,5,5,-1,1,1,0,0,-1,2,1,baja,"No acredita Docker, Kubernetes; La jornada parcial no figura entre las aceptadas; La modalidad remoto no figura entre las aceptadas; No consta la titulación; Falta confirmar la compatibilidad salarial."
+B133,BOf028,0.0,0.0,5,6,-1,1,1,0,0,-1,3,1,baja,"No acredita Git, Spring; La jornada completa no figura entre las aceptadas; La modalidad hibrido no figura entre las aceptadas; Tiene 5 años frente a 6 solicitados; No consta la titulación; Falta confirmar la compatibilidad salarial."
+B322,BOf712,0.0,0.0,7,2,0,1,1,1,1,1,2,0,baja,No acredita Bash; La titulación no figura entre las admitidas.
+B032,BOf270,0.5,0.0,5,5,1,1,1,1,1,1,1,0,media,No acredita Ansible.
+B032,BOf010,1.0,1.0,5,5,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B029,BOf221,0.0,0.0,5,5,1,1,1,0,0,1,2,0,baja,"No acredita Redes, Windows; La jornada parcial no figura entre las aceptadas; La modalidad hibrido no figura entre las aceptadas."
+B154,BOf310,1.0,1.0,3,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B071,BOf119,1.0,1.0,3,0,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B362,BOf688,0.5,0.5,7,2,0,1,1,1,1,-1,2,0,baja,La titulación no figura entre las admitidas; No acredita Ansible; Falta confirmar la compatibilidad salarial.
+B322,BOf661,1.0,1.0,7,6,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B320,BOf590,0.0,0.0,2,1,1,0,1,1,1,1,5,0,baja,"No acredita Git, Java, Python, Spring; El nivel de inglés es inferior al solicitado."
+B106,BOf182,1.0,1.0,7,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B199,BOf546,1.0,0.0,5,5,-1,1,1,1,1,-1,0,1,media,No consta la titulación; Falta confirmar la compatibilidad salarial.
+B161,BOf033,0.5,0.0,1,3,-1,1,1,1,1,1,2,1,media,No acredita Spring; Tiene 1 años frente a 3 solicitados; No consta la titulación.
+B050,BOf137,0.75,1.0,2,2,1,1,1,1,1,-1,1,0,media,No acredita Spark; Falta confirmar la compatibilidad salarial.
+B049,BOf027,0.25,0.0,1,5,1,1,0,1,1,-1,4,0,baja,"No acredita Java, JavaScript, Spring; Tiene 1 años frente a 5 solicitados; La ciudad Barcelona no figura entre las aceptadas; Falta confirmar la compatibilidad salarial."
+B071,BOf041,1.0,0.0,3,3,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Docker, REST."
+B050,BOf026,0.6667,0.0,2,2,-1,1,1,1,1,1,1,1,media,No acredita Docker; No consta la titulación.
+B173,BOf316,1.0,0.5,7,6,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables IAM.
+B159,BOf257,0.5,0.0,2,1,1,-1,1,1,1,1,1,1,media,No acredita Windows; No consta el nivel de inglés.
+B164,BOf302,0.5,1.0,1,3,0,-1,1,0,0,1,3,1,baja,La titulación no figura entre las admitidas; La jornada completa no figura entre las aceptadas; La modalidad remoto no figura entre las aceptadas; No acredita Linux; Tiene 1 años frente a 3 solicitados; No consta el nivel de inglés.
+B171,BOf342,0.6667,1.0,2,1,1,1,1,1,1,-1,1,0,media,No acredita Respuesta incidentes; Falta confirmar la compatibilidad salarial.
+B212,BOf410,1.0,1.0,7,6,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B083,BOf257,1.0,0.0,7,1,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Ansible, Bash."
+B302,BOf633,1.0,0.5,0,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables ETL.
+B156,BOf256,0.5,0.0,5,6,-1,1,1,1,1,1,2,1,media,No acredita Docker; Tiene 5 años frente a 6 solicitados; No consta la titulación.
+B171,BOf280,1.0,0.0,2,3,1,1,1,1,1,-1,1,0,media,Tiene 2 años frente a 3 solicitados; Falta confirmar la compatibilidad salarial.
+B102,BOf182,0.75,0.5,1,0,1,1,1,1,1,1,1,0,media,No acredita Linux.
+B212,BOf372,0.5,0.0,7,0,-1,1,1,1,1,1,1,1,media,No acredita Docker; No consta la titulación.
+B353,BOf695,1.0,0.5,2,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Kubernetes.
+B308,BOf632,1.0,1.0,5,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B026,BOf249,0.0,0.5,0,5,1,1,1,1,1,1,4,0,baja,"No acredita AWS, Kubernetes, Windows; Tiene 0 años frente a 5 solicitados."
+B198,BOf502,0.0,0.0,0,5,1,1,0,1,0,-1,5,0,baja,"No acredita AWS, Ansible, Kubernetes, Windows; Tiene 0 años frente a 5 solicitados; La ciudad Valencia no figura entre las aceptadas; La modalidad hibrido no figura entre las aceptadas; Falta confirmar la compatibilidad salarial."
+B239,BOf467,1.0,0.0,5,1,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Linux, Ticketing."
+B201,BOf535,1.0,0.0,0,3,1,1,1,1,0,-1,1,0,baja,Tiene 0 años frente a 3 solicitados; La modalidad presencial no figura entre las aceptadas; Falta confirmar la compatibilidad salarial.
+B131,BOf031,0.0,0.0,5,2,0,1,0,1,1,1,2,0,baja,No acredita REST; La titulación no figura entre las admitidas; La ciudad Barcelona no figura entre las aceptadas.
+B026,BOf008,0.6667,1.0,0,2,1,1,1,1,1,-1,2,0,media,No acredita SQL; Tiene 0 años frente a 2 solicitados; Falta confirmar la compatibilidad salarial.
+B023,BOf005,1.0,1.0,2,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B169,BOf333,1.0,0.5,5,5,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Linux.
+B294,BOf597,1.0,0.5,7,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables SQL.
+B165,BOf297,1.0,0.0,0,0,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B263,BOf447,1.0,0.0,1,0,1,1,0,0,1,1,0,0,baja,La ciudad Valencia no figura entre las aceptadas; La jornada parcial no figura entre las aceptadas.
+B183,BOf433,0.5,0.0,3,2,1,1,1,1,1,1,1,0,media,No acredita Spark.
+B121,BOf243,1.0,1.0,1,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B186,BOf393,1.0,1.0,1,2,1,1,1,1,1,-1,1,0,media,Tiene 1 años frente a 2 solicitados; Falta confirmar la compatibilidad salarial.
+B238,BOf441,1.0,1.0,5,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B017,BOf074,0.25,0.0,0,1,1,1,1,1,1,0,4,0,baja,"No acredita ETL, Excel, Pandas; El salario de 28000 euros es inferior al mínimo de 34000; Tiene 0 años frente a 1 solicitados."
+B031,BOf281,0.0,0.0,1,1,1,1,1,1,0,0,4,0,baja,"No acredita AWS, Docker, Kubernetes, Linux; La modalidad remoto no figura entre las aceptadas; El salario de 28000 euros es inferior al mínimo de 34000."
+B049,BOf127,1.0,1.0,1,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B032,BOf014,1.0,1.0,5,5,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B118,BOf220,1.0,0.5,7,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Bash.
+B212,BOf373,0.6667,0.5,7,2,-1,1,1,1,1,1,1,1,media,No acredita JavaScript; No consta la titulación.
+B342,BOf645,0.0,0.0,7,2,-1,1,1,0,0,1,2,1,baja,"No acredita Office, Ticketing; La jornada parcial no figura entre las aceptadas; La modalidad hibrido no figura entre las aceptadas; No consta la titulación."
+B165,BOf241,0.0,0.0,0,2,0,1,1,1,1,-1,4,0,baja,"No acredita Kubernetes, Windows; La titulación no figura entre las admitidas; Tiene 0 años frente a 2 solicitados; Falta confirmar la compatibilidad salarial."
+B330,BOf647,1.0,0.5,5,1,-1,1,1,1,1,1,0,1,media,No consta la titulación.
+B325,BOf704,1.0,0.0,5,0,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Bash, Kubernetes."
+B044,BOf087,1.0,1.0,1,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B175,BOf327,1.0,1.0,7,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B076,BOf318,0.0,0.0,0,0,1,1,1,1,0,-1,1,0,baja,No acredita IAM; La modalidad remoto no figura entre las aceptadas; Falta confirmar la compatibilidad salarial.
+B240,BOf463,1.0,0.0,7,0,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Redes, Windows."
+B113,BOf162,1.0,0.5,1,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Office.
+B354,BOf598,1.0,0.0,3,1,1,-1,1,1,1,1,0,1,media,No consta el nivel de inglés.
+B051,BOf125,1.0,1.0,0,2,1,1,1,0,1,1,1,0,baja,La jornada parcial no figura entre las aceptadas; Tiene 0 años frente a 2 solicitados.
+B156,BOf318,1.0,1.0,5,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B234,BOf519,0.75,0.0,0,0,1,0,1,1,1,1,2,0,media,No acredita Bash; El nivel de inglés es inferior al solicitado.
+B138,BOf027,0.0,0.0,2,5,1,-1,1,1,1,-1,5,1,baja,"No acredita Java, JavaScript, Python, Spring; Tiene 2 años frente a 5 solicitados; No consta el nivel de inglés; Falta confirmar la compatibilidad salarial."
+B077,BOf162,1.0,1.0,7,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B243,BOf466,0.5,0.0,7,2,-1,1,1,1,1,1,1,1,media,No acredita Active Directory; No consta la titulación.
+B348,BOf697,0.6667,1.0,1,1,1,1,1,1,1,1,1,0,media,No acredita Redes.
+B242,BOf483,1.0,1.0,7,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B032,BOf016,1.0,1.0,5,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B212,BOf430,1.0,1.0,7,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B126,BOf232,1.0,0.5,3,3,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B051,BOf104,1.0,1.0,0,1,1,-1,1,0,1,1,1,1,baja,La jornada parcial no figura entre las aceptadas; Tiene 0 años frente a 1 solicitados; No consta el nivel de inglés.
+B075,BOf188,1.0,1.0,1,3,-1,1,1,1,1,1,1,1,media,Tiene 1 años frente a 3 solicitados; No consta la titulación.
+B142,BOf050,0.5,0.0,1,3,1,1,1,1,1,-1,2,0,media,No acredita Python; Tiene 1 años frente a 3 solicitados; Falta confirmar la compatibilidad salarial.
+B109,BOf332,0.5,0.0,3,0,1,-1,1,1,1,-1,1,1,media,No acredita SIEM; No consta el nivel de inglés; Falta confirmar la compatibilidad salarial.
+B223,BOf523,0.5,0.0,0,0,1,1,1,1,0,-1,1,0,baja,La modalidad hibrido no figura entre las aceptadas; No acredita Linux; Falta confirmar la compatibilidad salarial.
+B212,BOf427,1.0,1.0,7,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B074,BOf162,1.0,0.5,7,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Office.
+B016,BOf290,0.25,0.0,1,2,0,1,1,1,1,-1,5,0,baja,"No acredita Linux, Redes, Respuesta incidentes; La titulación no figura entre las admitidas; Tiene 1 años frente a 2 solicitados; Falta confirmar la compatibilidad salarial."
+B309,BOf662,0.0,0.0,3,2,1,1,1,1,1,1,3,0,baja,"No acredita Hardware, Redes, Windows."
+B256,BOf515,0.6667,0.5,0,1,1,1,0,1,1,-1,2,0,baja,La ciudad Barcelona no figura entre las aceptadas; No acredita Bash; Tiene 0 años frente a 1 solicitados; Falta confirmar la compatibilidad salarial.
+B026,BOf054,1.0,1.0,0,2,1,1,1,1,1,1,1,0,media,Tiene 0 años frente a 2 solicitados.
+B277,BOf536,1.0,0.5,5,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables SIEM.
+B009,BOf016,1.0,1.0,1,3,1,1,1,1,1,1,1,0,media,Tiene 1 años frente a 3 solicitados.
+B100,BOf180,1.0,1.0,3,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B347,BOf655,1.0,0.0,5,5,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables ITIL, Office."
+B039,BOf047,0.5,0.5,5,1,1,1,1,0,1,0,2,0,baja,"No acredita JavaScript, REST; La jornada parcial no figura entre las aceptadas; El salario de 28000 euros es inferior al mínimo de 34000."
+B052,BOf111,1.0,1.0,7,5,1,1,0,1,0,-1,0,0,baja,La ciudad Valencia no figura entre las aceptadas; La modalidad presencial no figura entre las aceptadas; Falta confirmar la compatibilidad salarial.
+B173,BOf206,0.5,0.5,7,6,1,0,1,1,1,1,2,0,media,No acredita Hardware; El nivel de inglés es inferior al solicitado.
+B056,BOf179,0.0,0.0,7,0,1,1,1,0,1,-1,3,0,baja,"No acredita Active Directory, Linux, Office; La jornada parcial no figura entre las aceptadas; Falta confirmar la compatibilidad salarial."
+B289,BOf577,1.0,1.0,0,3,1,1,1,0,1,1,1,0,baja,Tiene 0 años frente a 3 solicitados; La jornada completa no figura entre las aceptadas.
+B071,BOf091,1.0,1.0,3,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B124,BOf351,1.0,0.0,5,0,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B059,BOf082,1.0,1.0,7,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B287,BOf588,0.6667,0.5,7,2,1,-1,1,1,1,-1,1,1,media,No acredita Docker; No consta el nivel de inglés; Falta confirmar la compatibilidad salarial.
+B141,BOf232,1.0,0.5,5,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Docker.
+B375,BOf724,1.0,1.0,5,2,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B074,BOf216,0.6667,0.5,7,6,1,1,1,1,1,1,1,0,media,No acredita ITIL.
+B374,BOf746,1.0,1.0,0,0,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B142,BOf323,0.5,0.5,1,0,1,1,1,1,1,1,1,0,media,No acredita Respuesta incidentes.
+B016,BOf038,0.6667,1.0,1,2,1,1,1,1,1,-1,2,0,media,No acredita Spring; Tiene 1 años frente a 2 solicitados; Falta confirmar la compatibilidad salarial.
+B023,BOf065,1.0,1.0,2,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B249,BOf490,0.6667,1.0,7,1,1,1,1,1,1,-1,1,0,media,No acredita Redes; Falta confirmar la compatibilidad salarial.
+B151,BOf194,0.0,0.0,2,3,0,1,1,1,1,-1,6,0,baja,"No acredita Active Directory, Hardware, Linux, Redes; La titulación no figura entre las admitidas; Tiene 2 años frente a 3 solicitados; Falta confirmar la compatibilidad salarial."
+B051,BOf180,0.0,0.0,0,1,1,1,1,0,1,1,5,0,baja,"No acredita Active Directory, Hardware, Redes, Windows; La jornada parcial no figura entre las aceptadas; Tiene 0 años frente a 1 solicitados."
+B032,BOf026,1.0,1.0,5,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B083,BOf191,1.0,1.0,7,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B019,BOf126,0.25,0.5,1,6,1,1,1,1,1,-1,4,0,baja,"No acredita Excel, Power BI, Spark; Tiene 1 años frente a 6 solicitados; Falta confirmar la compatibilidad salarial."
+B320,BOf610,0.5,1.0,2,2,0,0,1,1,1,1,3,0,baja,La titulación no figura entre las admitidas; No acredita SQL; El nivel de inglés es inferior al solicitado.
+B256,BOf456,0.3333,0.5,0,6,0,1,0,1,0,-1,4,0,baja,"No acredita Active Directory, Ticketing; Tiene 0 años frente a 6 solicitados; La titulación no figura entre las admitidas; La ciudad Barcelona no figura entre las aceptadas; La modalidad hibrido no figura entre las aceptadas; Falta confirmar la compatibilidad salarial."
+B100,BOf152,1.0,1.0,3,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B106,BOf349,1.0,0.0,7,2,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B295,BOf610,0.5,0.0,3,2,-1,1,1,1,1,1,1,1,media,No acredita Pandas; No consta la titulación.
+B202,BOf408,1.0,1.0,0,2,1,1,1,1,1,1,1,0,media,Tiene 0 años frente a 2 solicitados.
+B364,BOf728,0.5,1.0,2,6,0,1,1,1,1,1,3,0,baja,No acredita Python; Tiene 2 años frente a 6 solicitados; La titulación no figura entre las admitidas.
+B116,BOf179,0.0,0.0,7,0,0,1,1,1,1,-1,4,0,baja,"No acredita Active Directory, Linux, Office; La titulación no figura entre las admitidas; Falta confirmar la compatibilidad salarial."
+B064,BOf079,0.5,0.5,0,1,1,1,1,1,1,1,2,0,media,No acredita Python; Tiene 0 años frente a 1 solicitados.
+B263,BOf544,1.0,0.5,1,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables SIEM.
+B175,BOf197,0.0,0.0,7,6,1,1,0,1,1,-1,2,0,baja,"No acredita Ticketing, Windows; La ciudad Madrid no figura entre las aceptadas; Falta confirmar la compatibilidad salarial."
+B079,BOf162,1.0,1.0,1,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B188,BOf378,0.5,0.0,5,5,1,1,1,1,1,-1,1,0,media,No acredita Git; Falta confirmar la compatibilidad salarial.
+B071,BOf274,0.0,0.0,3,5,1,1,1,1,1,1,3,0,baja,"No acredita AWS, Redes; Tiene 3 años frente a 5 solicitados."
+B134,BOf340,0.5,0.0,3,3,1,1,1,1,1,1,1,0,media,No acredita Respuesta incidentes.
+B332,BOf677,1.0,0.0,0,0,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Hardware, Office."
+B034,BOf283,0.5,0.0,7,6,1,-1,1,1,1,1,1,1,media,No acredita Ansible; No consta el nivel de inglés.
+B156,BOf326,1.0,1.0,5,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B026,BOf047,1.0,0.5,0,1,1,1,1,1,1,1,1,0,media,Tiene 0 años frente a 1 solicitados.
+B106,BOf147,1.0,1.0,7,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B037,BOf019,1.0,0.5,1,0,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B063,BOf033,0.5,0.5,2,3,1,1,1,1,1,-1,2,0,media,No acredita Spring; Tiene 2 años frente a 3 solicitados; Falta confirmar la compatibilidad salarial.
+B327,BOf704,1.0,0.0,2,0,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Bash, Kubernetes."
+B063,BOf080,1.0,1.0,2,1,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B123,BOf238,1.0,1.0,5,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B173,BOf325,1.0,0.0,7,3,1,0,1,1,1,1,1,0,media,El nivel de inglés es inferior al solicitado.
+B229,BOf460,0.6667,0.0,5,1,1,1,1,1,1,1,1,0,media,No acredita Hardware.
+B193,BOf434,0.5,0.0,0,1,1,1,1,1,1,1,2,0,media,No acredita Spark; Tiene 0 años frente a 1 solicitados.
+B233,BOf426,0.0,0.0,3,5,1,1,0,1,1,-1,2,0,baja,No acredita Python; La ciudad Barcelona no figura entre las aceptadas; Tiene 3 años frente a 5 solicitados; Falta confirmar la compatibilidad salarial.
+B111,BOf286,1.0,0.5,7,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Docker.
+B026,BOf229,0.0,0.5,0,0,1,1,1,0,1,0,2,0,baja,"No acredita Bash, Linux; La jornada completa no figura entre las aceptadas; El salario de 24000 euros es inferior al mínimo de 28000."
+B063,BOf339,0.25,0.0,2,6,0,1,1,0,1,-1,5,0,baja,"No acredita IAM, Linux, Redes; Tiene 2 años frente a 6 solicitados; La titulación no figura entre las admitidas; La jornada parcial no figura entre las aceptadas; Falta confirmar la compatibilidad salarial."
+B008,BOf042,0.6667,1.0,7,3,-1,1,1,1,1,1,1,1,media,No acredita Python; No consta la titulación.
+B235,BOf476,0.6667,1.0,7,2,1,1,1,1,1,1,1,0,media,No acredita Windows.
+B245,BOf385,0.0,0.0,5,3,1,1,0,1,1,1,4,0,baja,"No acredita Git, REST, SQL, Spring; La ciudad Valencia no figura entre las aceptadas."
+B233,BOf460,0.6667,1.0,3,1,1,1,1,1,1,1,1,0,media,No acredita Office.
+B059,BOf288,0.0,0.0,7,6,1,1,0,1,0,1,2,0,baja,"No acredita Kubernetes, Windows; La ciudad Barcelona no figura entre las aceptadas; La modalidad hibrido no figura entre las aceptadas."
+B070,BOf074,1.0,1.0,7,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B056,BOf117,0.6667,0.5,7,0,1,1,1,1,1,1,1,0,media,No acredita Excel.
+B297,BOf563,1.0,0.5,7,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Python.
+B093,BOf165,0.5,1.0,0,1,1,1,1,1,1,-1,2,0,media,No acredita Active Directory; Tiene 0 años frente a 1 solicitados; Falta confirmar la compatibilidad salarial.
+B327,BOf660,1.0,1.0,2,3,1,0,1,1,1,-1,2,0,media,Tiene 2 años frente a 3 solicitados; El nivel de inglés es inferior al solicitado; Falta confirmar la compatibilidad salarial.
+B231,BOf407,0.0,0.0,1,2,1,1,1,1,1,0,3,0,baja,"No acredita ETL, Power BI; El salario de 32000 euros es inferior al mínimo de 34000; Tiene 1 años frente a 2 solicitados."
+B078,BOf196,0.5,0.5,7,0,1,-1,1,1,1,-1,1,1,media,No acredita ITIL; No consta el nivel de inglés; Falta confirmar la compatibilidad salarial.
+B250,BOf517,1.0,1.0,7,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B273,BOf372,0.5,0.0,2,0,1,1,1,1,1,-1,1,0,media,No acredita Docker; Falta confirmar la compatibilidad salarial.
+B116,BOf248,1.0,0.0,7,6,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables AWS, Windows."
+B166,BOf266,0.25,0.0,5,2,1,1,1,1,0,-1,3,0,baja,"No acredita AWS, Bash, Kubernetes; La modalidad remoto no figura entre las aceptadas; Falta confirmar la compatibilidad salarial."
+B038,BOf053,0.6667,0.5,3,1,1,1,1,1,1,-1,1,0,media,No acredita Docker; Falta confirmar la compatibilidad salarial.
+B279,BOf483,1.0,0.0,1,1,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Bash, Windows."
+B130,BOf156,0.0,0.0,3,5,-1,1,0,0,0,-1,5,1,baja,"No acredita Active Directory, Hardware, Office, Ticketing; La ciudad Barcelona no figura entre las aceptadas; La jornada completa no figura entre las aceptadas; La modalidad presencial no figura entre las aceptadas; Tiene 3 años frente a 5 solicitados; No consta la titulación; Falta confirmar la compatibilidad salarial."
+B148,BOf351,1.0,0.5,7,0,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B190,BOf482,0.0,0.5,2,0,1,1,0,1,0,-1,4,0,baja,"No acredita Ansible, Kubernetes, Linux, Windows; La ciudad Madrid no figura entre las aceptadas; La modalidad presencial no figura entre las aceptadas; Falta confirmar la compatibilidad salarial."
+B353,BOf670,1.0,0.0,2,2,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Active Directory, Ticketing."
+B263,BOf483,1.0,0.0,1,1,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Bash, Windows."
+B018,BOf262,0.5,0.0,5,0,-1,1,1,1,1,-1,1,1,media,No acredita Ansible; No consta la titulación; Falta confirmar la compatibilidad salarial.
+B320,BOf705,0.0,0.0,2,6,1,1,0,1,1,-1,2,0,baja,No acredita Redes; Tiene 2 años frente a 6 solicitados; La ciudad Valencia no figura entre las aceptadas; Falta confirmar la compatibilidad salarial.
+B274,BOf464,0.25,0.5,1,0,1,1,1,1,1,1,3,0,baja,"No acredita Hardware, Office, Ticketing."
+B074,BOf257,1.0,0.0,7,1,1,0,1,1,1,1,1,0,media,El nivel de inglés es inferior al solicitado.
+B171,BOf297,1.0,0.0,2,0,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B324,BOf688,0.0,0.5,7,2,0,-1,1,1,1,-1,3,1,baja,"No acredita Ansible, Redes; La titulación no figura entre las admitidas; No consta el nivel de inglés; Falta confirmar la compatibilidad salarial."
+B048,BOf300,0.3333,0.0,0,0,1,1,1,1,0,-1,2,0,baja,"No acredita IAM, SIEM; La modalidad presencial no figura entre las aceptadas; Falta confirmar la compatibilidad salarial."
+B375,BOf723,1.0,1.0,5,0,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B057,BOf088,0.5,1.0,0,2,-1,1,1,1,1,1,2,1,media,No acredita SQL; Tiene 0 años frente a 2 solicitados; No consta la titulación.
+B135,BOf360,1.0,0.0,3,5,1,-1,1,1,1,1,1,1,media,Tiene 3 años frente a 5 solicitados; No consta el nivel de inglés.
+B019,BOf093,1.0,0.5,1,0,-1,-1,1,1,1,-1,0,2,media,No consta la titulación; No consta el nivel de inglés; Falta confirmar la compatibilidad salarial.
+B303,BOf632,1.0,0.5,5,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables SQL.
+B109,BOf336,0.25,0.0,3,3,1,1,1,1,1,1,3,0,baja,"No acredita Python, Respuesta incidentes, SIEM."
+B227,BOf556,0.5,0.0,1,0,1,1,1,1,1,1,1,0,media,No acredita Wireshark.
+B056,BOf328,0.0,0.0,7,6,1,1,1,0,1,-1,2,0,baja,"No acredita Linux, SIEM; La jornada parcial no figura entre las aceptadas; Falta confirmar la compatibilidad salarial."
+B183,BOf548,0.5,0.0,3,1,1,1,1,1,1,1,1,0,media,No acredita Linux.
+B032,BOf047,1.0,1.0,5,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B090,BOf005,0.0,0.0,2,1,1,1,0,0,1,1,1,0,baja,No acredita SQL; La ciudad Valencia no figura entre las aceptadas; La jornada completa no figura entre las aceptadas.
+B074,BOf340,0.0,0.0,7,3,1,1,1,1,0,1,2,0,baja,"No acredita Redes, Respuesta incidentes; La modalidad remoto no figura entre las aceptadas."
+B347,BOf715,0.5,0.5,5,3,1,1,1,1,1,-1,1,0,media,No acredita Docker; Falta confirmar la compatibilidad salarial.
+B249,BOf459,0.3333,0.5,7,1,1,1,1,1,1,0,2,0,baja,"No acredita ITIL, Office; El salario de 28000 euros es inferior al mínimo de 34000."
+B046,BOf082,1.0,1.0,1,0,1,-1,1,1,1,1,0,1,media,No consta el nivel de inglés.
+B358,BOf619,0.0,0.0,1,1,1,1,1,1,0,-1,4,0,baja,"No acredita Pandas, Power BI, Python, SQL; La modalidad remoto no figura entre las aceptadas; Falta confirmar la compatibilidad salarial."
+B255,BOf558,0.5,0.5,1,0,1,0,1,1,1,-1,2,0,media,No acredita IAM; El nivel de inglés es inferior al solicitado; Falta confirmar la compatibilidad salarial.
+B252,BOf483,1.0,1.0,3,1,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B142,BOf158,0.75,0.0,1,3,0,1,1,1,1,-1,3,0,baja,La titulación no figura entre las admitidas; No acredita Ticketing; Tiene 1 años frente a 3 solicitados; Falta confirmar la compatibilidad salarial.
+B264,BOf544,1.0,0.5,5,0,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B135,BOf294,0.25,0.0,3,6,1,-1,1,1,1,1,4,1,baja,"No acredita IAM, Python, Redes; Tiene 3 años frente a 6 solicitados; No consta el nivel de inglés."
+B332,BOf647,0.5,0.5,0,1,-1,1,1,1,1,1,2,1,media,No acredita Hardware; Tiene 0 años frente a 1 solicitados; No consta la titulación.
+B106,BOf257,1.0,0.0,7,1,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Ansible, Bash."
+B037,BOf025,0.5,0.0,1,0,1,1,1,1,1,-1,1,0,media,No acredita Docker; Falta confirmar la compatibilidad salarial.
+B114,BOf286,1.0,1.0,3,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B205,BOf406,0.0,1.0,5,2,1,1,1,1,1,-1,1,0,baja,No acredita Pandas; Falta confirmar la compatibilidad salarial.
+B262,BOf554,1.0,1.0,0,1,1,-1,1,1,1,-1,1,1,media,Tiene 0 años frente a 1 solicitados; No consta el nivel de inglés; Falta confirmar la compatibilidad salarial.
+B042,BOf005,1.0,0.5,7,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables JavaScript.
+B222,BOf533,0.3333,0.0,1,5,1,1,1,1,0,-1,3,0,baja,"No acredita IAM, Python; Tiene 1 años frente a 5 solicitados; La modalidad remoto no figura entre las aceptadas; Falta confirmar la compatibilidad salarial."
+B035,BOf034,1.0,1.0,0,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B122,BOf042,0.3333,0.0,1,3,-1,1,0,1,0,1,3,1,baja,"No acredita Python, REST; La ciudad Valencia no figura entre las aceptadas; La modalidad presencial no figura entre las aceptadas; Tiene 1 años frente a 3 solicitados; No consta la titulación."
+B116,BOf159,0.0,0.0,7,0,1,1,1,1,0,-1,4,0,baja,"No acredita Hardware, Office, Ticketing, Windows; La modalidad presencial no figura entre las aceptadas; Falta confirmar la compatibilidad salarial."
+B194,BOf385,0.75,0.5,1,3,1,1,1,1,0,1,2,0,baja,La modalidad hibrido no figura entre las aceptadas; No acredita REST; Tiene 1 años frente a 3 solicitados.
+B233,BOf483,1.0,0.5,3,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Bash.
+B153,BOf078,0.0,0.5,5,6,1,1,1,1,0,-1,5,0,baja,"No acredita Excel, Pandas, Power BI, SQL; La modalidad remoto no figura entre las aceptadas; Tiene 5 años frente a 6 solicitados; Falta confirmar la compatibilidad salarial."
+B023,BOf217,0.0,0.5,2,0,1,0,1,1,1,-1,5,0,baja,"No acredita AWS, Bash, Redes, Windows; El nivel de inglés es inferior al solicitado; Falta confirmar la compatibilidad salarial."
+B124,BOf101,0.0,0.0,5,2,1,1,0,1,0,-1,2,0,baja,"No acredita Git, Python; La ciudad Barcelona no figura entre las aceptadas; La modalidad hibrido no figura entre las aceptadas; Falta confirmar la compatibilidad salarial."
+B271,BOf496,0.0,0.0,0,2,-1,1,1,1,1,1,3,1,baja,"No acredita Docker, Redes; Tiene 0 años frente a 2 solicitados; No consta la titulación."
+B123,BOf218,1.0,1.0,5,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B297,BOf591,0.5,1.0,7,3,1,1,1,1,1,1,1,0,media,No acredita Git.
+B362,BOf724,1.0,1.0,7,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B013,BOf114,0.5,0.0,5,0,1,1,1,1,1,-1,1,0,media,No acredita Excel; Falta confirmar la compatibilidad salarial.
+B091,BOf070,0.0,0.0,3,5,1,1,0,1,1,1,5,0,baja,"No acredita Git, JavaScript, Python, SQL; La ciudad Valencia no figura entre las aceptadas; Tiene 3 años frente a 5 solicitados."
+B229,BOf470,0.0,1.0,5,1,0,1,0,1,1,1,2,0,baja,No acredita Ticketing; La titulación no figura entre las admitidas; La ciudad Madrid no figura entre las aceptadas.
+B251,BOf514,0.5,1.0,3,1,1,1,0,0,0,1,2,0,baja,"No acredita AWS, Ansible; La ciudad Valencia no figura entre las aceptadas; La jornada parcial no figura entre las aceptadas; La modalidad presencial no figura entre las aceptadas."
+B126,BOf267,1.0,0.5,3,0,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B106,BOf186,1.0,1.0,7,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B112,BOf197,0.5,0.0,7,6,-1,1,1,1,1,-1,1,1,media,No acredita Ticketing; No consta la titulación; Falta confirmar la compatibilidad salarial.
+B034,BOf030,1.0,0.5,7,5,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Spring.
+B343,BOf687,1.0,0.0,2,6,1,1,0,1,1,1,1,0,baja,Tiene 2 años frente a 6 solicitados; La ciudad Valencia no figura entre las aceptadas.
+B270,BOf500,0.25,0.5,0,5,0,0,0,1,1,-1,6,0,baja,"No acredita AWS, Kubernetes, Windows; Tiene 0 años frente a 5 solicitados; La titulación no figura entre las admitidas; La ciudad Valencia no figura entre las aceptadas; El nivel de inglés es inferior al solicitado; Falta confirmar la compatibilidad salarial."
+B294,BOf563,1.0,0.5,7,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Python.
+B287,BOf577,0.5,1.0,7,3,1,-1,1,1,1,-1,2,1,baja,"No acredita Docker, Spring; No consta el nivel de inglés; Falta confirmar la compatibilidad salarial."
+B152,BOf297,0.5,1.0,0,0,1,1,1,1,1,-1,1,0,media,No acredita Redes; Falta confirmar la compatibilidad salarial.
+B362,BOf725,1.0,1.0,7,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B177,BOf312,1.0,1.0,2,2,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B101,BOf164,1.0,1.0,5,2,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B142,BOf096,0.0,0.0,1,1,1,1,1,1,1,-1,2,0,baja,"No acredita Git, Power BI; Falta confirmar la compatibilidad salarial."
+B121,BOf251,1.0,0.5,1,2,1,1,1,1,1,-1,1,0,media,Tiene 1 años frente a 2 solicitados; Falta confirmar la compatibilidad salarial.
+B237,BOf478,1.0,1.0,7,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B110,BOf187,0.0,0.5,0,6,1,1,1,1,1,1,4,0,baja,"No acredita Active Directory, Hardware, Windows; Tiene 0 años frente a 6 solicitados."
+B018,BOf034,0.0,1.0,5,0,1,1,1,1,1,1,2,0,baja,"No acredita JavaScript, Spring."
+B257,BOf424,0.0,0.0,5,0,0,1,1,0,1,-1,5,0,baja,"No acredita ETL, Power BI, Python, Spark; La titulación no figura entre las admitidas; La jornada completa no figura entre las aceptadas; Falta confirmar la compatibilidad salarial."
+B119,BOf236,1.0,0.5,3,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Bash.
+B084,BOf327,0.0,0.0,0,0,1,1,1,0,0,-1,2,0,baja,"No acredita SIEM, Wireshark; La jornada completa no figura entre las aceptadas; La modalidad remoto no figura entre las aceptadas; Falta confirmar la compatibilidad salarial."
+B111,BOf197,0.0,0.0,7,6,1,1,1,1,1,-1,2,0,baja,"No acredita Ticketing, Windows; Falta confirmar la compatibilidad salarial."
+B089,BOf078,0.0,0.0,3,6,1,1,1,1,0,1,5,0,baja,"No acredita Excel, Pandas, Power BI, SQL; Tiene 3 años frente a 6 solicitados; La modalidad remoto no figura entre las aceptadas."
+B044,BOf076,1.0,1.0,1,2,1,1,1,1,1,-1,1,0,media,Tiene 1 años frente a 2 solicitados; Falta confirmar la compatibilidad salarial.
+B026,BOf017,1.0,0.5,0,6,1,1,1,0,1,1,1,0,baja,Tiene 0 años frente a 6 solicitados; La jornada completa no figura entre las aceptadas.
+B061,BOf080,1.0,1.0,2,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B161,BOf263,0.5,0.0,1,2,-1,0,1,1,1,1,3,1,media,No acredita AWS; Tiene 1 años frente a 2 solicitados; El nivel de inglés es inferior al solicitado; No consta la titulación.
+B056,BOf129,1.0,0.5,7,6,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables SQL.
+B001,BOf207,0.0,0.0,7,5,1,0,1,0,0,1,2,0,baja,No acredita Windows; La jornada parcial no figura entre las aceptadas; La modalidad remoto no figura entre las aceptadas; El nivel de inglés es inferior al solicitado.
+B071,BOf113,1.0,1.0,3,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B187,BOf370,1.0,0.5,2,3,0,0,0,1,1,1,3,0,baja,La titulación no figura entre las admitidas; La ciudad Valencia no figura entre las aceptadas; Tiene 2 años frente a 3 solicitados; El nivel de inglés es inferior al solicitado.
+B106,BOf286,1.0,0.0,7,2,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables AWS, Docker."
+B077,BOf182,1.0,0.5,7,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Ticketing.
+B355,BOf658,0.0,0.5,0,5,0,1,0,0,0,-1,3,0,baja,No acredita ITIL; Tiene 0 años frente a 5 solicitados; La titulación no figura entre las admitidas; La ciudad Madrid no figura entre las aceptadas; La jornada parcial no figura entre las aceptadas; La modalidad presencial no figura entre las aceptadas; Falta confirmar la compatibilidad salarial.
+B111,BOf246,1.0,1.0,7,5,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B113,BOf222,1.0,1.0,1,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B071,BOf004,1.0,1.0,3,5,1,1,1,1,1,1,1,0,media,Tiene 3 años frente a 5 solicitados.
+B176,BOf307,1.0,0.5,5,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Firewall.
+B180,BOf257,0.5,0.0,2,1,1,-1,1,1,1,1,1,1,media,No acredita Windows; No consta el nivel de inglés.
+B051,BOf067,1.0,0.0,0,2,1,1,1,0,0,-1,1,0,baja,La jornada parcial no figura entre las aceptadas; La modalidad presencial no figura entre las aceptadas; Tiene 0 años frente a 2 solicitados; Falta confirmar la compatibilidad salarial.
+B242,BOf484,1.0,1.0,7,6,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B054,BOf082,1.0,1.0,2,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B077,BOf255,0.0,0.5,7,6,1,1,1,1,1,1,1,0,baja,No acredita Ansible.
+B323,BOf730,0.0,1.0,7,5,1,1,1,1,1,-1,1,0,baja,No acredita Respuesta incidentes; Falta confirmar la compatibilidad salarial.
+B070,BOf080,1.0,1.0,7,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B212,BOf418,1.0,1.0,7,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B087,BOf359,0.0,0.0,2,6,1,1,1,1,0,-1,2,0,baja,No acredita Linux; Tiene 2 años frente a 6 solicitados; La modalidad presencial no figura entre las aceptadas; Falta confirmar la compatibilidad salarial.
+B240,BOf444,1.0,0.5,7,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Redes.
+B024,BOf005,1.0,0.0,3,1,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables JavaScript, Python."
+B231,BOf398,0.0,0.0,1,3,1,-1,1,1,0,1,2,1,baja,No acredita Git; La modalidad remoto no figura entre las aceptadas; Tiene 1 años frente a 3 solicitados; No consta el nivel de inglés.
+B169,BOf155,0.25,0.0,5,0,-1,1,1,0,1,0,3,1,baja,"No acredita Active Directory, ITIL, Linux; La jornada completa no figura entre las aceptadas; El salario de 24000 euros es inferior al mínimo de 28000; No consta la titulación."
+B235,BOf463,1.0,0.0,7,0,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Redes, Windows."
+B244,BOf476,0.6667,0.0,1,2,1,1,1,1,1,-1,2,0,media,No acredita ITIL; Tiene 1 años frente a 2 solicitados; Falta confirmar la compatibilidad salarial.
+B322,BOf650,1.0,0.5,7,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Windows.
+B073,BOf170,1.0,0.5,7,6,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables ITIL.
+B183,BOf535,1.0,0.0,3,3,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables SIEM, Wireshark."
+B082,BOf061,0.0,0.0,5,2,1,-1,0,0,0,1,3,1,baja,"No acredita Docker, Python, REST; La ciudad Madrid no figura entre las aceptadas; La jornada completa no figura entre las aceptadas; La modalidad hibrido no figura entre las aceptadas; No consta el nivel de inglés."
+B226,BOf483,1.0,0.5,7,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Bash.
+B159,BOf302,0.5,1.0,2,3,1,-1,1,1,1,1,2,1,media,No acredita Python; Tiene 2 años frente a 3 solicitados; No consta el nivel de inglés.
+B125,BOf287,0.6667,1.0,7,5,1,1,1,1,1,1,1,0,media,No acredita Ansible.
+B134,BOf258,1.0,1.0,3,3,-1,1,1,1,1,1,0,1,media,No consta la titulación.
+B180,BOf236,0.5,0.0,2,3,1,-1,1,1,1,1,2,1,media,No acredita Kubernetes; Tiene 2 años frente a 3 solicitados; No consta el nivel de inglés.
+B235,BOf471,0.6667,0.0,7,3,1,1,1,1,1,-1,1,0,media,No acredita Office; Falta confirmar la compatibilidad salarial.
+B216,BOf364,0.5,0.0,3,1,1,1,1,0,1,-1,1,0,baja,La jornada completa no figura entre las aceptadas; No acredita Spring; Falta confirmar la compatibilidad salarial.
+B362,BOf730,1.0,1.0,7,5,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B232,BOf552,0.0,0.5,0,1,1,-1,1,0,1,0,4,1,baja,"No acredita Python, Respuesta incidentes, Wireshark; La jornada parcial no figura entre las aceptadas; El salario de 28000 euros es inferior al mínimo de 34000; Tiene 0 años frente a 1 solicitados; No consta el nivel de inglés."
+B168,BOf315,0.75,1.0,1,0,1,1,0,1,1,-1,1,0,baja,La ciudad Madrid no figura entre las aceptadas; No acredita Linux; Falta confirmar la compatibilidad salarial.
+B212,BOf433,1.0,1.0,7,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B141,BOf043,0.0,0.0,5,1,0,1,1,0,1,-1,4,0,baja,"No acredita Docker, Git, Python; La titulación no figura entre las admitidas; La jornada parcial no figura entre las aceptadas; Falta confirmar la compatibilidad salarial."
+B180,BOf305,1.0,1.0,2,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B112,BOf279,1.0,1.0,7,3,-1,1,1,1,1,-1,0,1,media,No consta la titulación; Falta confirmar la compatibilidad salarial.
+B150,BOf305,1.0,1.0,2,1,-1,1,1,1,1,1,0,1,media,No consta la titulación.
+B324,BOf645,1.0,0.5,7,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables ITIL.
+B221,BOf475,1.0,1.0,5,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B367,BOf735,1.0,0.0,1,0,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Firewall, Wireshark."
+B093,BOf234,1.0,0.0,0,2,1,1,1,1,1,1,1,0,media,Tiene 0 años frente a 2 solicitados.
+B070,BOf017,1.0,0.0,7,6,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Docker, Java."
+B343,BOf621,0.0,0.0,2,3,1,1,1,1,1,-1,3,0,baja,"No acredita Excel, Power BI; Tiene 2 años frente a 3 solicitados; Falta confirmar la compatibilidad salarial."
+B083,BOf192,1.0,1.0,7,6,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B358,BOf697,0.6667,1.0,1,1,1,1,1,1,1,1,1,0,media,No acredita Linux.
+B307,BOf739,0.0,0.0,1,2,1,1,1,0,1,-1,4,0,baja,"No acredita IAM, Redes, Wireshark; La jornada completa no figura entre las aceptadas; Tiene 1 años frente a 2 solicitados; Falta confirmar la compatibilidad salarial."
+B358,BOf591,0.0,0.0,1,3,1,1,0,1,1,1,3,0,baja,"No acredita Git, Java; La ciudad Valencia no figura entre las aceptadas; Tiene 1 años frente a 3 solicitados."
+B125,BOf310,0.0,0.5,7,2,-1,1,0,0,1,1,2,1,baja,"No acredita Respuesta incidentes, Wireshark; La ciudad Barcelona no figura entre las aceptadas; La jornada completa no figura entre las aceptadas; No consta la titulación."
+B244,BOf385,0.0,0.0,1,3,1,1,0,0,1,-1,5,0,baja,"No acredita Git, REST, SQL, Spring; La ciudad Valencia no figura entre las aceptadas; La jornada parcial no figura entre las aceptadas; Tiene 1 años frente a 3 solicitados; Falta confirmar la compatibilidad salarial."
+B049,BOf106,1.0,1.0,1,2,1,1,1,1,1,-1,1,0,media,Tiene 1 años frente a 2 solicitados; Falta confirmar la compatibilidad salarial.
+B017,BOf162,0.0,0.0,0,1,1,1,1,1,0,0,2,0,baja,No acredita Linux; La modalidad hibrido no figura entre las aceptadas; El salario de 28000 euros es inferior al mínimo de 34000; Tiene 0 años frente a 1 solicitados.
+B323,BOf665,0.75,1.0,7,6,1,1,1,1,1,-1,1,0,media,No acredita Windows; Falta confirmar la compatibilidad salarial.
+B042,BOf003,0.5,0.5,7,5,1,0,1,1,1,-1,2,0,media,No acredita Java; El nivel de inglés es inferior al solicitado; Falta confirmar la compatibilidad salarial.
+B034,BOf050,0.5,0.5,7,3,1,1,1,1,1,-1,1,0,media,No acredita Python; Falta confirmar la compatibilidad salarial.
+B362,BOf749,1.0,1.0,7,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B371,BOf690,0.0,0.0,1,6,1,-1,0,1,1,1,3,1,baja,"No acredita Bash, Windows; Tiene 1 años frente a 6 solicitados; La ciudad Valencia no figura entre las aceptadas; No consta el nivel de inglés."
+B221,BOf536,1.0,0.0,5,2,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Python, SIEM."
+B175,BOf335,1.0,1.0,7,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B216,BOf441,0.0,0.0,3,3,1,1,1,0,1,-1,4,0,baja,"No acredita Active Directory, Office, Redes, Ticketing; La jornada completa no figura entre las aceptadas; Falta confirmar la compatibilidad salarial."
+B362,BOf706,1.0,0.0,7,6,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Ansible, Bash."
+B073,BOf269,0.5,0.5,7,1,1,1,1,1,1,-1,1,0,media,No acredita AWS; Falta confirmar la compatibilidad salarial.
+B165,BOf318,1.0,1.0,0,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B319,BOf574,1.0,0.5,3,2,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B159,BOf190,0.0,0.0,2,3,1,1,1,0,0,-1,4,0,baja,"No acredita Active Directory, Hardware, Windows; La jornada parcial no figura entre las aceptadas; La modalidad presencial no figura entre las aceptadas; Tiene 2 años frente a 3 solicitados; Falta confirmar la compatibilidad salarial."
+B208,BOf535,1.0,0.0,1,3,1,1,1,1,1,-1,1,0,media,Tiene 1 años frente a 3 solicitados; Falta confirmar la compatibilidad salarial.
+B123,BOf268,1.0,1.0,5,6,1,1,1,1,1,1,1,0,media,Tiene 5 años frente a 6 solicitados.
+B375,BOf634,0.0,0.5,5,1,1,1,1,1,1,-1,2,0,baja,"No acredita Git, SQL; Falta confirmar la compatibilidad salarial."
+B032,BOf059,1.0,1.0,5,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B056,BOf141,0.75,0.5,7,5,1,1,1,1,1,1,1,0,media,No acredita Excel.
+B121,BOf160,0.25,0.0,1,2,0,1,1,1,1,0,5,0,baja,"No acredita Active Directory, ITIL, Ticketing; La titulación no figura entre las admitidas; El salario de 32000 euros es inferior al mínimo de 34000; Tiene 1 años frente a 2 solicitados."
+B309,BOf610,1.0,1.0,3,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B044,BOf080,1.0,1.0,1,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B004,BOf334,0.25,0.0,7,0,1,1,1,1,0,1,3,0,baja,"No acredita Firewall, Respuesta incidentes, SIEM; La modalidad hibrido no figura entre las aceptadas."
+B260,BOf536,1.0,0.0,5,2,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Python, SIEM."
+B008,BOf098,0.5,0.0,7,1,1,-1,1,1,1,1,1,1,media,No acredita Python; No consta el nivel de inglés.
+B121,BOf252,0.6667,0.5,1,1,1,1,1,1,1,-1,1,0,media,No acredita Windows; Falta confirmar la compatibilidad salarial.
+B308,BOf638,1.0,1.0,5,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B145,BOf222,0.5,0.5,0,1,1,1,1,1,1,-1,2,0,media,No acredita Docker; Tiene 0 años frente a 1 solicitados; Falta confirmar la compatibilidad salarial.
+B221,BOf476,1.0,1.0,5,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B225,BOf467,1.0,0.5,0,1,1,1,1,1,1,-1,1,0,media,Tiene 0 años frente a 1 solicitados; Falta confirmar la compatibilidad salarial.
+B061,BOf074,1.0,1.0,2,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B362,BOf727,1.0,1.0,7,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B163,BOf332,0.0,1.0,3,0,1,1,1,0,1,-1,2,0,baja,"No acredita Linux, SIEM; La jornada completa no figura entre las aceptadas; Falta confirmar la compatibilidad salarial."
+B156,BOf354,1.0,1.0,5,6,-1,1,1,1,1,1,1,1,media,Tiene 5 años frente a 6 solicitados; No consta la titulación.
+B194,BOf441,0.0,0.0,1,3,1,1,1,0,0,1,5,0,baja,"No acredita Active Directory, Office, Redes, Ticketing; La jornada completa no figura entre las aceptadas; La modalidad hibrido no figura entre las aceptadas; Tiene 1 años frente a 3 solicitados."
+B086,BOf160,0.25,0.5,5,2,0,1,1,1,1,1,4,0,baja,"No acredita ITIL, Linux, Ticketing; La titulación no figura entre las admitidas."
+B106,BOf253,1.0,0.0,7,6,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables AWS, Kubernetes."
+B204,BOf440,0.75,1.0,5,3,0,1,0,1,1,1,2,0,baja,La titulación no figura entre las admitidas; La ciudad Barcelona no figura entre las aceptadas; No acredita Excel.
+B075,BOf190,1.0,1.0,1,3,-1,1,1,1,1,-1,1,1,media,Tiene 1 años frente a 3 solicitados; No consta la titulación; Falta confirmar la compatibilidad salarial.
+B291,BOf754,0.0,0.0,3,3,1,1,1,1,0,1,3,0,baja,"No acredita Linux, SIEM, Wireshark; La modalidad presencial no figura entre las aceptadas."
+B176,BOf318,1.0,1.0,5,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B176,BOf246,1.0,0.0,5,5,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables AWS, Kubernetes."
+B074,BOf177,1.0,1.0,7,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B118,BOf289,0.5,0.0,7,3,1,1,1,1,1,1,1,0,media,No acredita Python.
+B176,BOf290,0.75,1.0,5,2,-1,1,1,1,1,1,1,1,media,No acredita Linux; No consta la titulación.
+B340,BOf668,0.0,0.5,1,2,1,1,1,1,0,-1,3,0,baja,"No acredita Active Directory, Hardware; La modalidad remoto no figura entre las aceptadas; Tiene 1 años frente a 2 solicitados; Falta confirmar la compatibilidad salarial."
+B020,BOf114,0.5,0.0,1,0,1,1,1,1,1,0,1,0,baja,El salario de 30000 euros es inferior al mínimo de 34000; No acredita Excel.
+B133,BOf252,0.6667,0.0,5,1,-1,1,1,1,1,-1,1,1,media,No acredita Redes; No consta la titulación; Falta confirmar la compatibilidad salarial.
+B013,BOf069,1.0,1.0,5,6,1,1,1,1,1,-1,1,0,media,Tiene 5 años frente a 6 solicitados; Falta confirmar la compatibilidad salarial.
+B023,BOf054,1.0,1.0,2,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B123,BOf286,1.0,1.0,5,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B157,BOf307,1.0,1.0,0,1,1,1,1,1,1,1,1,0,media,Tiene 0 años frente a 1 solicitados.
+B071,BOf079,1.0,1.0,3,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B098,BOf059,0.0,0.0,5,2,0,1,1,0,1,0,5,0,baja,"No acredita Docker, Git, JavaScript, Spring; La titulación no figura entre las admitidas; La jornada completa no figura entre las aceptadas; El salario de 32000 euros es inferior al mínimo de 34000."
+B191,BOf395,1.0,0.5,5,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Python.
+B068,BOf142,1.0,0.0,2,0,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables SQL, Spark."
+B007,BOf026,0.6667,0.5,5,2,-1,1,1,1,1,1,1,1,media,No acredita Docker; No consta la titulación.
+B297,BOf596,1.0,0.5,7,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Git.
+B169,BOf316,1.0,1.0,5,6,-1,1,1,1,1,1,1,1,media,Tiene 5 años frente a 6 solicitados; No consta la titulación.
+B317,BOf618,0.75,0.5,3,3,1,1,1,1,1,-1,1,0,media,No acredita Spark; Falta confirmar la compatibilidad salarial.
+B071,BOf082,1.0,1.0,3,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B356,BOf758,0.25,0.5,0,2,1,0,0,0,0,-1,5,0,baja,"No acredita Firewall, SIEM, Wireshark; La ciudad Valencia no figura entre las aceptadas; La jornada parcial no figura entre las aceptadas; La modalidad presencial no figura entre las aceptadas; Tiene 0 años frente a 2 solicitados; El nivel de inglés es inferior al solicitado; Falta confirmar la compatibilidad salarial."
+B010,BOf200,0.0,0.0,0,0,1,1,1,0,1,0,4,0,baja,"No acredita Hardware, ITIL, Office, Redes; La jornada parcial no figura entre las aceptadas; El salario de 24000 euros es inferior al mínimo de 34000."
+B340,BOf566,0.0,0.0,1,6,0,1,1,0,0,-1,6,0,baja,"No acredita Java, JavaScript, Python, REST; Tiene 1 años frente a 6 solicitados; La titulación no figura entre las admitidas; La jornada completa no figura entre las aceptadas; La modalidad remoto no figura entre las aceptadas; Falta confirmar la compatibilidad salarial."
+B238,BOf460,1.0,1.0,5,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B083,BOf216,1.0,1.0,7,6,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B016,BOf044,0.6667,1.0,1,0,1,1,1,1,1,-1,1,0,media,No acredita Spring; Falta confirmar la compatibilidad salarial.
+B044,BOf082,1.0,1.0,1,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B296,BOf604,0.0,0.5,0,0,-1,1,1,0,1,-1,2,1,baja,"No acredita ETL, Power BI; La jornada completa no figura entre las aceptadas; No consta la titulación; Falta confirmar la compatibilidad salarial."
+B119,BOf257,1.0,0.0,3,1,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Ansible, Bash."
+B265,BOf521,1.0,0.5,7,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Wireshark.
+B212,BOf434,1.0,1.0,7,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B034,BOf040,0.6667,0.5,7,3,1,-1,1,1,1,1,1,1,media,No acredita Python; No consta el nivel de inglés.
+B314,BOf643,0.0,0.0,0,3,1,0,1,0,0,-1,5,0,baja,"No acredita Active Directory, ITIL, Ticketing; Tiene 0 años frente a 3 solicitados; La jornada completa no figura entre las aceptadas; La modalidad presencial no figura entre las aceptadas; El nivel de inglés es inferior al solicitado; Falta confirmar la compatibilidad salarial."
+B071,BOf089,1.0,1.0,3,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B132,BOf263,1.0,1.0,7,2,1,0,1,0,1,1,1,0,baja,La jornada completa no figura entre las aceptadas; El nivel de inglés es inferior al solicitado.
+B066,BOf076,1.0,1.0,2,2,1,-1,1,1,1,-1,0,1,media,No consta el nivel de inglés; Falta confirmar la compatibilidad salarial.
+B296,BOf699,0.0,0.0,0,1,-1,0,1,0,1,-1,5,1,baja,"No acredita AWS, Ansible, Bash; La jornada completa no figura entre las aceptadas; Tiene 0 años frente a 1 solicitados; El nivel de inglés es inferior al solicitado; No consta la titulación; Falta confirmar la compatibilidad salarial."
+B265,BOf451,0.5,0.5,7,6,1,1,1,1,1,1,1,0,media,No acredita Office.
+B248,BOf479,0.5,0.0,7,2,1,1,1,1,1,-1,1,0,media,No acredita Ticketing; Falta confirmar la compatibilidad salarial.
+B223,BOf532,0.0,0.0,0,6,1,1,1,1,0,1,5,0,baja,"No acredita IAM, Respuesta incidentes, SIEM, Wireshark; Tiene 0 años frente a 6 solicitados; La modalidad presencial no figura entre las aceptadas."
+B059,BOf120,0.6667,1.0,7,0,1,1,1,1,1,1,1,0,media,No acredita Spark.
+B331,BOf605,0.0,0.0,7,5,1,1,1,0,1,-1,4,0,baja,"No acredita ETL, Git, Power BI, Python; La jornada completa no figura entre las aceptadas; Falta confirmar la compatibilidad salarial."
+B080,BOf356,0.0,0.0,3,3,1,1,1,1,1,1,4,0,baja,"No acredita Linux, Python, Redes, Respuesta incidentes."
+B031,BOf116,0.25,0.0,1,6,0,1,1,1,0,1,5,0,baja,"No acredita Git, Pandas, Power BI; Tiene 1 años frente a 6 solicitados; La titulación no figura entre las admitidas; La modalidad remoto no figura entre las aceptadas."
+B291,BOf577,1.0,1.0,3,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B113,BOf205,0.6667,0.5,1,1,1,1,1,1,1,1,1,0,media,No acredita Office.
+B161,BOf292,0.75,1.0,1,2,-1,1,1,1,1,-1,2,1,media,No acredita Respuesta incidentes; Tiene 1 años frente a 2 solicitados; No consta la titulación; Falta confirmar la compatibilidad salarial.
+B359,BOf686,0.75,0.5,7,3,1,1,1,1,1,-1,1,0,media,No acredita Docker; Falta confirmar la compatibilidad salarial.
+B298,BOf597,1.0,1.0,2,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B188,BOf492,1.0,0.0,5,6,1,1,1,1,1,-1,1,0,media,Tiene 5 años frente a 6 solicitados; Falta confirmar la compatibilidad salarial.
+B374,BOf744,1.0,1.0,0,0,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B115,BOf094,0.0,0.0,2,6,1,1,1,1,1,1,5,0,baja,"No acredita ETL, Excel, Git, Spark; Tiene 2 años frente a 6 solicitados."
+B042,BOf195,0.0,0.0,7,5,1,1,1,1,1,1,1,0,baja,No acredita Redes.
+B217,BOf403,1.0,0.5,0,3,1,1,1,0,0,-1,1,0,baja,Tiene 0 años frente a 3 solicitados; La jornada parcial no figura entre las aceptadas; La modalidad remoto no figura entre las aceptadas; Falta confirmar la compatibilidad salarial.
+B313,BOf605,1.0,0.5,7,5,1,0,1,1,1,1,1,0,media,El nivel de inglés es inferior al solicitado.
+B150,BOf327,1.0,1.0,2,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B079,BOf205,1.0,1.0,1,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B306,BOf637,1.0,1.0,7,2,0,1,1,1,1,1,1,0,baja,La titulación no figura entre las admitidas.
+B006,BOf163,0.0,0.0,2,3,1,1,1,0,0,-1,5,0,baja,"No acredita Active Directory, ITIL, Redes, Windows; La jornada parcial no figura entre las aceptadas; La modalidad hibrido no figura entre las aceptadas; Tiene 2 años frente a 3 solicitados; Falta confirmar la compatibilidad salarial."
+B146,BOf101,0.5,0.0,0,2,-1,1,1,1,1,-1,2,1,media,No acredita Git; Tiene 0 años frente a 2 solicitados; No consta la titulación; Falta confirmar la compatibilidad salarial.
+B305,BOf586,0.5,0.5,7,3,1,1,0,0,1,1,1,0,baja,La ciudad Barcelona no figura entre las aceptadas; La jornada completa no figura entre las aceptadas; No acredita Java.
+B136,BOf269,0.5,1.0,2,1,1,1,1,1,1,-1,1,0,media,No acredita AWS; Falta confirmar la compatibilidad salarial.
+B095,BOf327,0.0,0.5,0,0,1,-1,1,0,0,-1,2,1,baja,"No acredita SIEM, Wireshark; La jornada completa no figura entre las aceptadas; La modalidad remoto no figura entre las aceptadas; No consta el nivel de inglés; Falta confirmar la compatibilidad salarial."
+B003,BOf248,0.0,0.0,0,6,-1,1,0,1,1,-1,5,1,baja,"No acredita Ansible, Bash, Kubernetes, Redes; Tiene 0 años frente a 6 solicitados; La ciudad Valencia no figura entre las aceptadas; No consta la titulación; Falta confirmar la compatibilidad salarial."
+B362,BOf722,1.0,1.0,7,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B065,BOf065,1.0,0.0,2,0,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Docker, Java."
+B295,BOf561,1.0,0.0,3,0,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Java, REST."
+B116,BOf303,0.0,0.5,7,0,1,1,0,1,0,-1,2,0,baja,"No acredita Firewall, Respuesta incidentes; La ciudad Madrid no figura entre las aceptadas; La modalidad presencial no figura entre las aceptadas; Falta confirmar la compatibilidad salarial."
+B211,BOf531,0.0,0.0,5,0,1,1,1,1,1,1,2,0,baja,"No acredita IAM, SIEM."
+B056,BOf115,1.0,0.0,7,3,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B264,BOf507,0.5,0.0,5,5,1,1,0,0,1,-1,2,0,baja,"No acredita Ansible, Bash; La ciudad Valencia no figura entre las aceptadas; La jornada parcial no figura entre las aceptadas; Falta confirmar la compatibilidad salarial."
+B028,BOf355,0.0,0.0,1,1,1,1,1,1,0,-1,4,0,baja,"No acredita Firewall, IAM, Linux, Python; La modalidad remoto no figura entre las aceptadas; Falta confirmar la compatibilidad salarial."
+B071,BOf114,1.0,1.0,3,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B308,BOf631,1.0,1.0,5,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B150,BOf048,0.5,0.0,2,0,1,1,1,1,1,1,1,0,media,No acredita Spring.
+B164,BOf341,0.75,0.5,1,2,1,1,1,1,1,1,2,0,media,No acredita Linux; Tiene 1 años frente a 2 solicitados.
+B135,BOf089,0.0,0.0,3,1,1,1,0,1,0,1,2,0,baja,"No acredita Pandas, SQL; La ciudad Valencia no figura entre las aceptadas; La modalidad presencial no figura entre las aceptadas."
+B154,BOf346,1.0,1.0,3,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B106,BOf204,0.75,1.0,7,6,1,1,1,1,1,1,1,0,media,No acredita Hardware.
+B362,BOf607,0.5,0.0,7,2,1,1,1,1,1,1,1,0,media,No acredita Power BI.
+B249,BOf487,1.0,0.5,7,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables AWS.
+B315,BOf595,1.0,0.0,3,0,1,0,1,1,1,-1,1,0,media,El nivel de inglés es inferior al solicitado; Falta confirmar la compatibilidad salarial.
+B039,BOf189,0.0,0.0,5,3,-1,1,1,0,1,1,4,1,baja,"No acredita Hardware, Redes, Ticketing, Windows; La jornada parcial no figura entre las aceptadas; No consta la titulación."
+B073,BOf206,1.0,1.0,7,6,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B218,BOf518,0.0,0.0,0,1,1,1,1,0,1,-1,2,0,baja,No acredita Ansible; La jornada completa no figura entre las aceptadas; Tiene 0 años frente a 1 solicitados; Falta confirmar la compatibilidad salarial.
+B013,BOf280,0.0,0.5,5,3,1,1,1,1,0,-1,1,0,baja,No acredita Redes; La modalidad hibrido no figura entre las aceptadas; Falta confirmar la compatibilidad salarial.
+B033,BOf267,0.0,0.5,3,0,1,1,0,1,0,1,1,0,baja,No acredita AWS; La ciudad Barcelona no figura entre las aceptadas; La modalidad presencial no figura entre las aceptadas.
+B144,BOf243,1.0,0.0,3,1,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Linux, Redes."
+B008,BOf029,1.0,1.0,7,6,-1,-1,1,1,1,1,0,2,media,No consta la titulación; No consta el nivel de inglés.
+B071,BOf005,1.0,0.5,3,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables JavaScript.
+B326,BOf654,1.0,1.0,5,3,1,-1,1,1,1,1,0,1,media,No consta el nivel de inglés.
+B041,BOf114,1.0,0.5,0,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables ETL.
+B275,BOf528,0.3333,0.5,0,0,1,1,1,0,1,1,2,0,baja,"No acredita Firewall, Python; La jornada parcial no figura entre las aceptadas."
+B124,BOf289,0.5,0.0,5,3,1,1,1,1,1,1,1,0,media,No acredita Python.
+B106,BOf184,1.0,1.0,7,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B340,BOf650,0.5,0.0,1,0,1,1,1,1,1,-1,1,0,media,No acredita Hardware; Falta confirmar la compatibilidad salarial.
+B162,BOf340,1.0,0.5,3,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Python.
+B291,BOf597,1.0,1.0,3,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B291,BOf563,1.0,1.0,3,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B071,BOf098,1.0,1.0,3,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B109,BOf269,1.0,0.5,3,1,1,-1,1,1,1,-1,0,1,media,No consta el nivel de inglés; Falta confirmar la compatibilidad salarial.
+B083,BOf220,1.0,0.5,7,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Bash.
+B175,BOf286,1.0,0.0,7,2,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables AWS, Docker."
+B220,BOf468,0.0,0.0,2,5,0,1,1,1,1,1,6,0,baja,"No acredita Active Directory, Linux, Office, Ticketing; Tiene 2 años frente a 5 solicitados; La titulación no figura entre las admitidas."
+B243,BOf494,1.0,0.5,7,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Ansible.
+B175,BOf246,1.0,0.0,7,5,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables AWS, Kubernetes."
+B312,BOf716,0.0,0.0,0,0,0,1,1,1,1,1,5,0,baja,"No acredita Docker, Kubernetes, Redes, Windows; La titulación no figura entre las admitidas."
+B160,BOf281,0.25,0.0,2,1,1,1,1,0,1,0,3,0,baja,"No acredita AWS, Docker, Kubernetes; La jornada completa no figura entre las aceptadas; El salario de 28000 euros es inferior al mínimo de 34000."
+B175,BOf308,1.0,1.0,7,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B305,BOf621,0.5,0.5,7,3,1,1,1,1,1,-1,1,0,media,No acredita Excel; Falta confirmar la compatibilidad salarial.
+B229,BOf376,0.0,0.0,5,5,1,1,0,1,1,-1,3,0,baja,"No acredita Git, JavaScript, SQL; La ciudad Barcelona no figura entre las aceptadas; Falta confirmar la compatibilidad salarial."
+B046,BOf113,1.0,0.5,1,2,-1,-1,1,1,1,1,1,2,media,Tiene 1 años frente a 2 solicitados; No consta la titulación; No consta el nivel de inglés.
+B058,BOf001,0.5,0.5,5,2,1,0,1,1,1,-1,2,0,media,No acredita Spring; El nivel de inglés es inferior al solicitado; Falta confirmar la compatibilidad salarial.
+B316,BOf630,1.0,1.0,3,1,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B169,BOf181,0.0,0.0,5,0,1,1,1,0,1,1,4,0,baja,"No acredita Active Directory, Hardware, ITIL, Office; La jornada completa no figura entre las aceptadas."
+B192,BOf395,1.0,1.0,7,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B348,BOf660,0.6667,0.0,1,3,1,1,1,1,1,-1,2,0,media,No acredita Office; Tiene 1 años frente a 3 solicitados; Falta confirmar la compatibilidad salarial.
+B265,BOf463,1.0,0.5,7,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Windows.
+B106,BOf187,0.6667,1.0,7,6,1,1,1,1,1,1,1,0,media,No acredita Hardware.
+B318,BOf655,0.0,0.0,2,5,1,1,1,0,0,1,2,0,baja,No acredita Windows; Tiene 2 años frente a 5 solicitados; La jornada completa no figura entre las aceptadas; La modalidad presencial no figura entre las aceptadas.
+B246,BOf490,0.6667,1.0,2,1,1,1,1,1,1,-1,1,0,media,No acredita Ansible; Falta confirmar la compatibilidad salarial.
+B238,BOf558,0.5,0.5,5,0,1,1,1,1,1,-1,1,0,media,No acredita IAM; Falta confirmar la compatibilidad salarial.
+B032,BOf058,1.0,1.0,5,5,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B190,BOf393,0.75,1.0,2,2,0,1,1,0,1,0,2,0,baja,La titulación no figura entre las admitidas; La jornada completa no figura entre las aceptadas; El salario de 32000 euros es inferior al mínimo de 34000; No acredita Spring.
+B260,BOf517,1.0,1.0,5,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B101,BOf244,0.6667,0.0,5,6,1,1,1,1,1,-1,2,0,media,No acredita Docker; Tiene 5 años frente a 6 solicitados; Falta confirmar la compatibilidad salarial.
+B132,BOf284,1.0,1.0,7,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B051,BOf181,0.0,0.0,0,0,1,1,1,1,0,1,4,0,baja,"No acredita Active Directory, Hardware, ITIL, Office; La modalidad presencial no figura entre las aceptadas."
+B378,BOf717,0.0,0.0,2,1,0,0,1,0,0,-1,4,0,baja,"No acredita Bash, Kubernetes; La titulación no figura entre las admitidas; La jornada parcial no figura entre las aceptadas; La modalidad remoto no figura entre las aceptadas; El nivel de inglés es inferior al solicitado; Falta confirmar la compatibilidad salarial."
+B369,BOf744,0.5,0.5,1,0,1,1,1,0,0,-1,1,0,baja,La jornada completa no figura entre las aceptadas; La modalidad remoto no figura entre las aceptadas; No acredita Python; Falta confirmar la compatibilidad salarial.
+B222,BOf534,0.0,0.5,1,3,1,1,1,0,1,-1,3,0,baja,"No acredita Firewall, Respuesta incidentes; La jornada completa no figura entre las aceptadas; Tiene 1 años frente a 3 solicitados; Falta confirmar la compatibilidad salarial."
+B069,BOf033,0.5,0.0,2,3,1,1,1,1,1,1,2,0,media,No acredita Spring; Tiene 2 años frente a 3 solicitados.
+B071,BOf040,1.0,0.0,3,3,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Docker, Spring."
+B316,BOf575,0.5,0.0,3,2,1,1,1,1,1,-1,1,0,media,No acredita Docker; Falta confirmar la compatibilidad salarial.
+B226,BOf459,1.0,1.0,7,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B378,BOf686,0.0,0.0,2,3,0,1,1,1,1,-1,6,0,baja,"No acredita AWS, Ansible, Docker, Windows; La titulación no figura entre las admitidas; Tiene 2 años frente a 3 solicitados; Falta confirmar la compatibilidad salarial."
+B269,BOf557,0.75,0.5,7,3,1,1,1,1,1,1,1,0,media,No acredita IAM.
+B333,BOf676,1.0,0.5,2,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables ITIL.
+B061,BOf125,1.0,1.0,2,2,1,1,1,0,0,1,0,0,baja,La jornada parcial no figura entre las aceptadas; La modalidad hibrido no figura entre las aceptadas.
+B100,BOf252,0.6667,0.0,3,1,-1,1,1,1,1,-1,1,1,media,No acredita Bash; No consta la titulación; Falta confirmar la compatibilidad salarial.
+B115,BOf257,1.0,1.0,2,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B325,BOf654,1.0,0.5,5,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Active Directory.
+B073,BOf239,0.3333,0.0,7,5,-1,1,1,1,0,1,2,1,baja,"No acredita Bash, Kubernetes; La modalidad presencial no figura entre las aceptadas; No consta la titulación."
+B190,BOf489,0.0,0.5,2,5,1,1,1,0,1,-1,2,0,baja,No acredita Redes; Tiene 2 años frente a 5 solicitados; La jornada completa no figura entre las aceptadas; Falta confirmar la compatibilidad salarial.
+B316,BOf626,1.0,1.0,3,2,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B106,BOf220,1.0,0.5,7,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Bash.
+B026,BOf034,1.0,0.5,0,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Java.
+B274,BOf391,0.0,0.0,1,2,1,0,0,1,1,1,4,0,baja,"No acredita Git, Spring; La ciudad Valencia no figura entre las aceptadas; Tiene 1 años frente a 2 solicitados; El nivel de inglés es inferior al solicitado."
+B032,BOf064,1.0,1.0,5,5,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B115,BOf321,0.25,0.0,2,0,1,1,1,1,1,0,3,0,baja,"No acredita IAM, Python, Wireshark; El salario de 24000 euros es inferior al mínimo de 34000."
+B203,BOf373,0.3333,0.0,2,2,0,-1,1,0,0,1,3,1,baja,"No acredita JavaScript, Python; La titulación no figura entre las admitidas; La jornada completa no figura entre las aceptadas; La modalidad remoto no figura entre las aceptadas; No consta el nivel de inglés."
+B070,BOf126,1.0,1.0,7,6,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B081,BOf254,0.0,0.0,0,2,1,1,1,0,1,-1,2,0,baja,No acredita Ansible; La jornada parcial no figura entre las aceptadas; Tiene 0 años frente a 2 solicitados; Falta confirmar la compatibilidad salarial.
+B022,BOf101,0.0,0.0,2,2,-1,1,0,1,0,-1,2,1,baja,"No acredita Git, Python; La ciudad Barcelona no figura entre las aceptadas; La modalidad hibrido no figura entre las aceptadas; No consta la titulación; Falta confirmar la compatibilidad salarial."
+B056,BOf135,1.0,1.0,7,6,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B143,BOf252,1.0,1.0,2,1,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B212,BOf380,0.75,0.0,7,1,-1,1,1,1,1,1,1,1,media,No acredita Spring; No consta la titulación.
+B106,BOf170,1.0,0.5,7,6,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Hardware.
+B249,BOf517,1.0,0.0,7,3,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables AWS, Redes."
+B083,BOf173,1.0,1.0,7,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B089,BOf145,1.0,0.5,3,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Redes.
+B189,BOf395,1.0,1.0,5,3,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B184,BOf487,0.0,0.5,2,1,0,0,1,0,1,1,3,0,baja,No acredita Kubernetes; La titulación no figura entre las admitidas; La jornada completa no figura entre las aceptadas; El nivel de inglés es inferior al solicitado.
+B199,BOf404,1.0,0.0,5,1,-1,1,1,1,1,1,0,1,media,No consta la titulación.
+B298,BOf561,1.0,0.5,2,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Java.
+B175,BOf350,1.0,1.0,7,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B159,BOf210,0.0,0.5,2,2,1,1,1,0,1,-1,1,0,baja,No acredita Office; La jornada parcial no figura entre las aceptadas; Falta confirmar la compatibilidad salarial.
+B157,BOf189,0.25,0.5,0,3,0,1,1,1,1,1,5,0,baja,"No acredita Hardware, Ticketing, Windows; Tiene 0 años frente a 3 solicitados; La titulación no figura entre las admitidas."
+B147,BOf208,0.5,0.5,5,6,1,1,1,1,1,-1,2,0,media,No acredita Ticketing; Tiene 5 años frente a 6 solicitados; Falta confirmar la compatibilidad salarial.
+B183,BOf386,0.5,0.5,3,3,1,1,1,1,1,1,1,0,media,No acredita Docker.
+B115,BOf243,1.0,1.0,2,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B007,BOf014,0.6667,1.0,5,5,-1,1,1,1,1,1,1,1,media,No acredita Spring; No consta la titulación.
+B037,BOf242,0.0,0.0,1,5,1,1,1,1,1,-1,4,0,baja,"No acredita AWS, Kubernetes, Windows; Tiene 1 años frente a 5 solicitados; Falta confirmar la compatibilidad salarial."
+B099,BOf147,1.0,0.5,3,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Ticketing.
+B235,BOf443,0.5,1.0,7,6,1,1,1,1,1,-1,1,0,media,No acredita Windows; Falta confirmar la compatibilidad salarial.
+B287,BOf576,0.75,0.0,7,5,1,1,1,1,1,-1,1,0,media,No acredita Spring; Falta confirmar la compatibilidad salarial.
+B012,BOf045,1.0,1.0,5,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B079,BOf293,0.0,0.5,1,1,1,0,1,0,1,-1,2,0,baja,No acredita IAM; La jornada parcial no figura entre las aceptadas; El nivel de inglés es inferior al solicitado; Falta confirmar la compatibilidad salarial.
+B171,BOf037,0.0,0.0,2,6,1,1,1,1,1,-1,2,0,baja,No acredita Spring; Tiene 2 años frente a 6 solicitados; Falta confirmar la compatibilidad salarial.
+B141,BOf239,1.0,0.5,5,5,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Docker.
+B327,BOf580,0.0,0.0,2,3,0,1,0,1,1,1,5,0,baja,"No acredita Docker, Git, Spring; La titulación no figura entre las admitidas; La ciudad Barcelona no figura entre las aceptadas; Tiene 2 años frente a 3 solicitados."
+B223,BOf544,1.0,0.0,0,0,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables IAM, SIEM."
+B211,BOf408,1.0,1.0,5,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B221,BOf417,0.0,0.0,5,0,1,1,1,1,1,1,4,0,baja,"No acredita Excel, Pandas, Power BI, Spark."
+B113,BOf281,1.0,1.0,1,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B124,BOf133,0.0,0.0,5,6,1,1,1,1,1,-1,2,0,baja,No acredita Python; Tiene 5 años frente a 6 solicitados; Falta confirmar la compatibilidad salarial.
+B239,BOf465,0.6667,0.5,5,6,1,1,1,1,1,-1,2,0,media,No acredita Linux; Tiene 5 años frente a 6 solicitados; Falta confirmar la compatibilidad salarial.
+B114,BOf222,1.0,0.5,3,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Bash.
+B073,BOf214,0.75,1.0,7,2,1,1,1,1,1,-1,1,0,media,No acredita ITIL; Falta confirmar la compatibilidad salarial.
+B115,BOf284,1.0,0.5,2,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Docker.
+B160,BOf345,1.0,0.5,2,3,1,1,1,1,1,-1,1,0,media,Tiene 2 años frente a 3 solicitados; Falta confirmar la compatibilidad salarial.
+B050,BOf060,0.6667,0.0,2,0,1,1,1,1,1,-1,1,0,media,No acredita REST; Falta confirmar la compatibilidad salarial.
+B037,BOf140,0.6667,0.5,1,3,1,1,1,1,1,-1,2,0,media,No acredita Power BI; Tiene 1 años frente a 3 solicitados; Falta confirmar la compatibilidad salarial.
+B044,BOf083,1.0,1.0,1,5,1,1,1,1,1,1,1,0,baja,Tiene 1 años frente a 5 solicitados.
+B212,BOf403,1.0,1.0,7,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B038,BOf060,0.6667,0.0,3,0,1,1,1,1,1,-1,1,0,media,No acredita REST; Falta confirmar la compatibilidad salarial.
+B312,BOf601,1.0,1.0,0,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B035,BOf248,0.0,0.0,0,6,1,1,0,1,1,1,5,0,baja,"No acredita Ansible, Bash, Kubernetes, Redes; Tiene 0 años frente a 6 solicitados; La ciudad Valencia no figura entre las aceptadas."
+B366,BOf670,1.0,0.0,5,2,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Active Directory, Ticketing."
+B292,BOf629,0.0,0.0,7,1,0,0,0,1,1,1,3,0,baja,No acredita Pandas; La titulación no figura entre las admitidas; La ciudad Valencia no figura entre las aceptadas; El nivel de inglés es inferior al solicitado.
+B094,BOf347,1.0,0.0,7,2,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B049,BOf104,1.0,1.0,1,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B088,BOf115,0.0,0.0,3,3,1,-1,1,1,0,-1,3,1,baja,"No acredita ETL, Git, Python; La modalidad remoto no figura entre las aceptadas; No consta el nivel de inglés; Falta confirmar la compatibilidad salarial."
+B063,BOf115,1.0,1.0,2,3,1,1,1,1,1,-1,1,0,media,Tiene 2 años frente a 3 solicitados; Falta confirmar la compatibilidad salarial.
+B116,BOf284,1.0,0.0,7,2,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Docker, Linux."
+B157,BOf188,0.3333,0.5,0,3,0,1,1,1,0,1,4,0,baja,"No acredita Hardware, Ticketing; Tiene 0 años frente a 3 solicitados; La titulación no figura entre las admitidas; La modalidad hibrido no figura entre las aceptadas."
+B115,BOf029,0.0,0.0,2,6,1,1,1,1,1,1,3,0,baja,"No acredita Docker, Spring; Tiene 2 años frente a 6 solicitados."
+B194,BOf371,0.0,1.0,1,1,1,1,1,1,1,1,1,0,baja,No acredita Java.
+B005,BOf135,0.0,0.5,7,6,0,1,1,1,1,-1,5,0,baja,"No acredita ETL, Pandas, Python, Spark; La titulación no figura entre las admitidas; Falta confirmar la compatibilidad salarial."
+B062,BOf142,1.0,1.0,3,0,0,1,0,1,1,1,1,0,baja,La titulación no figura entre las admitidas; La ciudad Valencia no figura entre las aceptadas.
+B118,BOf245,0.0,0.0,7,6,0,-1,1,1,1,1,2,1,baja,No acredita Windows; La titulación no figura entre las admitidas; No consta el nivel de inglés.
+B284,BOf653,0.0,0.0,0,0,-1,1,0,0,1,0,2,1,baja,"No acredita Hardware, Linux; La ciudad Barcelona no figura entre las aceptadas; La jornada completa no figura entre las aceptadas; El salario de 24000 euros es inferior al mínimo de 34000; No consta la titulación."
+B180,BOf349,1.0,0.5,2,2,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B225,BOf544,1.0,0.0,0,0,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B084,BOf074,0.0,0.0,0,1,1,1,1,0,0,-1,5,0,baja,"No acredita ETL, Excel, Git, Pandas; La jornada completa no figura entre las aceptadas; La modalidad remoto no figura entre las aceptadas; Tiene 0 años frente a 1 solicitados; Falta confirmar la compatibilidad salarial."
+B136,BOf284,1.0,1.0,2,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B042,BOf019,1.0,0.5,7,0,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B054,BOf074,1.0,0.5,2,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Spark.
+B316,BOf620,1.0,1.0,3,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B291,BOf584,1.0,1.0,3,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B212,BOf407,1.0,1.0,7,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B039,BOf075,1.0,1.0,5,6,-1,1,1,0,1,-1,1,1,baja,La jornada parcial no figura entre las aceptadas; Tiene 5 años frente a 6 solicitados; No consta la titulación; Falta confirmar la compatibilidad salarial.
+B026,BOf009,0.3333,1.0,0,3,1,1,1,1,1,-1,3,0,baja,"No acredita Java, SQL; Tiene 0 años frente a 3 solicitados; Falta confirmar la compatibilidad salarial."
+B309,BOf591,0.5,0.0,3,3,1,1,1,1,1,1,1,0,media,No acredita Java.
+B068,BOf213,0.0,0.0,2,6,1,1,1,0,0,1,3,0,baja,"No acredita Active Directory, Windows; Tiene 2 años frente a 6 solicitados; La jornada parcial no figura entre las aceptadas; La modalidad presencial no figura entre las aceptadas."
+B132,BOf142,0.0,0.0,7,0,0,1,1,0,1,1,4,0,baja,"No acredita Excel, Pandas, Power BI; La titulación no figura entre las admitidas; La jornada completa no figura entre las aceptadas."
+B238,BOf544,1.0,0.0,5,0,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables IAM, SIEM."
+B075,BOf200,1.0,1.0,1,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B309,BOf724,0.0,0.5,3,2,1,1,1,1,1,1,3,0,baja,"No acredita Respuesta incidentes, SIEM, Wireshark."
+B179,BOf300,0.6667,0.5,2,0,1,1,1,0,0,-1,1,0,baja,La jornada completa no figura entre las aceptadas; La modalidad presencial no figura entre las aceptadas; No acredita IAM; Falta confirmar la compatibilidad salarial.
+B315,BOf621,1.0,1.0,3,3,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B226,BOf544,1.0,0.0,7,0,1,0,1,1,1,1,1,0,media,El nivel de inglés es inferior al solicitado.
+B045,BOf005,1.0,0.0,5,1,-1,1,1,1,1,1,0,1,media,No consta la titulación.
+B237,BOf447,1.0,1.0,7,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B032,BOf063,1.0,1.0,5,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B012,BOf102,1.0,0.0,5,2,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Power BI, Spark."
+B163,BOf355,0.75,0.5,3,1,1,1,1,1,1,-1,1,0,media,No acredita Linux; Falta confirmar la compatibilidad salarial.
+B278,BOf527,0.5,1.0,0,0,1,0,1,1,1,-1,2,0,media,No acredita Redes; El nivel de inglés es inferior al solicitado; Falta confirmar la compatibilidad salarial.
+B225,BOf527,0.5,0.0,0,0,1,1,1,1,1,-1,1,0,media,No acredita Firewall; Falta confirmar la compatibilidad salarial.
+B226,BOf559,0.25,0.0,7,6,1,1,1,1,1,1,3,0,baja,"No acredita Firewall, IAM, Python."
+B348,BOf672,0.5,0.5,1,3,1,1,1,1,1,-1,2,0,media,No acredita Hardware; Tiene 1 años frente a 3 solicitados; Falta confirmar la compatibilidad salarial.
+B046,BOf168,0.0,0.0,1,5,-1,-1,1,1,0,1,4,2,baja,"No acredita Active Directory, Office, Windows; Tiene 1 años frente a 5 solicitados; La modalidad hibrido no figura entre las aceptadas; No consta la titulación; No consta el nivel de inglés."
+B110,BOf162,1.0,0.0,0,1,1,-1,1,1,1,1,1,1,media,Tiene 0 años frente a 1 solicitados; No consta el nivel de inglés.
+B276,BOf381,0.0,0.0,1,3,0,1,1,0,1,-1,6,0,baja,"No acredita Docker, Java, JavaScript, Spring; La titulación no figura entre las admitidas; La jornada completa no figura entre las aceptadas; Tiene 1 años frente a 3 solicitados; Falta confirmar la compatibilidad salarial."
+B056,BOf130,0.75,0.5,7,6,1,1,1,1,1,1,1,0,media,No acredita Excel.
+B355,BOf694,0.5,1.0,0,5,1,1,1,1,1,-1,3,0,baja,"No acredita Ansible, Bash; Tiene 0 años frente a 5 solicitados; Falta confirmar la compatibilidad salarial."
+B208,BOf439,1.0,0.5,1,1,-1,1,1,1,1,-1,0,1,media,No consta la titulación; Falta confirmar la compatibilidad salarial.
+B108,BOf093,0.0,0.0,7,0,1,1,1,1,1,1,1,0,baja,No acredita SQL.
+B077,BOf164,1.0,1.0,7,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B074,BOf328,0.5,0.0,7,6,1,1,1,1,1,-1,1,0,media,No acredita SIEM; Falta confirmar la compatibilidad salarial.
+B347,BOf690,1.0,1.0,5,6,1,-1,1,1,1,1,1,1,media,Tiene 5 años frente a 6 solicitados; No consta el nivel de inglés.
+B220,BOf413,1.0,0.5,2,0,1,-1,1,1,1,-1,0,1,media,No consta el nivel de inglés; Falta confirmar la compatibilidad salarial.
+B296,BOf703,0.0,0.0,0,0,-1,1,1,0,1,-1,2,1,baja,"No acredita Kubernetes, Redes; La jornada completa no figura entre las aceptadas; No consta la titulación; Falta confirmar la compatibilidad salarial."
+B287,BOf584,0.6667,0.5,7,2,1,-1,1,1,1,-1,1,1,media,No acredita Spring; No consta el nivel de inglés; Falta confirmar la compatibilidad salarial.
+B212,BOf364,0.5,0.0,7,1,-1,1,1,1,1,1,1,1,media,No acredita Spring; No consta la titulación.
+B284,BOf698,0.25,0.0,0,5,1,1,0,0,0,1,4,0,baja,"No acredita Ansible, Kubernetes, Redes; Tiene 0 años frente a 5 solicitados; La ciudad Barcelona no figura entre las aceptadas; La jornada completa no figura entre las aceptadas; La modalidad presencial no figura entre las aceptadas."
+B107,BOf353,0.0,0.5,5,5,0,1,0,0,0,-1,3,0,baja,"No acredita IAM, Redes; La titulación no figura entre las admitidas; La ciudad Valencia no figura entre las aceptadas; La jornada completa no figura entre las aceptadas; La modalidad hibrido no figura entre las aceptadas; Falta confirmar la compatibilidad salarial."
+B267,BOf509,0.5,0.0,3,6,1,1,0,1,1,-1,3,0,baja,"No acredita Kubernetes, Windows; Tiene 3 años frente a 6 solicitados; La ciudad Madrid no figura entre las aceptadas; Falta confirmar la compatibilidad salarial."
+B201,BOf523,0.0,0.0,0,0,1,1,0,0,0,-1,2,0,baja,"No acredita Linux, Redes; La ciudad Madrid no figura entre las aceptadas; La jornada completa no figura entre las aceptadas; La modalidad hibrido no figura entre las aceptadas; Falta confirmar la compatibilidad salarial."
+B242,BOf432,0.0,0.0,7,2,1,1,1,1,1,-1,4,0,baja,"No acredita Pandas, Power BI, Python, SQL; Falta confirmar la compatibilidad salarial."
+B183,BOf404,1.0,0.0,3,1,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Pandas, Spark."
+B242,BOf510,1.0,1.0,7,6,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B021,BOf056,0.75,0.5,1,3,1,1,1,1,1,-1,2,0,media,No acredita SQL; Tiene 1 años frente a 3 solicitados; Falta confirmar la compatibilidad salarial.
+B347,BOf633,0.0,0.0,5,0,1,-1,1,1,1,1,3,1,baja,"No acredita Python, SQL, Spark; No consta el nivel de inglés."
+B006,BOf069,0.6667,1.0,2,6,1,1,1,0,1,1,2,0,baja,No acredita SQL; Tiene 2 años frente a 6 solicitados; La jornada parcial no figura entre las aceptadas.
+B188,BOf444,0.0,0.0,5,0,1,1,1,0,1,-1,1,0,baja,No acredita Active Directory; La jornada parcial no figura entre las aceptadas; Falta confirmar la compatibilidad salarial.
+B106,BOf169,1.0,1.0,7,6,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B139,BOf029,0.5,0.0,2,6,1,1,0,1,1,1,2,0,baja,No acredita Spring; Tiene 2 años frente a 6 solicitados; La ciudad Barcelona no figura entre las aceptadas.
+B056,BOf087,1.0,0.5,7,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables SQL.
+B032,BOf065,1.0,1.0,5,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B153,BOf173,0.0,0.0,5,3,1,0,1,1,0,-1,2,0,baja,No acredita ITIL; La modalidad remoto no figura entre las aceptadas; El nivel de inglés es inferior al solicitado; Falta confirmar la compatibilidad salarial.
+B259,BOf371,0.0,0.0,2,1,1,1,0,1,1,-1,1,0,baja,No acredita Java; La ciudad Madrid no figura entre las aceptadas; Falta confirmar la compatibilidad salarial.
+B095,BOf326,0.0,0.5,0,2,1,-1,1,1,1,-1,5,1,baja,"No acredita Firewall, Python, Respuesta incidentes, SIEM; Tiene 0 años frente a 2 solicitados; No consta el nivel de inglés; Falta confirmar la compatibilidad salarial."
+B106,BOf161,1.0,0.5,7,0,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B212,BOf392,0.5,0.5,7,2,-1,1,1,1,1,1,1,1,media,No acredita Docker; No consta la titulación.
+B040,BOf274,0.0,0.0,7,5,-1,1,1,1,0,1,2,1,baja,"No acredita AWS, Redes; La modalidad presencial no figura entre las aceptadas; No consta la titulación."
+B178,BOf340,0.5,0.5,5,3,1,-1,1,1,1,1,1,1,media,No acredita Respuesta incidentes; No consta el nivel de inglés.
+B083,BOf162,1.0,1.0,7,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B077,BOf177,1.0,0.5,7,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Ticketing.
+B018,BOf272,1.0,0.0,5,5,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables AWS, Redes."
+B375,BOf623,1.0,0.0,5,5,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B106,BOf332,0.5,0.5,7,0,1,1,1,1,1,-1,1,0,media,No acredita SIEM; Falta confirmar la compatibilidad salarial.
+B093,BOf180,0.75,1.0,0,1,1,1,1,1,1,1,2,0,media,No acredita Active Directory; Tiene 0 años frente a 1 solicitados.
+B238,BOf476,1.0,1.0,5,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B212,BOf535,1.0,0.0,7,3,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables SIEM, Wireshark."
+B161,BOf197,0.0,0.0,1,6,-1,1,0,1,0,-1,3,1,baja,"No acredita Ticketing, Windows; Tiene 1 años frente a 6 solicitados; La ciudad Madrid no figura entre las aceptadas; La modalidad hibrido no figura entre las aceptadas; No consta la titulación; Falta confirmar la compatibilidad salarial."
+B032,BOf018,1.0,1.0,5,5,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B154,BOf290,0.75,1.0,3,2,0,-1,1,1,0,1,2,1,baja,La titulación no figura entre las admitidas; La modalidad hibrido no figura entre las aceptadas; No acredita Python; No consta el nivel de inglés.
+B266,BOf555,1.0,0.0,1,6,1,1,1,1,1,1,1,0,baja,Tiene 1 años frente a 6 solicitados.
+B242,BOf481,1.0,1.0,7,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B055,BOf089,0.5,1.0,2,1,1,1,1,1,0,-1,1,0,baja,La modalidad presencial no figura entre las aceptadas; No acredita Pandas; Falta confirmar la compatibilidad salarial.
+B015,BOf262,0.5,0.0,5,0,1,1,1,1,1,-1,1,0,media,No acredita Ansible; Falta confirmar la compatibilidad salarial.
+B032,BOf033,1.0,1.0,5,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B162,BOf342,1.0,0.5,3,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Wireshark.
+B060,BOf005,1.0,0.5,7,1,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B073,BOf171,1.0,0.5,7,6,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables ITIL.
+B044,BOf005,1.0,0.5,1,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables JavaScript.
+B056,BOf142,0.6667,0.5,7,0,1,1,1,1,1,1,1,0,media,No acredita Excel.
+B346,BOf567,0.0,0.0,3,0,1,-1,1,1,1,-1,4,1,baja,"No acredita JavaScript, REST, SQL, Spring; No consta el nivel de inglés; Falta confirmar la compatibilidad salarial."
+B030,BOf026,0.6667,0.5,1,2,-1,-1,1,1,1,1,2,2,media,No acredita Docker; Tiene 1 años frente a 2 solicitados; No consta la titulación; No consta el nivel de inglés.
+B078,BOf112,0.0,0.0,7,5,1,-1,1,0,0,-1,3,1,baja,"No acredita ETL, Excel, Power BI; La jornada completa no figura entre las aceptadas; La modalidad remoto no figura entre las aceptadas; No consta el nivel de inglés; Falta confirmar la compatibilidad salarial."
+B234,BOf554,0.5,0.5,0,1,-1,1,1,1,1,-1,2,1,media,No acredita Wireshark; Tiene 0 años frente a 1 solicitados; No consta la titulación; Falta confirmar la compatibilidad salarial.
+B100,BOf162,1.0,1.0,3,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B045,BOf137,0.75,0.5,5,2,1,1,1,1,1,-1,1,0,media,No acredita ETL; Falta confirmar la compatibilidad salarial.
+B362,BOf742,1.0,1.0,7,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B132,BOf259,1.0,1.0,7,6,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B030,BOf016,0.6667,0.5,1,3,1,-1,1,1,1,1,2,1,media,No acredita Spring; Tiene 1 años frente a 3 solicitados; No consta el nivel de inglés.
+B183,BOf366,1.0,0.5,3,1,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B018,BOf025,1.0,0.5,5,0,-1,1,0,1,1,-1,0,1,baja,La ciudad Valencia no figura entre las aceptadas; No consta la titulación; Falta confirmar la compatibilidad salarial.
+B100,BOf351,1.0,0.0,3,0,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B304,BOf591,0.5,0.0,1,3,1,1,1,1,1,1,2,0,media,No acredita Java; Tiene 1 años frente a 3 solicitados.
+B099,BOf220,1.0,0.5,3,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Bash.
+B294,BOf684,0.5,0.0,7,6,1,-1,1,1,1,1,1,1,media,No acredita Ansible; No consta el nivel de inglés.
+B200,BOf451,0.0,0.0,7,6,1,1,1,1,1,1,2,0,baja,"No acredita Office, Redes."
+B205,BOf398,1.0,0.0,5,3,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Docker, JavaScript."
+B350,BOf728,0.0,0.0,0,6,0,1,1,1,0,1,4,0,baja,"No acredita Python, Wireshark; Tiene 0 años frente a 6 solicitados; La titulación no figura entre las admitidas; La modalidad remoto no figura entre las aceptadas."
+B266,BOf416,0.0,0.0,1,3,0,1,0,1,1,1,6,0,baja,"No acredita Git, Pandas, Power BI, Spark; La titulación no figura entre las admitidas; La ciudad Madrid no figura entre las aceptadas; Tiene 1 años frente a 3 solicitados."
+B369,BOf741,1.0,0.5,1,3,1,1,1,1,1,1,1,0,media,Tiene 1 años frente a 3 solicitados.
+B134,BOf049,0.25,0.0,3,2,-1,1,1,1,1,0,3,1,baja,"No acredita Git, Python, SQL; El salario de 32000 euros es inferior al mínimo de 34000; No consta la titulación."
+B283,BOf591,1.0,1.0,3,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B140,BOf225,1.0,1.0,0,3,-1,1,1,0,1,-1,1,1,baja,Tiene 0 años frente a 3 solicitados; La jornada parcial no figura entre las aceptadas; No consta la titulación; Falta confirmar la compatibilidad salarial.
+B045,BOf033,0.0,0.0,5,3,-1,1,1,1,1,1,2,1,baja,"No acredita Python, Spring; No consta la titulación."
+B116,BOf157,1.0,0.0,7,5,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Active Directory, Windows."
+B191,BOf385,1.0,1.0,5,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B041,BOf291,0.25,0.0,0,0,0,1,0,0,1,1,4,0,baja,"No acredita IAM, Redes, Respuesta incidentes; La titulación no figura entre las admitidas; La ciudad Madrid no figura entre las aceptadas; La jornada parcial no figura entre las aceptadas."
+B364,BOf724,1.0,0.5,2,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Python.
+B282,BOf589,1.0,1.0,1,2,1,1,1,1,1,-1,1,0,media,Tiene 1 años frente a 2 solicitados; Falta confirmar la compatibilidad salarial.
+B025,BOf035,1.0,1.0,1,3,1,1,1,1,1,-1,1,0,media,Tiene 1 años frente a 3 solicitados; Falta confirmar la compatibilidad salarial.
+B030,BOf024,0.6667,1.0,1,3,-1,-1,1,1,1,1,2,2,media,No acredita REST; Tiene 1 años frente a 3 solicitados; No consta la titulación; No consta el nivel de inglés.
+B199,BOf398,1.0,1.0,5,3,-1,1,1,1,1,1,0,1,media,No consta la titulación.
+B119,BOf284,0.5,1.0,3,2,-1,1,1,1,1,1,1,1,media,No acredita Redes; No consta la titulación.
+B334,BOf646,1.0,0.0,1,1,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B274,BOf554,0.5,0.5,1,1,1,1,1,1,1,-1,1,0,media,No acredita Wireshark; Falta confirmar la compatibilidad salarial.
+B073,BOf284,0.5,0.5,7,2,-1,1,1,1,1,1,1,1,media,No acredita Kubernetes; No consta la titulación.
+B357,BOf662,0.6667,0.5,1,2,-1,1,1,1,1,-1,2,1,media,No acredita Hardware; Tiene 1 años frente a 2 solicitados; No consta la titulación; Falta confirmar la compatibilidad salarial.
+B119,BOf304,0.0,0.0,3,5,1,1,1,1,1,-1,2,0,baja,No acredita Wireshark; Tiene 3 años frente a 5 solicitados; Falta confirmar la compatibilidad salarial.
+B359,BOf704,1.0,0.5,7,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Bash.
+B322,BOf741,1.0,0.0,7,3,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Respuesta incidentes, SIEM."
+B082,BOf221,1.0,0.0,5,5,1,1,0,1,0,1,0,0,baja,La ciudad Valencia no figura entre las aceptadas; La modalidad hibrido no figura entre las aceptadas.
+B190,BOf398,1.0,1.0,2,3,1,1,1,1,1,1,1,0,media,Tiene 2 años frente a 3 solicitados.
+B056,BOf126,0.75,0.5,7,6,1,1,1,1,1,1,1,0,media,No acredita Excel.
+B002,BOf330,0.0,0.5,1,0,0,1,1,1,0,-1,2,0,baja,No acredita IAM; La titulación no figura entre las admitidas; La modalidad remoto no figura entre las aceptadas; Falta confirmar la compatibilidad salarial.
+B124,BOf286,1.0,1.0,5,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B151,BOf298,1.0,0.5,2,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables IAM.
+B146,BOf292,1.0,1.0,0,2,-1,1,1,1,1,-1,1,1,media,Tiene 0 años frente a 2 solicitados; No consta la titulación; Falta confirmar la compatibilidad salarial.
+B246,BOf483,1.0,1.0,2,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B302,BOf561,1.0,0.0,0,0,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Java, REST."
+B369,BOf631,0.0,0.0,1,2,1,1,0,0,1,1,3,0,baja,"No acredita Pandas, SQL; La ciudad Valencia no figura entre las aceptadas; La jornada completa no figura entre las aceptadas; Tiene 1 años frente a 2 solicitados."
+B132,BOf287,1.0,1.0,7,5,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B175,BOf294,1.0,1.0,7,6,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B125,BOf162,1.0,0.5,7,1,1,1,0,0,1,0,0,0,baja,La ciudad Valencia no figura entre las aceptadas; La jornada completa no figura entre las aceptadas; El salario de 28000 euros es inferior al mínimo de 34000.
+B007,BOf087,1.0,0.5,5,0,-1,1,1,1,1,1,0,1,media,No consta la titulación.
+B156,BOf201,0.5,0.0,5,3,-1,1,1,1,1,1,1,1,media,No acredita Office; No consta la titulación.
+B003,BOf068,1.0,1.0,0,2,1,1,1,1,1,-1,1,0,media,Tiene 0 años frente a 2 solicitados; Falta confirmar la compatibilidad salarial.
+B082,BOf159,1.0,1.0,5,0,1,-1,0,0,1,-1,0,1,baja,La ciudad Valencia no figura entre las aceptadas; La jornada completa no figura entre las aceptadas; No consta el nivel de inglés; Falta confirmar la compatibilidad salarial.
+B163,BOf318,1.0,0.5,3,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables SIEM.
+B074,BOf240,0.0,0.0,7,1,1,0,1,1,1,1,5,0,baja,"No acredita Ansible, Bash, Docker, Kubernetes; El nivel de inglés es inferior al solicitado."
+B154,BOf350,1.0,1.0,3,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B144,BOf181,0.0,0.5,3,0,1,1,1,0,0,1,4,0,baja,"No acredita Active Directory, Hardware, ITIL, Office; La jornada completa no figura entre las aceptadas; La modalidad presencial no figura entre las aceptadas."
+B238,BOf475,1.0,1.0,5,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B168,BOf175,0.5,0.0,1,6,1,1,0,1,1,-1,2,0,baja,No acredita Linux; Tiene 1 años frente a 6 solicitados; La ciudad Madrid no figura entre las aceptadas; Falta confirmar la compatibilidad salarial.
+B158,BOf294,1.0,0.5,5,6,1,1,1,1,0,1,1,0,baja,La modalidad remoto no figura entre las aceptadas; Tiene 5 años frente a 6 solicitados.
+B136,BOf226,0.6667,1.0,2,0,1,1,1,1,1,-1,1,0,media,No acredita AWS; Falta confirmar la compatibilidad salarial.
+B189,BOf498,0.5,0.0,5,5,1,1,1,1,1,-1,1,0,media,No acredita Kubernetes; Falta confirmar la compatibilidad salarial.
+B175,BOf162,1.0,0.0,7,1,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Office, Windows."
+B178,BOf306,0.0,1.0,5,2,1,1,1,0,1,-1,3,0,baja,"No acredita Python, Respuesta incidentes, SIEM; La jornada completa no figura entre las aceptadas; Falta confirmar la compatibilidad salarial."
+B234,BOf550,0.5,0.0,0,2,-1,1,0,1,1,1,3,1,baja,"No acredita Firewall, Python; La ciudad Barcelona no figura entre las aceptadas; Tiene 0 años frente a 2 solicitados; No consta la titulación."
+B121,BOf279,0.5,1.0,1,3,1,1,1,0,1,1,3,0,baja,"No acredita AWS, Ansible; La jornada completa no figura entre las aceptadas; Tiene 1 años frente a 3 solicitados."
+B309,BOf633,1.0,0.5,3,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables ETL.
+B079,BOf289,0.5,0.0,1,3,1,1,1,1,1,1,2,0,media,No acredita Python; Tiene 1 años frente a 3 solicitados.
+B065,BOf127,1.0,0.5,2,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Spark.
+B010,BOf352,0.0,0.0,0,1,1,1,1,0,1,-1,5,0,baja,"No acredita Firewall, Linux, Respuesta incidentes, Wireshark; La jornada parcial no figura entre las aceptadas; Tiene 0 años frente a 1 solicitados; Falta confirmar la compatibilidad salarial."
+B099,BOf263,0.5,0.0,3,2,1,1,1,1,1,1,1,0,media,No acredita AWS.
+B289,BOf651,0.0,0.0,0,5,1,1,0,0,1,-1,2,0,baja,No acredita Ticketing; Tiene 0 años frente a 5 solicitados; La ciudad Valencia no figura entre las aceptadas; La jornada completa no figura entre las aceptadas; Falta confirmar la compatibilidad salarial.
+B340,BOf645,0.5,0.5,1,2,1,1,1,1,1,-1,2,0,media,No acredita Office; Tiene 1 años frente a 2 solicitados; Falta confirmar la compatibilidad salarial.
+B125,BOf207,1.0,0.5,7,5,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Hardware.
+B324,BOf661,1.0,0.5,7,6,1,-1,1,1,1,1,0,1,media,No consta el nivel de inglés.
+B071,BOf093,1.0,1.0,3,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B160,BOf023,0.3333,0.0,2,3,-1,1,1,1,1,1,3,1,baja,"No acredita JavaScript, REST; Tiene 2 años frente a 3 solicitados; No consta la titulación."
+B049,BOf098,1.0,1.0,1,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B178,BOf083,0.0,0.0,5,5,1,-1,1,1,1,1,4,1,baja,"No acredita Excel, Pandas, Power BI, Spark; No consta el nivel de inglés."
+B112,BOf232,1.0,1.0,7,3,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B134,BOf197,0.0,0.0,3,6,-1,1,1,1,1,-1,3,1,baja,"No acredita Ticketing, Windows; Tiene 3 años frente a 6 solicitados; No consta la titulación; Falta confirmar la compatibilidad salarial."
+B088,BOf145,1.0,1.0,3,3,1,1,0,1,0,1,0,0,baja,La ciudad Barcelona no figura entre las aceptadas; La modalidad presencial no figura entre las aceptadas.
+B324,BOf695,0.0,0.0,7,0,1,1,1,1,1,0,2,0,baja,"No acredita AWS, Ansible; El salario de 30000 euros es inferior al mínimo de 34000."
+B320,BOf630,0.6667,0.5,2,1,1,0,1,1,1,-1,2,0,media,No acredita ETL; El nivel de inglés es inferior al solicitado; Falta confirmar la compatibilidad salarial.
+B147,BOf297,0.5,0.5,5,0,1,1,1,1,0,-1,1,0,baja,La modalidad remoto no figura entre las aceptadas; No acredita SIEM; Falta confirmar la compatibilidad salarial.
+B303,BOf623,1.0,0.0,5,5,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Git, Pandas."
+B073,BOf223,0.5,0.0,7,1,-1,1,1,1,1,-1,1,1,media,No acredita Kubernetes; No consta la titulación; Falta confirmar la compatibilidad salarial.
+B175,BOf160,0.25,0.0,7,2,0,1,1,1,1,1,4,0,baja,"No acredita Active Directory, ITIL, Ticketing; La titulación no figura entre las admitidas."
+B117,BOf349,1.0,0.0,1,2,1,1,1,1,1,-1,1,0,media,Tiene 1 años frente a 2 solicitados; Falta confirmar la compatibilidad salarial.
+B319,BOf611,1.0,0.5,3,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Power BI.
+B053,BOf082,1.0,1.0,5,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B011,BOf048,0.5,0.5,1,0,1,1,1,1,1,-1,1,0,media,No acredita Python; Falta confirmar la compatibilidad salarial.
+B148,BOf245,0.0,0.0,7,6,-1,1,1,1,1,1,1,1,baja,No acredita Windows; No consta la titulación.
+B170,BOf342,1.0,0.5,7,1,-1,1,1,1,1,1,0,1,media,No consta la titulación.
+B202,BOf474,0.0,0.0,0,3,0,1,1,1,1,-1,4,0,baja,"No acredita Active Directory, Hardware; Tiene 0 años frente a 3 solicitados; La titulación no figura entre las admitidas; Falta confirmar la compatibilidad salarial."
+B142,BOf281,1.0,1.0,1,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B260,BOf476,0.6667,0.0,5,2,1,1,1,1,1,1,1,0,media,No acredita ITIL.
+B083,BOf264,0.0,0.5,7,6,1,1,1,1,1,-1,1,0,baja,No acredita Ansible; Falta confirmar la compatibilidad salarial.
+B106,BOf205,1.0,1.0,7,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B272,BOf534,1.0,0.5,2,3,1,-1,1,1,1,-1,1,1,media,Tiene 2 años frente a 3 solicitados; No consta el nivel de inglés; Falta confirmar la compatibilidad salarial.
+B125,BOf152,0.0,0.0,7,2,1,1,1,1,1,0,1,0,baja,No acredita Ticketing; El salario de 32000 euros es inferior al mínimo de 34000.
+B063,BOf289,0.5,0.0,2,3,1,1,1,1,1,-1,2,0,media,No acredita Linux; Tiene 2 años frente a 3 solicitados; Falta confirmar la compatibilidad salarial.
+B071,BOf097,1.0,1.0,3,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B362,BOf739,1.0,1.0,7,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B116,BOf280,1.0,0.0,7,3,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B055,BOf173,0.0,0.0,2,3,1,1,1,1,1,-1,2,0,baja,No acredita ITIL; Tiene 2 años frente a 3 solicitados; Falta confirmar la compatibilidad salarial.
+B166,BOf050,0.5,0.0,5,3,1,1,1,1,1,-1,1,0,media,No acredita Docker; Falta confirmar la compatibilidad salarial.
+B070,BOf094,1.0,1.0,7,6,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B147,BOf214,0.25,0.0,5,2,1,1,1,1,0,-1,3,0,baja,"No acredita ITIL, Ticketing, Windows; La modalidad remoto no figura entre las aceptadas; Falta confirmar la compatibilidad salarial."
+B140,BOf240,1.0,1.0,0,1,1,-1,1,1,1,1,1,1,media,Tiene 0 años frente a 1 solicitados; No consta el nivel de inglés.
+B124,BOf119,0.0,0.0,5,0,1,1,0,0,0,-1,1,0,baja,No acredita Pandas; La ciudad Barcelona no figura entre las aceptadas; La jornada parcial no figura entre las aceptadas; La modalidad presencial no figura entre las aceptadas; Falta confirmar la compatibilidad salarial.
+B027,BOf063,1.0,1.0,0,2,0,1,0,0,0,1,2,0,baja,La titulación no figura entre las admitidas; La ciudad Madrid no figura entre las aceptadas; La jornada completa no figura entre las aceptadas; La modalidad presencial no figura entre las aceptadas; Tiene 0 años frente a 2 solicitados.
+B034,BOf149,0.0,0.0,7,3,1,1,0,0,1,-1,1,0,baja,No acredita Office; La ciudad Madrid no figura entre las aceptadas; La jornada completa no figura entre las aceptadas; Falta confirmar la compatibilidad salarial.
+B228,BOf459,0.6667,1.0,1,1,1,1,1,1,1,-1,1,0,media,No acredita ITIL; Falta confirmar la compatibilidad salarial.
+B032,BOf066,1.0,1.0,5,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B075,BOf241,0.5,0.5,1,2,-1,1,1,1,1,-1,2,1,media,No acredita Kubernetes; Tiene 1 años frente a 2 solicitados; No consta la titulación; Falta confirmar la compatibilidad salarial.
+B367,BOf739,0.6667,1.0,1,2,1,1,1,1,1,1,2,0,media,No acredita Wireshark; Tiene 1 años frente a 2 solicitados.
+B276,BOf541,1.0,1.0,1,3,1,1,1,1,1,1,1,0,media,Tiene 1 años frente a 3 solicitados.
+B071,BOf088,1.0,1.0,3,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B076,BOf159,1.0,1.0,0,0,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B106,BOf185,1.0,0.5,7,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Hardware.
+B111,BOf239,1.0,0.5,7,5,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Docker.
+B119,BOf282,0.3333,0.5,3,6,-1,1,1,1,1,1,3,1,baja,"No acredita Bash, Redes; Tiene 3 años frente a 6 solicitados; No consta la titulación."
+B072,BOf050,0.5,0.0,2,3,-1,1,0,1,0,-1,2,1,baja,La ciudad Barcelona no figura entre las aceptadas; La modalidad presencial no figura entre las aceptadas; No acredita Docker; Tiene 2 años frente a 3 solicitados; No consta la titulación; Falta confirmar la compatibilidad salarial.
+B070,BOf114,1.0,1.0,7,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B092,BOf340,0.5,0.0,0,3,1,1,1,1,0,1,2,0,baja,Tiene 0 años frente a 3 solicitados; La modalidad remoto no figura entre las aceptadas; No acredita Respuesta incidentes.
+B050,BOf162,0.0,0.0,2,1,1,1,1,1,1,1,1,0,baja,No acredita Linux.
+B150,BOf201,0.5,0.0,2,3,-1,1,1,1,1,1,2,1,media,No acredita Office; Tiene 2 años frente a 3 solicitados; No consta la titulación.
+B359,BOf709,1.0,0.0,7,6,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Docker, Redes."
+B153,BOf185,0.0,0.0,5,1,0,1,1,1,0,-1,5,0,baja,"No acredita Active Directory, ITIL, Redes, Windows; La titulación no figura entre las admitidas; La modalidad remoto no figura entre las aceptadas; Falta confirmar la compatibilidad salarial."
+B291,BOf564,1.0,1.0,3,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B364,BOf722,1.0,0.5,2,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Redes.
+B192,BOf398,1.0,1.0,7,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B309,BOf572,0.75,0.0,3,2,1,1,1,1,1,-1,1,0,media,No acredita Docker; Falta confirmar la compatibilidad salarial.
+B177,BOf346,1.0,1.0,2,1,1,1,0,1,1,-1,0,0,baja,La ciudad Barcelona no figura entre las aceptadas; Falta confirmar la compatibilidad salarial.
+B137,BOf064,0.0,0.0,2,5,1,1,1,0,0,1,3,0,baja,"No acredita JavaScript, SQL; Tiene 2 años frente a 5 solicitados; La jornada parcial no figura entre las aceptadas; La modalidad remoto no figura entre las aceptadas."
+B194,BOf379,0.5,0.5,1,5,0,1,1,0,1,1,3,0,baja,No acredita Docker; Tiene 1 años frente a 5 solicitados; La titulación no figura entre las admitidas; La jornada completa no figura entre las aceptadas.
+B160,BOf056,0.0,0.5,2,3,-1,1,0,0,1,1,5,1,baja,"No acredita Docker, Java, JavaScript, SQL; La ciudad Madrid no figura entre las aceptadas; La jornada completa no figura entre las aceptadas; Tiene 2 años frente a 3 solicitados; No consta la titulación."
+B015,BOf002,1.0,0.0,5,6,1,1,0,0,1,-1,1,0,baja,La ciudad Madrid no figura entre las aceptadas; La jornada completa no figura entre las aceptadas; Tiene 5 años frente a 6 solicitados; Falta confirmar la compatibilidad salarial.
+B080,BOf054,0.0,0.0,3,2,1,1,1,1,1,1,1,0,baja,No acredita Git.
+B365,BOf741,1.0,1.0,3,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B238,BOf467,1.0,1.0,5,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B191,BOf388,1.0,1.0,5,5,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B138,BOf042,0.0,0.0,2,3,-1,1,1,1,1,1,4,1,baja,"No acredita Docker, Python, REST; Tiene 2 años frente a 3 solicitados; No consta la titulación."
+B332,BOf676,0.5,1.0,0,0,1,1,1,1,1,1,1,0,media,No acredita Hardware.
+B235,BOf522,0.0,0.0,7,1,0,1,1,1,1,-1,5,0,baja,"No acredita Firewall, IAM, Respuesta incidentes, SIEM; La titulación no figura entre las admitidas; Falta confirmar la compatibilidad salarial."
+B037,BOf165,0.0,0.0,1,1,1,1,1,1,0,-1,2,0,baja,"No acredita Active Directory, Office; La modalidad remoto no figura entre las aceptadas; Falta confirmar la compatibilidad salarial."
+B183,BOf398,1.0,0.5,3,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Docker.
+B101,BOf358,0.5,0.0,5,3,0,-1,0,1,1,-1,3,1,baja,"No acredita Firewall, Python; La titulación no figura entre las admitidas; La ciudad Madrid no figura entre las aceptadas; No consta el nivel de inglés; Falta confirmar la compatibilidad salarial."
+B069,BOf115,0.6667,0.0,2,3,1,1,1,1,1,-1,2,0,media,No acredita Git; Tiene 2 años frente a 3 solicitados; Falta confirmar la compatibilidad salarial.
+B175,BOf322,1.0,1.0,7,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B066,BOf065,1.0,0.0,2,0,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Docker, Java."
+B036,BOf112,0.0,0.5,3,5,0,1,1,1,0,-1,5,0,baja,"No acredita ETL, Excel, Power BI; La titulación no figura entre las admitidas; La modalidad remoto no figura entre las aceptadas; Tiene 3 años frente a 5 solicitados; Falta confirmar la compatibilidad salarial."
+B294,BOf657,0.0,0.0,7,6,1,1,1,1,1,1,2,0,baja,"No acredita ITIL, Linux."
+B085,BOf164,1.0,1.0,5,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B366,BOf727,1.0,0.5,5,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Firewall.
+B263,BOf481,0.5,0.0,1,3,1,1,1,1,1,1,2,0,media,No acredita Ansible; Tiene 1 años frente a 3 solicitados.
+B280,BOf389,0.5,0.0,1,1,1,-1,1,1,1,-1,1,1,media,No acredita Spring; No consta el nivel de inglés; Falta confirmar la compatibilidad salarial.
+B083,BOf286,1.0,0.0,7,2,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables AWS, Docker."
+B013,BOf090,0.5,0.0,5,5,1,1,1,1,1,-1,1,0,media,No acredita Power BI; Falta confirmar la compatibilidad salarial.
+B380,BOf730,1.0,0.0,7,5,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Linux, Redes."
+B175,BOf289,1.0,1.0,7,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B297,BOf573,1.0,1.0,7,6,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B100,BOf205,1.0,1.0,3,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B071,BOf296,0.0,0.0,3,5,1,1,1,1,1,1,5,0,baja,"No acredita Firewall, Linux, SIEM, Wireshark; Tiene 3 años frente a 5 solicitados."
+B325,BOf651,1.0,0.5,5,5,1,1,1,0,1,-1,0,0,baja,La jornada completa no figura entre las aceptadas; Falta confirmar la compatibilidad salarial.
+B346,BOf584,0.0,0.5,3,2,1,-1,1,1,1,1,3,1,baja,"No acredita Git, Python, Spring; No consta el nivel de inglés."
+B146,BOf326,1.0,1.0,0,2,1,1,1,1,1,1,1,0,media,Tiene 0 años frente a 2 solicitados.
+B308,BOf561,0.5,0.0,5,0,1,1,1,1,0,1,1,0,baja,La modalidad remoto no figura entre las aceptadas; No acredita Python.
+B243,BOf486,1.0,0.5,7,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Ansible.
+B106,BOf033,0.0,0.0,7,3,1,1,1,1,1,1,2,0,baja,"No acredita Python, Spring."
+B248,BOf490,0.6667,1.0,7,1,1,1,1,1,1,-1,1,0,media,No acredita Redes; Falta confirmar la compatibilidad salarial.
+B141,BOf257,0.5,1.0,5,1,1,1,1,1,1,1,1,0,media,No acredita Linux.
+B113,BOf233,1.0,1.0,1,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B077,BOf155,1.0,0.5,7,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Ticketing.
+B023,BOf297,0.0,0.5,2,0,1,1,1,1,1,-1,2,0,baja,"No acredita Redes, SIEM; Falta confirmar la compatibilidad salarial."
+B071,BOf127,1.0,1.0,3,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B328,BOf706,1.0,0.0,1,6,1,1,1,1,1,1,1,0,baja,Tiene 1 años frente a 6 solicitados.
+B050,BOf082,1.0,1.0,2,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B100,BOf017,0.0,0.0,3,6,-1,1,1,1,1,1,2,1,baja,No acredita Git; Tiene 3 años frente a 6 solicitados; No consta la titulación.
+B173,BOf340,1.0,0.5,7,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Python.
+B113,BOf010,0.0,0.0,1,5,0,1,1,1,1,1,4,0,baja,"No acredita Java, Spring; Tiene 1 años frente a 5 solicitados; La titulación no figura entre las admitidas."
+B087,BOf326,0.0,0.0,2,2,1,1,1,1,1,-1,4,0,baja,"No acredita Firewall, Python, Respuesta incidentes, SIEM; Falta confirmar la compatibilidad salarial."
+B083,BOf193,1.0,1.0,7,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B321,BOf656,0.75,0.5,2,1,1,1,1,1,1,1,1,0,media,No acredita Hardware.
+B063,BOf041,1.0,0.0,2,3,1,1,1,0,1,-1,1,0,baja,La jornada parcial no figura entre las aceptadas; Tiene 2 años frente a 3 solicitados; Falta confirmar la compatibilidad salarial.
+B063,BOf005,1.0,0.5,2,1,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B297,BOf715,0.5,0.0,7,3,1,1,1,1,1,-1,1,0,media,No acredita Ansible; Falta confirmar la compatibilidad salarial.
+B132,BOf272,1.0,1.0,7,5,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B171,BOf263,0.5,0.0,2,2,1,1,1,1,1,-1,1,0,media,No acredita AWS; Falta confirmar la compatibilidad salarial.
+B134,BOf236,1.0,0.5,3,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Windows.
+B364,BOf741,1.0,1.0,2,3,1,1,1,1,1,1,1,0,media,Tiene 2 años frente a 3 solicitados.
+B176,BOf337,1.0,1.0,5,2,-1,1,1,1,1,1,0,1,media,No consta la titulación.
+B066,BOf096,1.0,1.0,2,1,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B320,BOf591,0.0,0.0,2,3,1,1,0,1,1,1,3,0,baja,"No acredita Git, Java; La ciudad Valencia no figura entre las aceptadas; Tiene 2 años frente a 3 solicitados."
+B150,BOf341,1.0,1.0,2,2,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B296,BOf623,0.0,0.5,0,5,1,1,1,0,1,-1,2,0,baja,No acredita Python; Tiene 0 años frente a 5 solicitados; La jornada completa no figura entre las aceptadas; Falta confirmar la compatibilidad salarial.
+B316,BOf604,1.0,1.0,3,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B142,BOf299,0.25,0.0,1,6,1,1,0,1,1,-1,4,0,baja,"No acredita Firewall, Respuesta incidentes, Wireshark; Tiene 1 años frente a 6 solicitados; La ciudad Valencia no figura entre las aceptadas; Falta confirmar la compatibilidad salarial."
+B362,BOf760,1.0,1.0,7,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B204,BOf367,1.0,0.0,5,5,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Docker, Java."
+B149,BOf287,0.3333,0.0,5,5,1,1,1,0,0,1,2,0,baja,"No acredita Ansible, Windows; La jornada parcial no figura entre las aceptadas; La modalidad remoto no figura entre las aceptadas."
+B341,BOf563,1.0,0.0,0,2,1,1,1,1,1,1,1,0,media,Tiene 0 años frente a 2 solicitados.
+B071,BOf080,1.0,1.0,3,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B212,BOf423,1.0,1.0,7,6,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B175,BOf033,0.5,0.0,7,3,1,1,1,1,1,1,1,0,media,No acredita Spring.
+B289,BOf719,0.25,0.0,0,1,1,1,1,0,1,-1,4,0,baja,"No acredita Kubernetes, Linux, Redes; La jornada completa no figura entre las aceptadas; Tiene 0 años frente a 1 solicitados; Falta confirmar la compatibilidad salarial."
+B332,BOf688,0.5,0.5,0,2,-1,1,1,1,1,-1,2,1,media,No acredita Ansible; Tiene 0 años frente a 2 solicitados; No consta la titulación; Falta confirmar la compatibilidad salarial.
+B168,BOf113,1.0,0.0,1,2,1,1,1,1,1,1,1,0,media,Tiene 1 años frente a 2 solicitados.
+B075,BOf180,1.0,1.0,1,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B333,BOf668,1.0,0.5,2,2,1,1,1,1,1,-1,0,0,media,Falta confirmar la compatibilidad salarial.
+B175,BOf316,1.0,1.0,7,6,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B071,BOf092,1.0,1.0,3,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B315,BOf616,1.0,1.0,3,3,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B255,BOf486,0.5,0.0,1,3,1,1,1,1,1,1,2,0,media,No acredita Bash; Tiene 1 años frente a 3 solicitados.
+B134,BOf262,1.0,1.0,3,0,-1,1,1,1,1,-1,0,1,media,No consta la titulación; Falta confirmar la compatibilidad salarial.
+B313,BOf635,0.6667,0.5,7,1,1,1,1,1,1,1,1,0,media,No acredita Spark.
+B111,BOf177,1.0,0.0,7,0,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Hardware, Ticketing."
+B068,BOf114,0.5,0.5,2,0,1,1,1,1,1,1,1,0,media,No acredita SQL.
+B049,BOf092,1.0,1.0,1,0,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B035,BOf350,0.0,0.0,0,1,1,1,1,0,1,1,4,0,baja,"No acredita Linux, Redes, Respuesta incidentes; La jornada completa no figura entre las aceptadas; Tiene 0 años frente a 1 solicitados."
+B040,BOf035,0.0,0.0,7,3,-1,1,1,1,1,-1,1,1,baja,No acredita Docker; No consta la titulación; Falta confirmar la compatibilidad salarial.
+B226,BOf536,1.0,0.0,7,2,1,1,1,1,1,1,0,0,alta,"Cumple los requisitos obligatorios y las condiciones laborales; no acredita las competencias deseables Python, SIEM."
+B112,BOf284,1.0,1.0,7,2,-1,1,1,1,1,-1,0,1,media,No consta la titulación; Falta confirmar la compatibilidad salarial.
+B042,BOf119,1.0,1.0,7,0,1,0,1,1,1,-1,1,0,media,El nivel de inglés es inferior al solicitado; Falta confirmar la compatibilidad salarial.
+B353,BOf697,1.0,1.0,2,1,1,1,1,1,1,1,0,0,alta,Cumple los requisitos obligatorios y las condiciones laborales.
+B355,BOf645,0.0,0.0,0,2,1,1,1,0,1,1,3,0,baja,"No acredita Office, Ticketing; La jornada parcial no figura entre las aceptadas; Tiene 0 años frente a 2 solicitados."
+B334,BOf651,1.0,0.5,1,5,1,1,0,1,1,-1,1,0,baja,Tiene 1 años frente a 5 solicitados; La ciudad Valencia no figura entre las aceptadas; Falta confirmar la compatibilidad salarial.
+B332,BOf697,0.6667,0.0,0,1,-1,1,1,1,1,1,2,1,media,No acredita Ansible; Tiene 0 años frente a 1 solicitados; No consta la titulación.
+B332,BOf746,1.0,0.0,0,0,-1,1,1,1,1,-1,0,1,media,No consta la titulación; Falta confirmar la compatibilidad salarial.
+B241,BOf391,0.0,0.0,7,2,1,1,1,0,1,-1,2,0,baja,"No acredita Git, Spring; La jornada completa no figura entre las aceptadas; Falta confirmar la compatibilidad salarial."

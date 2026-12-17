@@ -1,0 +1,140 @@
+{
+  "perfil_id": "U66621175e3d4",
+  "oferta_id": "BOf262",
+  "prediccion": {
+    "compatibilidad": "media",
+    "probabilidades": {
+      "alta": 0.022671903594446912,
+      "baja": 0.0007553654483513934,
+      "media": 0.9765727309572017
+    }
+  },
+  "advertencia": "Modelo experimental: etiquetas sintéticas basadas en reglas; probabilidades no calibradas, no probabilidad de contratación.",
+  "caracteristicas": {
+    "skills_obligatorias": 1.0,
+    "skills_deseables": 0.0,
+    "experiencia_candidato": 3,
+    "experiencia_requerida": 0,
+    "titulacion_compatible": 1,
+    "idiomas_compatibles": 1,
+    "ubicacion_compatible": 1,
+    "jornada_compatible": 1,
+    "modalidad_compatible": 1,
+    "salario_compatible": -1,
+    "requisitos_incumplidos": 0,
+    "requisitos_desconocidos": 0
+  },
+  "analisis": {
+    "cumplidas": [
+      "Docker",
+      "Ansible"
+    ],
+    "faltantes": [],
+    "fuentes": [
+      "perfil:U66621175e3d4:tecnica:2258cf208733ea8f",
+      "oferta:BOf262:tecnica:ef209952c04e03fd"
+    ]
+  },
+  "recomendaciones": [
+    "Valorar formación opcional en AWS.",
+    "Valorar formación opcional en Linux.",
+    "Confirmar salario.",
+    "Revisar los requisitos y condiciones antes de decidir si presentar candidatura."
+  ],
+  "fuentes": [
+    "perfil:U66621175e3d4:formacion:3f496f612fedead1",
+    "perfil:U66621175e3d4:preferencias:33004fb2c5a4ac47",
+    "perfil:U66621175e3d4:tecnica:2258cf208733ea8f",
+    "oferta:BOf262:formacion:80f83804e8ddf717",
+    "oferta:BOf262:tecnica:ef209952c04e03fd",
+    "oferta:BOf262:condiciones:0ea6c629a68d14c0"
+  ],
+  "evidencias": [
+    {
+      "id": "perfil:U66621175e3d4:formacion:3f496f612fedead1",
+      "owner": "U66621175e3d4",
+      "type": "perfil",
+      "section": "formacion",
+      "text": "{\"experiencia\": 3, \"ingles\": 1, \"titulacion\": \"ASIR\"}",
+      "score": 0.61917615
+    },
+    {
+      "id": "perfil:U66621175e3d4:preferencias:33004fb2c5a4ac47",
+      "owner": "U66621175e3d4",
+      "type": "perfil",
+      "section": "preferencias",
+      "text": "{\"ciudades\": [\"Barcelona\", \"Madrid\", \"Valencia\"], \"jornadas\": [\"completa\", \"parcial\"], \"modalidades\": [\"presencial\", \"hibrido\", \"remoto\"], \"salario_min\": null}",
+      "score": 0.55209523
+    },
+    {
+      "id": "perfil:U66621175e3d4:tecnica:2258cf208733ea8f",
+      "owner": "U66621175e3d4",
+      "type": "perfil",
+      "section": "tecnica",
+      "text": "{\"area\": \"sistemas\", \"skills\": [\"Ansible\", \"Docker\", \"Bash\", \"Firewall\"]}",
+      "score": 0.54803383
+    },
+    {
+      "id": "oferta:BOf262:formacion:80f83804e8ddf717",
+      "owner": "BOf262",
+      "type": "oferta",
+      "section": "formacion",
+      "text": "{\"experiencia\": 0, \"ingles\": 0, \"titulaciones\": [\"DAM\", \"DAW\", \"ASIR\", \"Grado\"]}",
+      "score": 0.6760648
+    },
+    {
+      "id": "oferta:BOf262:tecnica:ef209952c04e03fd",
+      "owner": "BOf262",
+      "type": "oferta",
+      "section": "tecnica",
+      "text": "{\"area\": \"sistemas\", \"deseables\": [\"AWS\", \"Linux\"], \"obligatorias\": [\"Docker\", \"Ansible\"], \"puesto\": \"Sistemas junior\"}",
+      "score": 0.5574262
+    },
+    {
+      "id": "oferta:BOf262:condiciones:0ea6c629a68d14c0",
+      "owner": "BOf262",
+      "type": "oferta",
+      "section": "condiciones",
+      "text": "{\"ciudad\": \"Barcelona\", \"jornada\": \"parcial\", \"modalidad\": \"hibrido\", \"salario\": null}",
+      "score": 0.53095114
+    }
+  ],
+  "traza": [
+    {
+      "etapa": "rag",
+      "estado": "recuperado",
+      "fuentes": [
+        "perfil:U66621175e3d4:formacion:3f496f612fedead1",
+        "perfil:U66621175e3d4:preferencias:33004fb2c5a4ac47",
+        "perfil:U66621175e3d4:tecnica:2258cf208733ea8f",
+        "oferta:BOf262:formacion:80f83804e8ddf717",
+        "oferta:BOf262:tecnica:ef209952c04e03fd",
+        "oferta:BOf262:condiciones:0ea6c629a68d14c0"
+      ]
+    },
+    {
+      "etapa": "analisis",
+      "intento": 1,
+      "estado": "validado",
+      "respuesta": "{\"cumplidas\": [\"Docker\", \"Ansible\"], \"faltantes\": [], \"fuentes\": [\"E3\", \"E5\"]}"
+    },
+    {
+      "etapa": "ml",
+      "estado": "predicho",
+      "resultado": {
+        "compatibilidad": "media",
+        "probabilidades": {
+          "alta": 0.022671903594446912,
+          "baja": 0.0007553654483513934,
+          "media": 0.9765727309572017
+        }
+      }
+    },
+    {
+      "etapa": "recomendacion",
+      "intento": 1,
+      "estado": "validado",
+      "respuesta": "{\"acciones\":[\"deseable:AWS\",\"deseable:Linux\",\"salario_compatible\",\"revisar\"],\"fuentes\":[\"E1\",\"E2\",\"E3\",\"E4\",\"E5\",\"E6\"]}"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+[
+  {
+    "etapa": "rag",
+    "estado": "recuperado",
+    "fuentes": [
+      "perfil:U9edae822f90f:formacion:07f93ec25f60c214",
+      "perfil:U9edae822f90f:tecnica:98dbecdfe94df322",
+      "perfil:U9edae822f90f:preferencias:33004fb2c5a4ac47",
+      "oferta:BOf054:formacion:8d501750262de05d",
+      "oferta:BOf054:tecnica:f6e3f97a802b28ce",
+      "oferta:BOf054:condiciones:dbc9ce7c97900095"
+    ]
+  },
+  {
+    "etapa": "analisis",
+    "intento": 1,
+    "estado": "rechazado",
+    "error": "Competencias incorrectas",
+    "respuesta": "{\"cumplidas\": [\"Git\"], \"faltantes\": [\"AWS\", \"Docker\", \"Java\"], \"fuentes\": [\"E2\", \"E5\"]}"
+  },
+  {
+    "etapa": "analisis",
+    "intento": 2,
+    "estado": "rechazado",
+    "error": "Competencias incorrectas",
+    "respuesta": "{\"cumplidas\": [\"Git\"], \"faltantes\": [\"AWS\", \"Docker\", \"Java\"], \"fuentes\": [\"E2\", \"E5\"]}"
+  }
+]

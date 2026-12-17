@@ -1,0 +1,142 @@
+{
+  "perfil_id": "B075",
+  "oferta_id": "BOf001",
+  "prediccion": {
+    "compatibilidad": "baja",
+    "probabilidades": {
+      "alta": 3.297387315551013e-16,
+      "baja": 0.9999901710738877,
+      "media": 9.828926112157919e-06
+    }
+  },
+  "advertencia": "Modelo experimental: etiquetas sintéticas basadas en reglas; probabilidades no calibradas, no probabilidad de contratación.",
+  "caracteristicas": {
+    "skills_obligatorias": 0.0,
+    "skills_deseables": 0.0,
+    "experiencia_candidato": 1,
+    "experiencia_requerida": 2,
+    "titulacion_compatible": -1,
+    "idiomas_compatibles": 1,
+    "ubicacion_compatible": 1,
+    "jornada_compatible": 0,
+    "modalidad_compatible": 1,
+    "salario_compatible": -1,
+    "requisitos_incumplidos": 3,
+    "requisitos_desconocidos": 1
+  },
+  "analisis": {
+    "cumplidas": [],
+    "faltantes": [
+      "Spring",
+      "Git"
+    ],
+    "fuentes": [
+      "perfil:B075:tecnica:06ecf408906c45be",
+      "oferta:BOf001:tecnica:2dfb3b0a7fab3fc3"
+    ]
+  },
+  "recomendaciones": [
+    "Desarrollar o acreditar Git.",
+    "Desarrollar o acreditar Spring.",
+    "Acreditar experiencia adicional: constan 1 años frente a 2 solicitados.",
+    "Confirmar titulación.",
+    "Revisar incompatibilidad de jornada.",
+    "Revisar los requisitos y condiciones antes de decidir si presentar candidatura."
+  ],
+  "fuentes": [
+    "perfil:B075:formacion:346e2785d6e01c1f",
+    "perfil:B075:tecnica:06ecf408906c45be",
+    "perfil:B075:preferencias:c8c26c47f438afa0",
+    "oferta:BOf001:formacion:64e30c0c5ec0f3a9",
+    "oferta:BOf001:tecnica:2dfb3b0a7fab3fc3",
+    "oferta:BOf001:condiciones:2aa8ed7e8f96bbf5"
+  ],
+  "evidencias": [
+    {
+      "id": "perfil:B075:formacion:346e2785d6e01c1f",
+      "owner": "B075",
+      "type": "perfil",
+      "section": "formacion",
+      "text": "{\"experiencia\": 1, \"ingles\": 2, \"titulacion\": null}",
+      "score": 0.6159925
+    },
+    {
+      "id": "perfil:B075:tecnica:06ecf408906c45be",
+      "owner": "B075",
+      "type": "perfil",
+      "section": "tecnica",
+      "text": "{\"area\": \"soporte\", \"skills\": [\"Active Directory\", \"Hardware\", \"ITIL\", \"Linux\", \"Office\", \"Redes\", \"Ticketing\", \"Windows\"]}",
+      "score": 0.5573101
+    },
+    {
+      "id": "perfil:B075:preferencias:c8c26c47f438afa0",
+      "owner": "B075",
+      "type": "perfil",
+      "section": "preferencias",
+      "text": "{\"ciudades\": [\"Barcelona\", \"Valencia\", \"Madrid\"], \"jornadas\": [\"parcial\"], \"modalidades\": [\"presencial\", \"remoto\", \"hibrido\"], \"salario_min\": 22000}",
+      "score": 0.5514002
+    },
+    {
+      "id": "oferta:BOf001:formacion:64e30c0c5ec0f3a9",
+      "owner": "BOf001",
+      "type": "oferta",
+      "section": "formacion",
+      "text": "{\"experiencia\": 2, \"ingles\": 2, \"titulaciones\": [\"DAM\", \"DAW\", \"ASIR\", \"Grado\"]}",
+      "score": 0.677981
+    },
+    {
+      "id": "oferta:BOf001:tecnica:2dfb3b0a7fab3fc3",
+      "owner": "BOf001",
+      "type": "oferta",
+      "section": "tecnica",
+      "text": "{\"area\": \"desarrollo\", \"deseables\": [\"SQL\", \"REST\"], \"obligatorias\": [\"Spring\", \"Git\"], \"puesto\": \"Desarrollo intermedio\"}",
+      "score": 0.574013
+    },
+    {
+      "id": "oferta:BOf001:condiciones:2aa8ed7e8f96bbf5",
+      "owner": "BOf001",
+      "type": "oferta",
+      "section": "condiciones",
+      "text": "{\"ciudad\": \"Barcelona\", \"jornada\": \"completa\", \"modalidad\": \"hibrido\", \"salario\": null}",
+      "score": 0.5538523
+    }
+  ],
+  "traza": [
+    {
+      "etapa": "rag",
+      "estado": "recuperado",
+      "fuentes": [
+        "perfil:B075:formacion:346e2785d6e01c1f",
+        "perfil:B075:tecnica:06ecf408906c45be",
+        "perfil:B075:preferencias:c8c26c47f438afa0",
+        "oferta:BOf001:formacion:64e30c0c5ec0f3a9",
+        "oferta:BOf001:tecnica:2dfb3b0a7fab3fc3",
+        "oferta:BOf001:condiciones:2aa8ed7e8f96bbf5"
+      ]
+    },
+    {
+      "etapa": "analisis",
+      "intento": 1,
+      "estado": "validado",
+      "respuesta": "{\"cumplidas\":[],\"faltantes\":[\"Spring\",\"Git\"],\"fuentes\":[\"E2\",\"E5\"]}"
+    },
+    {
+      "etapa": "ml",
+      "estado": "predicho",
+      "resultado": {
+        "compatibilidad": "baja",
+        "probabilidades": {
+          "alta": 3.297387315551013e-16,
+          "baja": 0.9999901710738877,
+          "media": 9.828926112157919e-06
+        }
+      }
+    },
+    {
+      "etapa": "recomendacion",
+      "intento": 1,
+      "estado": "validado",
+      "respuesta": "{\"acciones\":[\"skill:Git\",\"skill:Spring\",\"experiencia\",\"titulacion_compatible\",\"jornada_compatible\",\"revisar\"],\"fuentes\":[\"E1\",\"E2\",\"E3\",\"E4\",\"E5\",\"E6\"]}"
+    }
+  ]
+}

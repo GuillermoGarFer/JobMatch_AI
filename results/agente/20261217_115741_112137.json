@@ -1,0 +1,146 @@
+{
+  "perfil_id": "Uef973dee5aad",
+  "oferta_id": "BOf574",
+  "prediccion": {
+    "compatibilidad": "media",
+    "probabilidades": {
+      "alta": 0.03219839493326517,
+      "baja": 0.0009107800636437655,
+      "media": 0.9668908250030912
+    }
+  },
+  "advertencia": "Modelo experimental: etiquetas sintéticas basadas en reglas; probabilidades no calibradas, no probabilidad de contratación.",
+  "caracteristicas": {
+    "skills_obligatorias": 1.0,
+    "skills_deseables": 1.0,
+    "experiencia_candidato": 4,
+    "experiencia_requerida": 2,
+    "titulacion_compatible": 1,
+    "idiomas_compatibles": 1,
+    "ubicacion_compatible": 1,
+    "jornada_compatible": 1,
+    "modalidad_compatible": 1,
+    "salario_compatible": -1,
+    "requisitos_incumplidos": 0,
+    "requisitos_desconocidos": 0
+  },
+  "analisis": {
+    "cumplidas": [
+      "Python"
+    ],
+    "faltantes": [],
+    "fuentes": [
+      "perfil:Uef973dee5aad:tecnica:852ea9fcf65b140d",
+      "oferta:BOf574:tecnica:a6831c79d42043ed"
+    ]
+  },
+  "recomendaciones": [
+    "Confirmar salario.",
+    "Revisar los requisitos y condiciones antes de decidir si presentar candidatura."
+  ],
+  "fuentes": [
+    "perfil:Uef973dee5aad:formacion:cab214c3b9371243",
+    "perfil:Uef973dee5aad:tecnica:852ea9fcf65b140d",
+    "perfil:Uef973dee5aad:preferencias:33004fb2c5a4ac47",
+    "oferta:BOf574:formacion:b39d912bf4600b26",
+    "oferta:BOf574:tecnica:a6831c79d42043ed",
+    "oferta:BOf574:condiciones:7696348e61cdcc14"
+  ],
+  "evidencias": [
+    {
+      "id": "perfil:Uef973dee5aad:formacion:cab214c3b9371243",
+      "owner": "Uef973dee5aad",
+      "type": "perfil",
+      "section": "formacion",
+      "text": "{\"experiencia\": 4, \"ingles\": null, \"titulacion\": \"DAM\"}",
+      "score": 0.6105548
+    },
+    {
+      "id": "perfil:Uef973dee5aad:tecnica:852ea9fcf65b140d",
+      "owner": "Uef973dee5aad",
+      "type": "perfil",
+      "section": "tecnica",
+      "text": "{\"area\": \"desarrollo\", \"skills\": [\"Docker\", \"Git\", \"Java\", \"Kubernetes\", \"Power BI\", \"Python\"]}",
+      "score": 0.5961826
+    },
+    {
+      "id": "perfil:Uef973dee5aad:preferencias:33004fb2c5a4ac47",
+      "owner": "Uef973dee5aad",
+      "type": "perfil",
+      "section": "preferencias",
+      "text": "{\"ciudades\": [\"Barcelona\", \"Madrid\", \"Valencia\"], \"jornadas\": [\"completa\", \"parcial\"], \"modalidades\": [\"presencial\", \"hibrido\", \"remoto\"], \"salario_min\": null}",
+      "score": 0.55209523
+    },
+    {
+      "id": "oferta:BOf574:formacion:b39d912bf4600b26",
+      "owner": "BOf574",
+      "type": "oferta",
+      "section": "formacion",
+      "text": "{\"experiencia\": 2, \"ingles\": 0, \"titulaciones\": [\"DAM\", \"DAW\", \"ASIR\", \"Grado\"]}",
+      "score": 0.67456734
+    },
+    {
+      "id": "oferta:BOf574:tecnica:a6831c79d42043ed",
+      "owner": "BOf574",
+      "type": "oferta",
+      "section": "tecnica",
+      "text": "{\"area\": \"desarrollo\", \"deseables\": [\"Docker\", \"Git\"], \"obligatorias\": [\"Python\"], \"puesto\": \"Desarrollo intermedio\"}",
+      "score": 0.5847285
+    },
+    {
+      "id": "oferta:BOf574:condiciones:7696348e61cdcc14",
+      "owner": "BOf574",
+      "type": "oferta",
+      "section": "condiciones",
+      "text": "{\"ciudad\": \"Madrid\", \"jornada\": \"parcial\", \"modalidad\": \"remoto\", \"salario\": null}",
+      "score": 0.538276
+    }
+  ],
+  "traza": [
+    {
+      "etapa": "rag",
+      "estado": "recuperado",
+      "fuentes": [
+        "perfil:Uef973dee5aad:formacion:cab214c3b9371243",
+        "perfil:Uef973dee5aad:tecnica:852ea9fcf65b140d",
+        "perfil:Uef973dee5aad:preferencias:33004fb2c5a4ac47",
+        "oferta:BOf574:formacion:b39d912bf4600b26",
+        "oferta:BOf574:tecnica:a6831c79d42043ed",
+        "oferta:BOf574:condiciones:7696348e61cdcc14"
+      ]
+    },
+    {
+      "etapa": "analisis",
+      "estado": "validado",
+      "metodo": "python_determinista",
+      "resultado": {
+        "cumplidas": [
+          "Python"
+        ],
+        "faltantes": [],
+        "fuentes": [
+          "perfil:Uef973dee5aad:tecnica:852ea9fcf65b140d",
+          "oferta:BOf574:tecnica:a6831c79d42043ed"
+        ]
+      }
+    },
+    {
+      "etapa": "ml",
+      "estado": "predicho",
+      "resultado": {
+        "compatibilidad": "media",
+        "probabilidades": {
+          "alta": 0.03219839493326517,
+          "baja": 0.0009107800636437655,
+          "media": 0.9668908250030912
+        }
+      }
+    },
+    {
+      "etapa": "recomendacion",
+      "intento": 1,
+      "estado": "validado",
+      "respuesta": "{\"acciones\":[\"salario_compatible\",\"revisar\"],\"fuentes\":[\"E1\",\"E2\",\"E3\",\"E4\",\"E5\",\"E6\"]}"
+    }
+  ]
+}

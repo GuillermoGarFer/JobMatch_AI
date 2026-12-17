@@ -1,0 +1,137 @@
+{
+  "perfil_id": "B283",
+  "oferta_id": "BOf591",
+  "prediccion": {
+    "compatibilidad": "alta",
+    "probabilidades": {
+      "alta": 0.9519953815346701,
+      "baja": 0.00012570668542166081,
+      "media": 0.04787891177990833
+    }
+  },
+  "advertencia": "Modelo experimental: etiquetas sintéticas basadas en reglas; probabilidades no calibradas, no probabilidad de contratación.",
+  "caracteristicas": {
+    "skills_obligatorias": 1.0,
+    "skills_deseables": 1.0,
+    "experiencia_candidato": 3,
+    "experiencia_requerida": 3,
+    "titulacion_compatible": 1,
+    "idiomas_compatibles": 1,
+    "ubicacion_compatible": 1,
+    "jornada_compatible": 1,
+    "modalidad_compatible": 1,
+    "salario_compatible": 1,
+    "requisitos_incumplidos": 0,
+    "requisitos_desconocidos": 0
+  },
+  "analisis": {
+    "cumplidas": [
+      "Java",
+      "Git"
+    ],
+    "faltantes": [],
+    "fuentes": [
+      "perfil:B283:tecnica:dd8d527084d8d706",
+      "oferta:BOf591:tecnica:3ea15f0df1cad812"
+    ]
+  },
+  "recomendaciones": [
+    "Revisar los requisitos y condiciones antes de decidir si presentar candidatura."
+  ],
+  "fuentes": [
+    "perfil:B283:formacion:39827255486f7023",
+    "perfil:B283:preferencias:782518d3106d3a5d",
+    "perfil:B283:tecnica:dd8d527084d8d706",
+    "oferta:BOf591:formacion:21692bec7406a60e",
+    "oferta:BOf591:condiciones:942c1899483b4940",
+    "oferta:BOf591:tecnica:3ea15f0df1cad812"
+  ],
+  "evidencias": [
+    {
+      "id": "perfil:B283:formacion:39827255486f7023",
+      "owner": "B283",
+      "type": "perfil",
+      "section": "formacion",
+      "text": "{\"experiencia\": 3, \"ingles\": 3, \"titulacion\": null}",
+      "score": 0.61433154
+    },
+    {
+      "id": "perfil:B283:preferencias:782518d3106d3a5d",
+      "owner": "B283",
+      "type": "perfil",
+      "section": "preferencias",
+      "text": "{\"ciudades\": [\"Valencia\", \"Barcelona\"], \"jornadas\": [\"completa\"], \"modalidades\": [\"hibrido\", \"presencial\"], \"salario_min\": 18000}",
+      "score": 0.5765277
+    },
+    {
+      "id": "perfil:B283:tecnica:dd8d527084d8d706",
+      "owner": "B283",
+      "type": "perfil",
+      "section": "tecnica",
+      "text": "{\"area\": \"desarrollo\", \"skills\": [\"Git\", \"Java\", \"JavaScript\", \"Python\", \"REST\", \"SQL\", \"Spring\"]}",
+      "score": 0.5719576
+    },
+    {
+      "id": "oferta:BOf591:formacion:21692bec7406a60e",
+      "owner": "BOf591",
+      "type": "oferta",
+      "section": "formacion",
+      "text": "{\"experiencia\": 3, \"ingles\": 1, \"titulaciones\": []}",
+      "score": 0.63453865
+    },
+    {
+      "id": "oferta:BOf591:condiciones:942c1899483b4940",
+      "owner": "BOf591",
+      "type": "oferta",
+      "section": "condiciones",
+      "text": "{\"ciudad\": \"Valencia\", \"jornada\": \"completa\", \"modalidad\": \"presencial\", \"salario\": 36000}",
+      "score": 0.5875317
+    },
+    {
+      "id": "oferta:BOf591:tecnica:3ea15f0df1cad812",
+      "owner": "BOf591",
+      "type": "oferta",
+      "section": "tecnica",
+      "text": "{\"area\": \"desarrollo\", \"deseables\": [\"Spring\", \"JavaScript\"], \"obligatorias\": [\"Java\", \"Git\"], \"puesto\": \"Desarrollo intermedio\"}",
+      "score": 0.5650194
+    }
+  ],
+  "traza": [
+    {
+      "etapa": "rag",
+      "estado": "recuperado",
+      "fuentes": [
+        "perfil:B283:formacion:39827255486f7023",
+        "perfil:B283:preferencias:782518d3106d3a5d",
+        "perfil:B283:tecnica:dd8d527084d8d706",
+        "oferta:BOf591:formacion:21692bec7406a60e",
+        "oferta:BOf591:condiciones:942c1899483b4940",
+        "oferta:BOf591:tecnica:3ea15f0df1cad812"
+      ]
+    },
+    {
+      "etapa": "analisis",
+      "intento": 1,
+      "estado": "validado",
+      "respuesta": "{\"cumplidas\": [\"Java\", \"Git\"], \"faltantes\": [], \"fuentes\": [\"E3\", \"E6\"]}"
+    },
+    {
+      "etapa": "ml",
+      "estado": "predicho",
+      "resultado": {
+        "compatibilidad": "alta",
+        "probabilidades": {
+          "alta": 0.9519953815346701,
+          "baja": 0.00012570668542166081,
+          "media": 0.04787891177990833
+        }
+      }
+    },
+    {
+      "etapa": "recomendacion",
+      "intento": 1,
+      "estado": "validado",
+      "respuesta": "{\"acciones\":[\"revisar\"],\"fuentes\":[\"E1\",\"E2\",\"E3\",\"E4\",\"E5\",\"E6\"]}"
+    }
+  ]
+}

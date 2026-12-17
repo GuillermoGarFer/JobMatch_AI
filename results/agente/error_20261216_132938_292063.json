@@ -1,0 +1,28 @@
+[
+  {
+    "etapa": "rag",
+    "estado": "recuperado",
+    "fuentes": [
+      "perfil:B075:formacion:346e2785d6e01c1f",
+      "perfil:B075:tecnica:06ecf408906c45be",
+      "perfil:B075:preferencias:c8c26c47f438afa0",
+      "oferta:BOf280:formacion:7193d853bbe39578",
+      "oferta:BOf280:tecnica:b7014028f53fb5b0",
+      "oferta:BOf280:condiciones:0ea6c629a68d14c0"
+    ]
+  },
+  {
+    "etapa": "analisis",
+    "intento": 1,
+    "estado": "rechazado",
+    "error": "Competencias incorrectas",
+    "respuesta": "{\"cumplidas\":[\"Redes\"],\"faltantes\":[\"Active Directory\",\"Hardware\",\"ITIL\",\"Linux\",\"Office\",\"Ticketing\",\"Windows\"],\"fuentes\":[\"E2\",\"E5\"]}"
+  },
+  {
+    "etapa": "analisis",
+    "intento": 2,
+    "estado": "rechazado",
+    "error": "Competencias incorrectas",
+    "respuesta": "{\"cumplidas\":[\"Redes\"],\"faltantes\":[\"Active Directory\",\"Hardware\",\"ITIL\",\"Linux\",\"Office\",\"Ticketing\",\"Windows\"],\"fuentes\":[\"E2\",\"E5\"]}"
+  }
+]

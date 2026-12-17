@@ -1,0 +1,10362 @@
+[
+  {
+    "id": "B001",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "Python"
+    ],
+    "experiencia": 7,
+    "titulacion": "DAW",
+    "ingles": 1,
+    "ciudades": [
+      "Madrid",
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "presencial"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B002",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "JavaScript",
+      "Python",
+      "REST",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 1,
+    "titulacion": "DAM",
+    "ingles": 1,
+    "ciudades": [
+      "Barcelona",
+      "Valencia",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B003",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "JavaScript",
+      "Python",
+      "REST",
+      "Spring"
+    ],
+    "experiencia": 0,
+    "titulacion": null,
+    "ingles": null,
+    "ciudades": [
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B004",
+    "area": "desarrollo",
+    "skills": [
+      "Java",
+      "JavaScript",
+      "Python",
+      "REST",
+      "SQL"
+    ],
+    "experiencia": 7,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona",
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B005",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "REST"
+    ],
+    "experiencia": 7,
+    "titulacion": "DAW",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B006",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "JavaScript",
+      "Python",
+      "REST",
+      "Spring"
+    ],
+    "experiencia": 2,
+    "titulacion": "Grado",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B007",
+    "area": "desarrollo",
+    "skills": [
+      "Git",
+      "Java",
+      "JavaScript",
+      "Python",
+      "REST",
+      "SQL"
+    ],
+    "experiencia": 5,
+    "titulacion": null,
+    "ingles": 3,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B008",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "JavaScript",
+      "REST",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 7,
+    "titulacion": null,
+    "ingles": null,
+    "ciudades": [
+      "Valencia",
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B009",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "JavaScript",
+      "Python",
+      "REST",
+      "Spring"
+    ],
+    "experiencia": 1,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Madrid",
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B010",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "JavaScript"
+    ],
+    "experiencia": 0,
+    "titulacion": "DAM",
+    "ingles": 1,
+    "ciudades": [
+      "Madrid",
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B011",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "JavaScript",
+      "REST",
+      "Spring"
+    ],
+    "experiencia": 1,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona",
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B012",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "JavaScript",
+      "Python",
+      "REST",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 5,
+    "titulacion": "DAM",
+    "ingles": null,
+    "ciudades": [
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B013",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "JavaScript",
+      "Python",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 5,
+    "titulacion": "Grado",
+    "ingles": 2,
+    "ciudades": [
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B014",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Java",
+      "JavaScript",
+      "Python",
+      "REST",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 0,
+    "titulacion": "DAW",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B015",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Python",
+      "REST",
+      "Spring"
+    ],
+    "experiencia": 5,
+    "titulacion": "DAM",
+    "ingles": 1,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B016",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "JavaScript",
+      "Python",
+      "REST",
+      "SQL"
+    ],
+    "experiencia": 1,
+    "titulacion": "DAW",
+    "ingles": 1,
+    "ciudades": [
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B017",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "JavaScript",
+      "Python",
+      "REST",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 0,
+    "titulacion": "DAM",
+    "ingles": 3,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B018",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Java",
+      "REST",
+      "SQL"
+    ],
+    "experiencia": 5,
+    "titulacion": null,
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B019",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "JavaScript",
+      "Python",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 1,
+    "titulacion": null,
+    "ingles": null,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B020",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "REST",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 1,
+    "titulacion": null,
+    "ingles": null,
+    "ciudades": [
+      "Valencia",
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B021",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "JavaScript",
+      "REST",
+      "Spring"
+    ],
+    "experiencia": 1,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B022",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Java",
+      "REST",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 2,
+    "titulacion": null,
+    "ingles": null,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B023",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "JavaScript",
+      "Python",
+      "REST",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 2,
+    "titulacion": "DAW",
+    "ingles": 1,
+    "ciudades": [
+      "Madrid",
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B024",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 3,
+    "titulacion": "DAW",
+    "ingles": 2,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B025",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "JavaScript",
+      "Python",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 1,
+    "titulacion": "Grado",
+    "ingles": 2,
+    "ciudades": [
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "hibrido",
+      "presencial"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B026",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "JavaScript",
+      "Python",
+      "REST",
+      "Spring"
+    ],
+    "experiencia": 0,
+    "titulacion": "Grado",
+    "ingles": 2,
+    "ciudades": [
+      "Barcelona",
+      "Valencia",
+      "Madrid"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "hibrido",
+      "remoto"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B027",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "JavaScript",
+      "Python",
+      "REST",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 0,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B028",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "JavaScript",
+      "SQL"
+    ],
+    "experiencia": 1,
+    "titulacion": "Grado",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B029",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "JavaScript",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 5,
+    "titulacion": "DAW",
+    "ingles": null,
+    "ciudades": [
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B030",
+    "area": "desarrollo",
+    "skills": [
+      "Git",
+      "Java",
+      "JavaScript",
+      "Python",
+      "SQL"
+    ],
+    "experiencia": 1,
+    "titulacion": null,
+    "ingles": null,
+    "ciudades": [
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B031",
+    "area": "desarrollo",
+    "skills": [
+      "Java",
+      "JavaScript",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 1,
+    "titulacion": "DAW",
+    "ingles": 3,
+    "ciudades": [
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B032",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "JavaScript",
+      "Python",
+      "REST",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 5,
+    "titulacion": "Grado",
+    "ingles": 3,
+    "ciudades": [
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B033",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "REST"
+    ],
+    "experiencia": 3,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B034",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "JavaScript",
+      "SQL"
+    ],
+    "experiencia": 7,
+    "titulacion": "Grado",
+    "ingles": null,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B035",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Java",
+      "JavaScript",
+      "REST",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 0,
+    "titulacion": "DAW",
+    "ingles": 2,
+    "ciudades": [
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B036",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Python",
+      "REST",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 3,
+    "titulacion": "DAM",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B037",
+    "area": "datos",
+    "skills": [
+      "Excel",
+      "Git",
+      "Pandas",
+      "Python",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 1,
+    "titulacion": "Grado",
+    "ingles": 3,
+    "ciudades": [
+      "Valencia",
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B038",
+    "area": "datos",
+    "skills": [
+      "Excel",
+      "Git",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 3,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B039",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Git",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 5,
+    "titulacion": null,
+    "ingles": 3,
+    "ciudades": [
+      "Madrid",
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B040",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Pandas",
+      "Python",
+      "SQL"
+    ],
+    "experiencia": 7,
+    "titulacion": null,
+    "ingles": 3,
+    "ciudades": [
+      "Madrid",
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B041",
+    "area": "datos",
+    "skills": [
+      "Excel",
+      "Git",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "SQL"
+    ],
+    "experiencia": 0,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B042",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Git",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "SQL"
+    ],
+    "experiencia": 7,
+    "titulacion": "ASIR",
+    "ingles": 1,
+    "ciudades": [
+      "Valencia",
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B043",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Pandas",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 1,
+    "titulacion": "DAW",
+    "ingles": 1,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B044",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Git",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 1,
+    "titulacion": "Grado",
+    "ingles": 2,
+    "ciudades": [
+      "Valencia",
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B045",
+    "area": "datos",
+    "skills": [
+      "Excel",
+      "Pandas",
+      "Power BI",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 5,
+    "titulacion": null,
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B046",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Git",
+      "Pandas",
+      "Power BI",
+      "Python"
+    ],
+    "experiencia": 1,
+    "titulacion": null,
+    "ingles": null,
+    "ciudades": [
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B047",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Git",
+      "Power BI",
+      "Python"
+    ],
+    "experiencia": 0,
+    "titulacion": "Grado",
+    "ingles": 3,
+    "ciudades": [
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B048",
+    "area": "datos",
+    "skills": [
+      "Excel",
+      "Git",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "SQL"
+    ],
+    "experiencia": 0,
+    "titulacion": "DAW",
+    "ingles": 3,
+    "ciudades": [
+      "Valencia",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B049",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Git",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 1,
+    "titulacion": "Grado",
+    "ingles": 3,
+    "ciudades": [
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B050",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Git",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "SQL"
+    ],
+    "experiencia": 2,
+    "titulacion": null,
+    "ingles": 2,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B051",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Git",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 0,
+    "titulacion": "DAW",
+    "ingles": null,
+    "ciudades": [
+      "Valencia",
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B052",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Git",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 7,
+    "titulacion": "DAM",
+    "ingles": 2,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B053",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Git",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 5,
+    "titulacion": "ASIR",
+    "ingles": 2,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B054",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Git",
+      "Pandas",
+      "Power BI"
+    ],
+    "experiencia": 2,
+    "titulacion": "DAM",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B055",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Power BI",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 2,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Valencia",
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B056",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Git",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "Spark"
+    ],
+    "experiencia": 7,
+    "titulacion": "Grado",
+    "ingles": 2,
+    "ciudades": [
+      "Valencia",
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto",
+      "hibrido",
+      "presencial"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B057",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Pandas",
+      "Power BI",
+      "Python"
+    ],
+    "experiencia": 0,
+    "titulacion": null,
+    "ingles": 1,
+    "ciudades": [
+      "Barcelona",
+      "Valencia",
+      "Madrid"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B058",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Git",
+      "Power BI",
+      "Python",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 5,
+    "titulacion": "DAM",
+    "ingles": 1,
+    "ciudades": [
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B059",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Git",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "SQL"
+    ],
+    "experiencia": 7,
+    "titulacion": "DAM",
+    "ingles": 3,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B060",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 7,
+    "titulacion": "DAW",
+    "ingles": 2,
+    "ciudades": [
+      "Madrid",
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B061",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Git",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 2,
+    "titulacion": "Grado",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B062",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Git",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 3,
+    "titulacion": "DAM",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B063",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Git",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 2,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Madrid",
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto",
+      "hibrido",
+      "presencial"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B064",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Git",
+      "Pandas",
+      "SQL"
+    ],
+    "experiencia": 0,
+    "titulacion": "Grado",
+    "ingles": 3,
+    "ciudades": [
+      "Madrid",
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B065",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Git",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "SQL"
+    ],
+    "experiencia": 2,
+    "titulacion": "Grado",
+    "ingles": 1,
+    "ciudades": [
+      "Valencia",
+      "Madrid"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B066",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Git",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 2,
+    "titulacion": "DAW",
+    "ingles": null,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B067",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Git",
+      "Pandas",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 5,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B068",
+    "area": "datos",
+    "skills": [
+      "Excel",
+      "Pandas",
+      "Power BI",
+      "Python"
+    ],
+    "experiencia": 2,
+    "titulacion": "Grado",
+    "ingles": 2,
+    "ciudades": [
+      "Madrid",
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B069",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Pandas",
+      "Python",
+      "Spark"
+    ],
+    "experiencia": 2,
+    "titulacion": "DAW",
+    "ingles": 2,
+    "ciudades": [
+      "Barcelona",
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B070",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Git",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 7,
+    "titulacion": "DAW",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona",
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B071",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Git",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 3,
+    "titulacion": "Grado",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona",
+      "Valencia",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B072",
+    "area": "datos",
+    "skills": [
+      "Pandas",
+      "Power BI",
+      "Python",
+      "Spark"
+    ],
+    "experiencia": 2,
+    "titulacion": null,
+    "ingles": 3,
+    "ciudades": [
+      "Valencia",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B073",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "Linux",
+      "Office",
+      "Redes",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 7,
+    "titulacion": null,
+    "ingles": 2,
+    "ciudades": [
+      "Valencia",
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B074",
+    "area": "soporte",
+    "skills": [
+      "Hardware",
+      "Linux",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 7,
+    "titulacion": "ASIR",
+    "ingles": 1,
+    "ciudades": [
+      "Madrid",
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B075",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "ITIL",
+      "Linux",
+      "Office",
+      "Redes",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 1,
+    "titulacion": null,
+    "ingles": 2,
+    "ciudades": [
+      "Barcelona",
+      "Valencia",
+      "Madrid"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B076",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "ITIL",
+      "Linux",
+      "Office",
+      "Redes",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 0,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Madrid",
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B077",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "ITIL",
+      "Linux",
+      "Office",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 7,
+    "titulacion": "DAW",
+    "ingles": 1,
+    "ciudades": [
+      "Barcelona",
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B078",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Linux",
+      "Redes",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 7,
+    "titulacion": "Grado",
+    "ingles": null,
+    "ciudades": [
+      "Madrid",
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B079",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "ITIL",
+      "Linux",
+      "Office",
+      "Redes",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 1,
+    "titulacion": "DAM",
+    "ingles": 1,
+    "ciudades": [
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B080",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "Office",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 3,
+    "titulacion": null,
+    "ingles": 1,
+    "ciudades": [
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "hibrido",
+      "remoto"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B081",
+    "area": "soporte",
+    "skills": [
+      "Hardware",
+      "Office",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 0,
+    "titulacion": "Grado",
+    "ingles": 2,
+    "ciudades": [
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B082",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "ITIL",
+      "Linux",
+      "Office",
+      "Redes",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 5,
+    "titulacion": "ASIR",
+    "ingles": null,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B083",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "ITIL",
+      "Linux",
+      "Office",
+      "Redes",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 7,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Madrid",
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B084",
+    "area": "soporte",
+    "skills": [
+      "Hardware",
+      "ITIL",
+      "Office",
+      "Ticketing"
+    ],
+    "experiencia": 0,
+    "titulacion": "Grado",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona",
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B085",
+    "area": "soporte",
+    "skills": [
+      "ITIL",
+      "Linux",
+      "Office",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 5,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Madrid",
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B086",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "Office",
+      "Redes"
+    ],
+    "experiencia": 5,
+    "titulacion": "DAM",
+    "ingles": null,
+    "ciudades": [
+      "Madrid",
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B087",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "Office",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 2,
+    "titulacion": "Grado",
+    "ingles": 2,
+    "ciudades": [
+      "Madrid",
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B088",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "ITIL",
+      "Linux",
+      "Office",
+      "Redes",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 3,
+    "titulacion": null,
+    "ingles": null,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B089",
+    "area": "soporte",
+    "skills": [
+      "Hardware",
+      "Linux",
+      "Office",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 3,
+    "titulacion": "DAW",
+    "ingles": 2,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B090",
+    "area": "soporte",
+    "skills": [
+      "Hardware",
+      "Office",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 2,
+    "titulacion": "DAM",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B091",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Office",
+      "Redes",
+      "Ticketing"
+    ],
+    "experiencia": 3,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B092",
+    "area": "soporte",
+    "skills": [
+      "Hardware",
+      "ITIL",
+      "Linux",
+      "Office",
+      "Redes",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 0,
+    "titulacion": "Grado",
+    "ingles": 2,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B093",
+    "area": "soporte",
+    "skills": [
+      "Hardware",
+      "Linux",
+      "Office",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 0,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Madrid",
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B094",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "ITIL",
+      "Linux",
+      "Ticketing"
+    ],
+    "experiencia": 7,
+    "titulacion": "ASIR",
+    "ingles": 2,
+    "ciudades": [
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "presencial"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B095",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "ITIL",
+      "Linux",
+      "Redes",
+      "Ticketing"
+    ],
+    "experiencia": 0,
+    "titulacion": "Grado",
+    "ingles": null,
+    "ciudades": [
+      "Barcelona",
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B096",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "ITIL",
+      "Redes",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 1,
+    "titulacion": "DAW",
+    "ingles": 2,
+    "ciudades": [
+      "Valencia",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B097",
+    "area": "soporte",
+    "skills": [
+      "Hardware",
+      "ITIL",
+      "Linux",
+      "Office",
+      "Redes",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 3,
+    "titulacion": "DAM",
+    "ingles": 1,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B098",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "ITIL",
+      "Linux",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 5,
+    "titulacion": "DAM",
+    "ingles": 2,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B099",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "ITIL",
+      "Linux",
+      "Office",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 3,
+    "titulacion": "DAW",
+    "ingles": 2,
+    "ciudades": [
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B100",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "ITIL",
+      "Linux",
+      "Office",
+      "Redes",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 3,
+    "titulacion": null,
+    "ingles": 1,
+    "ciudades": [
+      "Valencia",
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B101",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "ITIL",
+      "Linux",
+      "Office",
+      "Redes",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 5,
+    "titulacion": "ASIR",
+    "ingles": null,
+    "ciudades": [
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B102",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "ITIL",
+      "Office",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 1,
+    "titulacion": null,
+    "ingles": 3,
+    "ciudades": [
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B103",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "ITIL",
+      "Linux",
+      "Office",
+      "Redes",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 5,
+    "titulacion": "DAM",
+    "ingles": null,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B104",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "ITIL",
+      "Linux",
+      "Redes",
+      "Ticketing"
+    ],
+    "experiencia": 0,
+    "titulacion": "DAM",
+    "ingles": null,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B105",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "ITIL",
+      "Linux"
+    ],
+    "experiencia": 2,
+    "titulacion": null,
+    "ingles": null,
+    "ciudades": [
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B106",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "ITIL",
+      "Linux",
+      "Office",
+      "Redes",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 7,
+    "titulacion": "Grado",
+    "ingles": 2,
+    "ciudades": [
+      "Valencia",
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "presencial",
+      "hibrido",
+      "remoto"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B107",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "ITIL",
+      "Linux",
+      "Office",
+      "Windows"
+    ],
+    "experiencia": 5,
+    "titulacion": "ASIR",
+    "ingles": null,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B108",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "ITIL",
+      "Office",
+      "Redes",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 7,
+    "titulacion": "DAM",
+    "ingles": 2,
+    "ciudades": [
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B109",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Bash",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Windows"
+    ],
+    "experiencia": 3,
+    "titulacion": null,
+    "ingles": null,
+    "ciudades": [
+      "Valencia",
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B110",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Bash",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Redes"
+    ],
+    "experiencia": 0,
+    "titulacion": "Grado",
+    "ingles": null,
+    "ciudades": [
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B111",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Bash",
+      "Kubernetes",
+      "Linux",
+      "Redes"
+    ],
+    "experiencia": 7,
+    "titulacion": "DAM",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona",
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto",
+      "hibrido",
+      "presencial"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B112",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Bash",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 7,
+    "titulacion": null,
+    "ingles": null,
+    "ciudades": [
+      "Barcelona",
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B113",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Bash",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 1,
+    "titulacion": "DAW",
+    "ingles": 2,
+    "ciudades": [
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B114",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Docker",
+      "Linux",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 3,
+    "titulacion": "ASIR",
+    "ingles": 2,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B115",
+    "area": "sistemas",
+    "skills": [
+      "Ansible",
+      "Bash",
+      "Kubernetes",
+      "Linux",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 2,
+    "titulacion": "DAW",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B116",
+    "area": "sistemas",
+    "skills": [
+      "Ansible",
+      "Bash",
+      "Kubernetes",
+      "Redes"
+    ],
+    "experiencia": 7,
+    "titulacion": "DAM",
+    "ingles": 3,
+    "ciudades": [
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B117",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Bash",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 1,
+    "titulacion": "DAW",
+    "ingles": 3,
+    "ciudades": [
+      "Madrid",
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B118",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Redes"
+    ],
+    "experiencia": 7,
+    "titulacion": "DAW",
+    "ingles": null,
+    "ciudades": [
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "presencial",
+      "hibrido",
+      "remoto"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B119",
+    "area": "sistemas",
+    "skills": [
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Windows"
+    ],
+    "experiencia": 3,
+    "titulacion": null,
+    "ingles": 2,
+    "ciudades": [
+      "Barcelona",
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B120",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Bash",
+      "Docker",
+      "Kubernetes",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 2,
+    "titulacion": null,
+    "ingles": null,
+    "ciudades": [
+      "Madrid",
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B121",
+    "area": "sistemas",
+    "skills": [
+      "Bash",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Redes"
+    ],
+    "experiencia": 1,
+    "titulacion": "DAW",
+    "ingles": 3,
+    "ciudades": [
+      "Valencia",
+      "Madrid"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B122",
+    "area": "sistemas",
+    "skills": [
+      "Ansible",
+      "Bash",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 1,
+    "titulacion": null,
+    "ingles": 1,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B123",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Bash",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 5,
+    "titulacion": "Grado",
+    "ingles": 1,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B124",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Bash",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 5,
+    "titulacion": "Grado",
+    "ingles": 3,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B125",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Bash",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 7,
+    "titulacion": null,
+    "ingles": 3,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B126",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Bash",
+      "Linux",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 3,
+    "titulacion": "Grado",
+    "ingles": 2,
+    "ciudades": [
+      "Valencia",
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B127",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Bash",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 2,
+    "titulacion": "Grado",
+    "ingles": 1,
+    "ciudades": [
+      "Barcelona",
+      "Valencia",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B128",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Bash",
+      "Docker",
+      "Kubernetes",
+      "Windows"
+    ],
+    "experiencia": 2,
+    "titulacion": "Grado",
+    "ingles": 1,
+    "ciudades": [
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B129",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Bash",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 2,
+    "titulacion": "Grado",
+    "ingles": 1,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B130",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Kubernetes",
+      "Redes"
+    ],
+    "experiencia": 3,
+    "titulacion": null,
+    "ingles": 3,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B131",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Bash",
+      "Windows"
+    ],
+    "experiencia": 5,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B132",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Bash",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 7,
+    "titulacion": "ASIR",
+    "ingles": 1,
+    "ciudades": [
+      "Madrid",
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B133",
+    "area": "sistemas",
+    "skills": [
+      "Ansible",
+      "Bash",
+      "Kubernetes",
+      "Linux",
+      "Windows"
+    ],
+    "experiencia": 5,
+    "titulacion": null,
+    "ingles": 2,
+    "ciudades": [
+      "Valencia",
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B134",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Bash",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Redes"
+    ],
+    "experiencia": 3,
+    "titulacion": null,
+    "ingles": 2,
+    "ciudades": [
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B135",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Kubernetes",
+      "Linux",
+      "Windows"
+    ],
+    "experiencia": 3,
+    "titulacion": "Grado",
+    "ingles": null,
+    "ciudades": [
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B136",
+    "area": "sistemas",
+    "skills": [
+      "Ansible",
+      "Bash",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 2,
+    "titulacion": "DAM",
+    "ingles": 3,
+    "ciudades": [
+      "Valencia",
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B137",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Bash",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 2,
+    "titulacion": "DAW",
+    "ingles": 1,
+    "ciudades": [
+      "Madrid",
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "presencial"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B138",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Linux",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 2,
+    "titulacion": null,
+    "ingles": null,
+    "ciudades": [
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B139",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Bash",
+      "Docker",
+      "Linux",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 2,
+    "titulacion": "Grado",
+    "ingles": 3,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B140",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Bash",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 0,
+    "titulacion": null,
+    "ingles": null,
+    "ciudades": [
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B141",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Bash",
+      "Kubernetes",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 5,
+    "titulacion": "ASIR",
+    "ingles": 2,
+    "ciudades": [
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B142",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Bash",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 1,
+    "titulacion": "DAM",
+    "ingles": 1,
+    "ciudades": [
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "hibrido",
+      "presencial"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B143",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Bash",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 2,
+    "titulacion": "DAM",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona",
+      "Valencia",
+      "Madrid"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "hibrido",
+      "presencial"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B144",
+    "area": "sistemas",
+    "skills": [
+      "Ansible",
+      "Bash",
+      "Kubernetes",
+      "Windows"
+    ],
+    "experiencia": 3,
+    "titulacion": "DAW",
+    "ingles": 3,
+    "ciudades": [
+      "Valencia",
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B145",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "IAM",
+      "Linux",
+      "Python",
+      "Redes",
+      "Respuesta incidentes",
+      "SIEM"
+    ],
+    "experiencia": 0,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Valencia",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B146",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "IAM",
+      "Linux",
+      "Python",
+      "Redes",
+      "Respuesta incidentes",
+      "SIEM",
+      "Wireshark"
+    ],
+    "experiencia": 0,
+    "titulacion": null,
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona",
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "hibrido",
+      "presencial"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B147",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "Linux",
+      "Redes",
+      "Respuesta incidentes",
+      "Wireshark"
+    ],
+    "experiencia": 5,
+    "titulacion": "Grado",
+    "ingles": null,
+    "ciudades": [
+      "Madrid",
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B148",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "IAM",
+      "Redes",
+      "Respuesta incidentes",
+      "SIEM"
+    ],
+    "experiencia": 7,
+    "titulacion": null,
+    "ingles": 3,
+    "ciudades": [
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B149",
+    "area": "ciberseguridad",
+    "skills": [
+      "Linux",
+      "Respuesta incidentes",
+      "SIEM",
+      "Wireshark"
+    ],
+    "experiencia": 5,
+    "titulacion": "Grado",
+    "ingles": 3,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B150",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "IAM",
+      "Linux",
+      "Python",
+      "Redes",
+      "SIEM",
+      "Wireshark"
+    ],
+    "experiencia": 2,
+    "titulacion": null,
+    "ingles": 3,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B151",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "Python",
+      "Respuesta incidentes",
+      "Wireshark"
+    ],
+    "experiencia": 2,
+    "titulacion": "DAW",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona",
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B152",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "IAM",
+      "Linux",
+      "Python",
+      "Respuesta incidentes",
+      "SIEM",
+      "Wireshark"
+    ],
+    "experiencia": 0,
+    "titulacion": "DAW",
+    "ingles": null,
+    "ciudades": [
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B153",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "IAM",
+      "Python",
+      "Respuesta incidentes",
+      "SIEM"
+    ],
+    "experiencia": 5,
+    "titulacion": "ASIR",
+    "ingles": 1,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B154",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "IAM",
+      "Linux",
+      "Redes",
+      "Respuesta incidentes",
+      "SIEM",
+      "Wireshark"
+    ],
+    "experiencia": 3,
+    "titulacion": "DAM",
+    "ingles": null,
+    "ciudades": [
+      "Valencia",
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B155",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "IAM",
+      "Python",
+      "Respuesta incidentes",
+      "SIEM"
+    ],
+    "experiencia": 1,
+    "titulacion": "DAM",
+    "ingles": 2,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B156",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "IAM",
+      "Linux",
+      "Python",
+      "Redes",
+      "Respuesta incidentes",
+      "SIEM",
+      "Wireshark"
+    ],
+    "experiencia": 5,
+    "titulacion": null,
+    "ingles": 1,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B157",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "IAM",
+      "Linux",
+      "Python",
+      "Redes",
+      "Respuesta incidentes",
+      "SIEM"
+    ],
+    "experiencia": 0,
+    "titulacion": "DAW",
+    "ingles": 3,
+    "ciudades": [
+      "Valencia",
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B158",
+    "area": "ciberseguridad",
+    "skills": [
+      "IAM",
+      "Linux",
+      "Python",
+      "Redes",
+      "Wireshark"
+    ],
+    "experiencia": 5,
+    "titulacion": "Grado",
+    "ingles": 2,
+    "ciudades": [
+      "Valencia",
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "presencial"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B159",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "IAM",
+      "Linux",
+      "Respuesta incidentes",
+      "SIEM",
+      "Wireshark"
+    ],
+    "experiencia": 2,
+    "titulacion": "Grado",
+    "ingles": null,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B160",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "Linux",
+      "Python",
+      "Redes",
+      "SIEM",
+      "Wireshark"
+    ],
+    "experiencia": 2,
+    "titulacion": null,
+    "ingles": null,
+    "ciudades": [
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B161",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "IAM",
+      "Linux",
+      "Python",
+      "Redes",
+      "SIEM",
+      "Wireshark"
+    ],
+    "experiencia": 1,
+    "titulacion": null,
+    "ingles": 1,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B162",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "Redes",
+      "Respuesta incidentes",
+      "SIEM"
+    ],
+    "experiencia": 3,
+    "titulacion": "Grado",
+    "ingles": 1,
+    "ciudades": [
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B163",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "IAM",
+      "Python",
+      "Redes",
+      "Respuesta incidentes",
+      "Wireshark"
+    ],
+    "experiencia": 3,
+    "titulacion": "DAW",
+    "ingles": 3,
+    "ciudades": [
+      "Madrid",
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B164",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "IAM",
+      "Python",
+      "Respuesta incidentes",
+      "SIEM",
+      "Wireshark"
+    ],
+    "experiencia": 1,
+    "titulacion": "ASIR",
+    "ingles": null,
+    "ciudades": [
+      "Madrid",
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B165",
+    "area": "ciberseguridad",
+    "skills": [
+      "IAM",
+      "Redes",
+      "SIEM",
+      "Wireshark"
+    ],
+    "experiencia": 0,
+    "titulacion": "DAW",
+    "ingles": 3,
+    "ciudades": [
+      "Valencia",
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B166",
+    "area": "ciberseguridad",
+    "skills": [
+      "IAM",
+      "Linux",
+      "Python",
+      "SIEM",
+      "Wireshark"
+    ],
+    "experiencia": 5,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B167",
+    "area": "ciberseguridad",
+    "skills": [
+      "IAM",
+      "Python",
+      "SIEM",
+      "Wireshark"
+    ],
+    "experiencia": 0,
+    "titulacion": "DAW",
+    "ingles": null,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B168",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "IAM",
+      "Python",
+      "Redes",
+      "Respuesta incidentes",
+      "SIEM",
+      "Wireshark"
+    ],
+    "experiencia": 1,
+    "titulacion": "Grado",
+    "ingles": 3,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "hibrido",
+      "remoto"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B169",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "IAM",
+      "Python",
+      "Redes",
+      "Respuesta incidentes",
+      "SIEM"
+    ],
+    "experiencia": 5,
+    "titulacion": null,
+    "ingles": 3,
+    "ciudades": [
+      "Madrid",
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B170",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "Redes",
+      "Respuesta incidentes",
+      "SIEM"
+    ],
+    "experiencia": 7,
+    "titulacion": null,
+    "ingles": null,
+    "ciudades": [
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B171",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "IAM",
+      "Redes",
+      "SIEM",
+      "Wireshark"
+    ],
+    "experiencia": 2,
+    "titulacion": "DAM",
+    "ingles": 3,
+    "ciudades": [
+      "Madrid",
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "hibrido",
+      "remoto"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B172",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "IAM",
+      "Linux",
+      "Python",
+      "Redes",
+      "Respuesta incidentes",
+      "SIEM",
+      "Wireshark"
+    ],
+    "experiencia": 1,
+    "titulacion": "ASIR",
+    "ingles": null,
+    "ciudades": [
+      "Madrid",
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B173",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "Linux",
+      "Redes",
+      "Respuesta incidentes",
+      "SIEM"
+    ],
+    "experiencia": 7,
+    "titulacion": "DAM",
+    "ingles": 1,
+    "ciudades": [
+      "Madrid",
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B174",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "Python",
+      "Redes",
+      "SIEM",
+      "Wireshark"
+    ],
+    "experiencia": 7,
+    "titulacion": "ASIR",
+    "ingles": null,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B175",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "IAM",
+      "Linux",
+      "Python",
+      "Redes",
+      "Respuesta incidentes",
+      "SIEM",
+      "Wireshark"
+    ],
+    "experiencia": 7,
+    "titulacion": "DAM",
+    "ingles": 2,
+    "ciudades": [
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B176",
+    "area": "ciberseguridad",
+    "skills": [
+      "IAM",
+      "Python",
+      "Redes",
+      "Respuesta incidentes",
+      "SIEM",
+      "Wireshark"
+    ],
+    "experiencia": 5,
+    "titulacion": null,
+    "ingles": 3,
+    "ciudades": [
+      "Valencia",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B177",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "IAM",
+      "Linux",
+      "Python",
+      "Redes",
+      "Respuesta incidentes",
+      "SIEM",
+      "Wireshark"
+    ],
+    "experiencia": 2,
+    "titulacion": "Grado",
+    "ingles": 2,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B178",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "Linux",
+      "Redes",
+      "Wireshark"
+    ],
+    "experiencia": 5,
+    "titulacion": null,
+    "ingles": null,
+    "ciudades": [
+      "Madrid",
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B179",
+    "area": "ciberseguridad",
+    "skills": [
+      "Linux",
+      "Python",
+      "Redes",
+      "Respuesta incidentes",
+      "SIEM",
+      "Wireshark"
+    ],
+    "experiencia": 2,
+    "titulacion": "ASIR",
+    "ingles": 2,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B180",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "IAM",
+      "Linux",
+      "SIEM"
+    ],
+    "experiencia": 2,
+    "titulacion": "Grado",
+    "ingles": null,
+    "ciudades": [
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B181",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "SQL"
+    ],
+    "experiencia": 0,
+    "titulacion": null,
+    "ingles": 3,
+    "ciudades": [
+      "Valencia",
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "hibrido",
+      "presencial"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B182",
+    "area": "desarrollo",
+    "skills": [
+      "Git",
+      "Java",
+      "JavaScript",
+      "Python",
+      "REST",
+      "SQL"
+    ],
+    "experiencia": 7,
+    "titulacion": "DAW",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B183",
+    "area": "desarrollo",
+    "skills": [
+      "Git",
+      "Java",
+      "JavaScript",
+      "Python",
+      "REST"
+    ],
+    "experiencia": 3,
+    "titulacion": "Grado",
+    "ingles": 2,
+    "ciudades": [
+      "Barcelona",
+      "Valencia",
+      "Madrid"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B184",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "JavaScript",
+      "Python",
+      "REST",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 2,
+    "titulacion": "DAM",
+    "ingles": 1,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B185",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "JavaScript",
+      "Python",
+      "REST",
+      "SQL"
+    ],
+    "experiencia": 0,
+    "titulacion": "DAM",
+    "ingles": 1,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B186",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "JavaScript",
+      "Python",
+      "REST",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 1,
+    "titulacion": "Grado",
+    "ingles": null,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B187",
+    "area": "desarrollo",
+    "skills": [
+      "Git",
+      "JavaScript",
+      "Python",
+      "REST"
+    ],
+    "experiencia": 2,
+    "titulacion": "ASIR",
+    "ingles": 1,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "hibrido",
+      "presencial"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B188",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Python",
+      "REST",
+      "Spring"
+    ],
+    "experiencia": 5,
+    "titulacion": "Grado",
+    "ingles": 2,
+    "ciudades": [
+      "Valencia",
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B189",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "JavaScript",
+      "Python",
+      "REST",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 5,
+    "titulacion": "DAM",
+    "ingles": 1,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B190",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "JavaScript",
+      "Python",
+      "REST",
+      "SQL"
+    ],
+    "experiencia": 2,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B191",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "JavaScript",
+      "REST",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 5,
+    "titulacion": "DAM",
+    "ingles": null,
+    "ciudades": [
+      "Barcelona",
+      "Valencia",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B192",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "JavaScript",
+      "Python",
+      "REST",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 7,
+    "titulacion": "DAW",
+    "ingles": 2,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B193",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Java",
+      "REST",
+      "SQL"
+    ],
+    "experiencia": 0,
+    "titulacion": "DAM",
+    "ingles": 3,
+    "ciudades": [
+      "Valencia",
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B194",
+    "area": "desarrollo",
+    "skills": [
+      "Git",
+      "JavaScript",
+      "Python",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 1,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona",
+      "Valencia",
+      "Madrid"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B195",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "JavaScript",
+      "Python",
+      "REST",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 0,
+    "titulacion": "Grado",
+    "ingles": null,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B196",
+    "area": "desarrollo",
+    "skills": [
+      "Git",
+      "Java",
+      "JavaScript",
+      "Python",
+      "REST",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 7,
+    "titulacion": "DAW",
+    "ingles": 1,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B197",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Java",
+      "JavaScript",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 0,
+    "titulacion": null,
+    "ingles": 1,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B198",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "SQL"
+    ],
+    "experiencia": 0,
+    "titulacion": "Grado",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B199",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "JavaScript",
+      "Python",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 5,
+    "titulacion": null,
+    "ingles": 3,
+    "ciudades": [
+      "Valencia",
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B200",
+    "area": "desarrollo",
+    "skills": [
+      "Git",
+      "Python",
+      "REST",
+      "SQL"
+    ],
+    "experiencia": 7,
+    "titulacion": null,
+    "ingles": null,
+    "ciudades": [
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B201",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Python",
+      "Spark"
+    ],
+    "experiencia": 0,
+    "titulacion": "DAM",
+    "ingles": 2,
+    "ciudades": [
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B202",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 0,
+    "titulacion": "ASIR",
+    "ingles": 2,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B203",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Git",
+      "Pandas"
+    ],
+    "experiencia": 2,
+    "titulacion": "DAW",
+    "ingles": null,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B204",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Git",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 5,
+    "titulacion": "DAM",
+    "ingles": 1,
+    "ciudades": [
+      "Valencia",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B205",
+    "area": "datos",
+    "skills": [
+      "Excel",
+      "Git",
+      "Power BI",
+      "Python",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 5,
+    "titulacion": "Grado",
+    "ingles": 2,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B206",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Pandas",
+      "Power BI",
+      "Python"
+    ],
+    "experiencia": 0,
+    "titulacion": "ASIR",
+    "ingles": null,
+    "ciudades": [
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B207",
+    "area": "datos",
+    "skills": [
+      "Git",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "Spark"
+    ],
+    "experiencia": 1,
+    "titulacion": "DAM",
+    "ingles": 3,
+    "ciudades": [
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B208",
+    "area": "datos",
+    "skills": [
+      "Git",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 1,
+    "titulacion": null,
+    "ingles": 3,
+    "ciudades": [
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B209",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Git",
+      "Pandas",
+      "Python",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 0,
+    "titulacion": "DAM",
+    "ingles": 2,
+    "ciudades": [
+      "Valencia",
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B210",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Pandas",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 3,
+    "titulacion": "DAM",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "hibrido",
+      "remoto"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B211",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "Spark"
+    ],
+    "experiencia": 5,
+    "titulacion": "DAW",
+    "ingles": 3,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B212",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Git",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 7,
+    "titulacion": null,
+    "ingles": 3,
+    "ciudades": [
+      "Valencia",
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B213",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Git",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "SQL"
+    ],
+    "experiencia": 5,
+    "titulacion": "DAW",
+    "ingles": 3,
+    "ciudades": [
+      "Madrid",
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B214",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Git",
+      "Pandas",
+      "Power BI",
+      "Spark"
+    ],
+    "experiencia": 0,
+    "titulacion": null,
+    "ingles": 2,
+    "ciudades": [
+      "Barcelona",
+      "Valencia",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B215",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Python",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 3,
+    "titulacion": null,
+    "ingles": 1,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B216",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Git",
+      "Power BI",
+      "Python",
+      "Spark"
+    ],
+    "experiencia": 3,
+    "titulacion": "DAM",
+    "ingles": 3,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B217",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Power BI",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 0,
+    "titulacion": "DAW",
+    "ingles": 2,
+    "ciudades": [
+      "Madrid",
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B218",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Power BI",
+      "Python",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 0,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "hibrido",
+      "remoto"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B219",
+    "area": "datos",
+    "skills": [
+      "Excel",
+      "Git",
+      "Pandas",
+      "Power BI",
+      "SQL"
+    ],
+    "experiencia": 1,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Valencia",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B220",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Power BI",
+      "Python",
+      "SQL"
+    ],
+    "experiencia": 2,
+    "titulacion": "DAW",
+    "ingles": null,
+    "ciudades": [
+      "Valencia",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B221",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "ITIL",
+      "Linux",
+      "Office",
+      "Redes",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 5,
+    "titulacion": "Grado",
+    "ingles": 2,
+    "ciudades": [
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B222",
+    "area": "soporte",
+    "skills": [
+      "ITIL",
+      "Linux",
+      "Office",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 1,
+    "titulacion": "Grado",
+    "ingles": 3,
+    "ciudades": [
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B223",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "Office",
+      "Redes"
+    ],
+    "experiencia": 0,
+    "titulacion": "Grado",
+    "ingles": 2,
+    "ciudades": [
+      "Barcelona",
+      "Valencia",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B224",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "ITIL",
+      "Linux",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 3,
+    "titulacion": "DAW",
+    "ingles": 2,
+    "ciudades": [
+      "Barcelona",
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B225",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "ITIL",
+      "Linux",
+      "Office",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 0,
+    "titulacion": "Grado",
+    "ingles": 2,
+    "ciudades": [
+      "Barcelona",
+      "Valencia",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B226",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "ITIL",
+      "Linux",
+      "Office",
+      "Redes",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 7,
+    "titulacion": "DAM",
+    "ingles": 1,
+    "ciudades": [
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B227",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "ITIL",
+      "Office",
+      "Redes"
+    ],
+    "experiencia": 1,
+    "titulacion": "Grado",
+    "ingles": 1,
+    "ciudades": [
+      "Madrid",
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "presencial"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B228",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "Linux",
+      "Office",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 1,
+    "titulacion": "DAW",
+    "ingles": null,
+    "ciudades": [
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B229",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "ITIL",
+      "Linux",
+      "Office",
+      "Windows"
+    ],
+    "experiencia": 5,
+    "titulacion": "DAM",
+    "ingles": 2,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B230",
+    "area": "soporte",
+    "skills": [
+      "Hardware",
+      "ITIL",
+      "Office",
+      "Ticketing"
+    ],
+    "experiencia": 5,
+    "titulacion": "Grado",
+    "ingles": 3,
+    "ciudades": [
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B231",
+    "area": "soporte",
+    "skills": [
+      "Hardware",
+      "Linux",
+      "Office",
+      "Redes",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 1,
+    "titulacion": "DAM",
+    "ingles": null,
+    "ciudades": [
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B232",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "ITIL",
+      "Linux",
+      "Office",
+      "Redes",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 0,
+    "titulacion": "DAW",
+    "ingles": null,
+    "ciudades": [
+      "Barcelona",
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B233",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "ITIL",
+      "Linux",
+      "Redes",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 3,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B234",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "ITIL",
+      "Linux",
+      "Redes",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 0,
+    "titulacion": null,
+    "ingles": 1,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B235",
+    "area": "soporte",
+    "skills": [
+      "Hardware",
+      "ITIL",
+      "Linux",
+      "Ticketing"
+    ],
+    "experiencia": 7,
+    "titulacion": "DAW",
+    "ingles": 2,
+    "ciudades": [
+      "Barcelona",
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "hibrido",
+      "presencial"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B236",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "ITIL",
+      "Linux",
+      "Office",
+      "Redes",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 1,
+    "titulacion": "DAW",
+    "ingles": 2,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "presencial"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B237",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "ITIL",
+      "Linux",
+      "Office",
+      "Redes",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 7,
+    "titulacion": null,
+    "ingles": null,
+    "ciudades": [
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B238",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "ITIL",
+      "Linux",
+      "Office",
+      "Redes",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 5,
+    "titulacion": "DAW",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona",
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B239",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "ITIL",
+      "Office"
+    ],
+    "experiencia": 5,
+    "titulacion": "Grado",
+    "ingles": 1,
+    "ciudades": [
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B240",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "Linux",
+      "Ticketing"
+    ],
+    "experiencia": 7,
+    "titulacion": "ASIR",
+    "ingles": 1,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B241",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Redes"
+    ],
+    "experiencia": 7,
+    "titulacion": "DAW",
+    "ingles": 2,
+    "ciudades": [
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B242",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Bash",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 7,
+    "titulacion": null,
+    "ingles": 3,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B243",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Bash",
+      "Kubernetes",
+      "Linux",
+      "Windows"
+    ],
+    "experiencia": 7,
+    "titulacion": null,
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B244",
+    "area": "sistemas",
+    "skills": [
+      "Ansible",
+      "Bash",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 1,
+    "titulacion": "Grado",
+    "ingles": null,
+    "ciudades": [
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B245",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Kubernetes",
+      "Windows"
+    ],
+    "experiencia": 5,
+    "titulacion": null,
+    "ingles": 3,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B246",
+    "area": "sistemas",
+    "skills": [
+      "Bash",
+      "Docker",
+      "Linux",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 2,
+    "titulacion": null,
+    "ingles": null,
+    "ciudades": [
+      "Barcelona",
+      "Valencia",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B247",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Bash",
+      "Docker",
+      "Linux",
+      "Redes"
+    ],
+    "experiencia": 0,
+    "titulacion": "DAM",
+    "ingles": 1,
+    "ciudades": [
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B248",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Bash",
+      "Docker",
+      "Linux",
+      "Windows"
+    ],
+    "experiencia": 7,
+    "titulacion": "DAW",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona",
+      "Valencia",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B249",
+    "area": "sistemas",
+    "skills": [
+      "Ansible",
+      "Bash",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Windows"
+    ],
+    "experiencia": 7,
+    "titulacion": "Grado",
+    "ingles": 2,
+    "ciudades": [
+      "Valencia",
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B250",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 7,
+    "titulacion": "DAM",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "presencial"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B251",
+    "area": "sistemas",
+    "skills": [
+      "Bash",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Redes"
+    ],
+    "experiencia": 3,
+    "titulacion": "Grado",
+    "ingles": 3,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B252",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Bash",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 3,
+    "titulacion": "Grado",
+    "ingles": 3,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B253",
+    "area": "sistemas",
+    "skills": [
+      "Ansible",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Windows"
+    ],
+    "experiencia": 2,
+    "titulacion": "DAM",
+    "ingles": 1,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B254",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Bash",
+      "Docker",
+      "Linux"
+    ],
+    "experiencia": 3,
+    "titulacion": "DAM",
+    "ingles": null,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B255",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Kubernetes",
+      "Linux",
+      "Redes"
+    ],
+    "experiencia": 1,
+    "titulacion": "Grado",
+    "ingles": 1,
+    "ciudades": [
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B256",
+    "area": "sistemas",
+    "skills": [
+      "Ansible",
+      "Docker",
+      "Linux",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 0,
+    "titulacion": "DAM",
+    "ingles": 2,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B257",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Docker",
+      "Kubernetes",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 5,
+    "titulacion": "ASIR",
+    "ingles": 2,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B258",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Bash",
+      "Kubernetes",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 1,
+    "titulacion": "DAM",
+    "ingles": null,
+    "ciudades": [
+      "Barcelona",
+      "Valencia",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B259",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Windows"
+    ],
+    "experiencia": 2,
+    "titulacion": "DAW",
+    "ingles": 3,
+    "ciudades": [
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B260",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 5,
+    "titulacion": "DAM",
+    "ingles": 2,
+    "ciudades": [
+      "Barcelona",
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B261",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "Linux",
+      "Python",
+      "Redes",
+      "Respuesta incidentes",
+      "Wireshark"
+    ],
+    "experiencia": 0,
+    "titulacion": "Grado",
+    "ingles": 3,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B262",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "IAM",
+      "Linux",
+      "Python",
+      "Redes",
+      "Respuesta incidentes",
+      "Wireshark"
+    ],
+    "experiencia": 0,
+    "titulacion": "Grado",
+    "ingles": null,
+    "ciudades": [
+      "Valencia",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B263",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "IAM",
+      "Linux",
+      "Redes",
+      "Respuesta incidentes"
+    ],
+    "experiencia": 1,
+    "titulacion": "DAM",
+    "ingles": 2,
+    "ciudades": [
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto",
+      "hibrido",
+      "presencial"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B264",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "IAM",
+      "Linux",
+      "Redes"
+    ],
+    "experiencia": 5,
+    "titulacion": "DAW",
+    "ingles": 2,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B265",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "Linux",
+      "Python",
+      "Redes",
+      "SIEM"
+    ],
+    "experiencia": 7,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona",
+      "Valencia",
+      "Madrid"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B266",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "IAM",
+      "Redes",
+      "Respuesta incidentes",
+      "SIEM",
+      "Wireshark"
+    ],
+    "experiencia": 1,
+    "titulacion": "DAW",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B267",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "Linux",
+      "Python",
+      "Redes",
+      "Respuesta incidentes",
+      "SIEM",
+      "Wireshark"
+    ],
+    "experiencia": 3,
+    "titulacion": "DAM",
+    "ingles": 3,
+    "ciudades": [
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "hibrido",
+      "presencial"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B268",
+    "area": "ciberseguridad",
+    "skills": [
+      "Linux",
+      "Python",
+      "Respuesta incidentes",
+      "SIEM",
+      "Wireshark"
+    ],
+    "experiencia": 0,
+    "titulacion": "DAM",
+    "ingles": 1,
+    "ciudades": [
+      "Barcelona",
+      "Valencia",
+      "Madrid"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B269",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "Linux",
+      "Python",
+      "Wireshark"
+    ],
+    "experiencia": 7,
+    "titulacion": "ASIR",
+    "ingles": 1,
+    "ciudades": [
+      "Madrid",
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B270",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "IAM",
+      "Linux",
+      "Python",
+      "Redes",
+      "Respuesta incidentes",
+      "SIEM",
+      "Wireshark"
+    ],
+    "experiencia": 0,
+    "titulacion": "ASIR",
+    "ingles": 1,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B271",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "Linux",
+      "Respuesta incidentes",
+      "SIEM"
+    ],
+    "experiencia": 0,
+    "titulacion": null,
+    "ingles": 3,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B272",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "IAM",
+      "Redes",
+      "Respuesta incidentes",
+      "Wireshark"
+    ],
+    "experiencia": 2,
+    "titulacion": "ASIR",
+    "ingles": null,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B273",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "IAM",
+      "Python",
+      "Redes",
+      "SIEM",
+      "Wireshark"
+    ],
+    "experiencia": 2,
+    "titulacion": "DAM",
+    "ingles": 3,
+    "ciudades": [
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "hibrido",
+      "remoto"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B274",
+    "area": "ciberseguridad",
+    "skills": [
+      "Linux",
+      "Redes",
+      "Respuesta incidentes",
+      "SIEM"
+    ],
+    "experiencia": 1,
+    "titulacion": "Grado",
+    "ingles": 1,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B275",
+    "area": "ciberseguridad",
+    "skills": [
+      "IAM",
+      "Redes",
+      "Respuesta incidentes",
+      "SIEM"
+    ],
+    "experiencia": 0,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B276",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "IAM",
+      "Linux",
+      "Python",
+      "Redes",
+      "Respuesta incidentes",
+      "SIEM",
+      "Wireshark"
+    ],
+    "experiencia": 1,
+    "titulacion": "ASIR",
+    "ingles": 2,
+    "ciudades": [
+      "Barcelona",
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B277",
+    "area": "ciberseguridad",
+    "skills": [
+      "IAM",
+      "Python",
+      "Redes",
+      "Respuesta incidentes",
+      "Wireshark"
+    ],
+    "experiencia": 5,
+    "titulacion": "DAM",
+    "ingles": 1,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B278",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "IAM",
+      "Linux",
+      "Python",
+      "SIEM",
+      "Wireshark"
+    ],
+    "experiencia": 0,
+    "titulacion": "Grado",
+    "ingles": 1,
+    "ciudades": [
+      "Madrid",
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B279",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "Linux",
+      "Python",
+      "SIEM"
+    ],
+    "experiencia": 1,
+    "titulacion": null,
+    "ingles": null,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B280",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "IAM",
+      "Linux",
+      "Python",
+      "Redes",
+      "Wireshark"
+    ],
+    "experiencia": 1,
+    "titulacion": "ASIR",
+    "ingles": null,
+    "ciudades": [
+      "Madrid",
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B281",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Python",
+      "REST",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 0,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B282",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "Python",
+      "REST",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 1,
+    "titulacion": "DAM",
+    "ingles": 3,
+    "ciudades": [
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B283",
+    "area": "desarrollo",
+    "skills": [
+      "Git",
+      "Java",
+      "JavaScript",
+      "Python",
+      "REST",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 3,
+    "titulacion": null,
+    "ingles": 3,
+    "ciudades": [
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B284",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "Python",
+      "REST",
+      "Spring"
+    ],
+    "experiencia": 0,
+    "titulacion": null,
+    "ingles": 3,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B285",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "REST",
+      "Spring"
+    ],
+    "experiencia": 0,
+    "titulacion": "ASIR",
+    "ingles": 1,
+    "ciudades": [
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B286",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "Python",
+      "REST",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 2,
+    "titulacion": "DAM",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B287",
+    "area": "desarrollo",
+    "skills": [
+      "Git",
+      "Java",
+      "JavaScript",
+      "Python",
+      "REST"
+    ],
+    "experiencia": 7,
+    "titulacion": "DAM",
+    "ingles": null,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B288",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "JavaScript",
+      "Python",
+      "Spring"
+    ],
+    "experiencia": 5,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Madrid",
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B289",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "JavaScript",
+      "Python",
+      "REST",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 0,
+    "titulacion": "Grado",
+    "ingles": 2,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B290",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "Python",
+      "REST",
+      "Spring"
+    ],
+    "experiencia": 3,
+    "titulacion": null,
+    "ingles": null,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B291",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "JavaScript",
+      "Python",
+      "REST",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 3,
+    "titulacion": "DAW",
+    "ingles": 3,
+    "ciudades": [
+      "Valencia",
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B292",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "Java",
+      "JavaScript",
+      "Python",
+      "REST",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 7,
+    "titulacion": "ASIR",
+    "ingles": 1,
+    "ciudades": [
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B293",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "JavaScript",
+      "Python",
+      "REST"
+    ],
+    "experiencia": 2,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Madrid",
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B294",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "JavaScript",
+      "REST",
+      "Spring"
+    ],
+    "experiencia": 7,
+    "titulacion": "DAM",
+    "ingles": null,
+    "ciudades": [
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B295",
+    "area": "desarrollo",
+    "skills": [
+      "Git",
+      "Python",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 3,
+    "titulacion": null,
+    "ingles": 3,
+    "ciudades": [
+      "Madrid",
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B296",
+    "area": "desarrollo",
+    "skills": [
+      "Git",
+      "Java",
+      "JavaScript",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 0,
+    "titulacion": null,
+    "ingles": 1,
+    "ciudades": [
+      "Barcelona",
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B297",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Java",
+      "JavaScript",
+      "REST",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 7,
+    "titulacion": "Grado",
+    "ingles": 1,
+    "ciudades": [
+      "Madrid",
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto",
+      "hibrido",
+      "presencial"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B298",
+    "area": "desarrollo",
+    "skills": [
+      "Docker",
+      "Git",
+      "JavaScript",
+      "Python",
+      "REST",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 2,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B299",
+    "area": "desarrollo",
+    "skills": [
+      "Git",
+      "REST",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 1,
+    "titulacion": null,
+    "ingles": 3,
+    "ciudades": [
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B300",
+    "area": "desarrollo",
+    "skills": [
+      "Git",
+      "Java",
+      "JavaScript",
+      "Python",
+      "REST",
+      "SQL",
+      "Spring"
+    ],
+    "experiencia": 2,
+    "titulacion": "DAW",
+    "ingles": 2,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B301",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Git",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 0,
+    "titulacion": null,
+    "ingles": null,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B302",
+    "area": "datos",
+    "skills": [
+      "Excel",
+      "Git",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 0,
+    "titulacion": "DAW",
+    "ingles": 3,
+    "ciudades": [
+      "Madrid",
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B303",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Python",
+      "Spark"
+    ],
+    "experiencia": 5,
+    "titulacion": "DAM",
+    "ingles": 1,
+    "ciudades": [
+      "Madrid",
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B304",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Git",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 1,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Valencia",
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "presencial"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B305",
+    "area": "datos",
+    "skills": [
+      "Git",
+      "Pandas",
+      "Power BI",
+      "Python"
+    ],
+    "experiencia": 7,
+    "titulacion": "DAW",
+    "ingles": null,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B306",
+    "area": "datos",
+    "skills": [
+      "Excel",
+      "Git",
+      "Power BI",
+      "Python",
+      "Spark"
+    ],
+    "experiencia": 7,
+    "titulacion": "DAW",
+    "ingles": 2,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B307",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Pandas",
+      "Power BI",
+      "Spark"
+    ],
+    "experiencia": 1,
+    "titulacion": "DAM",
+    "ingles": 3,
+    "ciudades": [
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "hibrido",
+      "presencial"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B308",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Git",
+      "Pandas",
+      "Power BI",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 5,
+    "titulacion": "DAW",
+    "ingles": 2,
+    "ciudades": [
+      "Valencia",
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B309",
+    "area": "datos",
+    "skills": [
+      "Excel",
+      "Git",
+      "Pandas",
+      "Python",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 3,
+    "titulacion": "Grado",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "hibrido",
+      "remoto"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B310",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Power BI",
+      "Python",
+      "Spark"
+    ],
+    "experiencia": 0,
+    "titulacion": "DAW",
+    "ingles": 2,
+    "ciudades": [
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B311",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Git",
+      "Pandas",
+      "Power BI",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 5,
+    "titulacion": null,
+    "ingles": 2,
+    "ciudades": [
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B312",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Git",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "Spark"
+    ],
+    "experiencia": 0,
+    "titulacion": "DAW",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B313",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Git",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "SQL"
+    ],
+    "experiencia": 7,
+    "titulacion": "Grado",
+    "ingles": 1,
+    "ciudades": [
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B314",
+    "area": "datos",
+    "skills": [
+      "Excel",
+      "Git",
+      "Python",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 0,
+    "titulacion": "DAW",
+    "ingles": 1,
+    "ciudades": [
+      "Valencia",
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B315",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Git",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 3,
+    "titulacion": "Grado",
+    "ingles": 1,
+    "ciudades": [
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B316",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Git",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 3,
+    "titulacion": "ASIR",
+    "ingles": 2,
+    "ciudades": [
+      "Valencia",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B317",
+    "area": "datos",
+    "skills": [
+      "Excel",
+      "Git",
+      "Power BI",
+      "Python",
+      "SQL"
+    ],
+    "experiencia": 3,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Madrid",
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B318",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 2,
+    "titulacion": "ASIR",
+    "ingles": null,
+    "ciudades": [
+      "Barcelona",
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B319",
+    "area": "datos",
+    "skills": [
+      "ETL",
+      "Excel",
+      "Git",
+      "Pandas",
+      "Python",
+      "SQL",
+      "Spark"
+    ],
+    "experiencia": 3,
+    "titulacion": "Grado",
+    "ingles": 2,
+    "ciudades": [
+      "Valencia",
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B320",
+    "area": "datos",
+    "skills": [
+      "Excel",
+      "Pandas",
+      "Power BI",
+      "Spark"
+    ],
+    "experiencia": 2,
+    "titulacion": "DAM",
+    "ingles": 1,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B321",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "ITIL",
+      "Office",
+      "Redes",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 2,
+    "titulacion": "DAW",
+    "ingles": 2,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B322",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "ITIL",
+      "Linux",
+      "Office"
+    ],
+    "experiencia": 7,
+    "titulacion": "ASIR",
+    "ingles": 1,
+    "ciudades": [
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B323",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "Linux",
+      "Office",
+      "Redes",
+      "Ticketing"
+    ],
+    "experiencia": 7,
+    "titulacion": "DAM",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "hibrido",
+      "remoto"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B324",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "Linux",
+      "Office",
+      "Ticketing"
+    ],
+    "experiencia": 7,
+    "titulacion": "ASIR",
+    "ingles": null,
+    "ciudades": [
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B325",
+    "area": "soporte",
+    "skills": [
+      "Hardware",
+      "ITIL",
+      "Linux",
+      "Office",
+      "Redes",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 5,
+    "titulacion": null,
+    "ingles": 3,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "hibrido",
+      "presencial"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B326",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "ITIL",
+      "Linux",
+      "Office",
+      "Redes",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 5,
+    "titulacion": "ASIR",
+    "ingles": null,
+    "ciudades": [
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B327",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "ITIL",
+      "Linux",
+      "Office",
+      "Redes",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 2,
+    "titulacion": "DAM",
+    "ingles": 1,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B328",
+    "area": "soporte",
+    "skills": [
+      "ITIL",
+      "Linux",
+      "Office",
+      "Redes",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 1,
+    "titulacion": "ASIR",
+    "ingles": 2,
+    "ciudades": [
+      "Valencia",
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B329",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "ITIL",
+      "Linux",
+      "Office",
+      "Redes",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 0,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Valencia",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B330",
+    "area": "soporte",
+    "skills": [
+      "Hardware",
+      "Office",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 5,
+    "titulacion": null,
+    "ingles": 3,
+    "ciudades": [
+      "Valencia",
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B331",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Office",
+      "Redes",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 7,
+    "titulacion": "Grado",
+    "ingles": 3,
+    "ciudades": [
+      "Valencia",
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B332",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "ITIL",
+      "Linux",
+      "Redes",
+      "Ticketing"
+    ],
+    "experiencia": 0,
+    "titulacion": null,
+    "ingles": 2,
+    "ciudades": [
+      "Barcelona",
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B333",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "Office",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 2,
+    "titulacion": "DAW",
+    "ingles": 3,
+    "ciudades": [
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B334",
+    "area": "soporte",
+    "skills": [
+      "Hardware",
+      "ITIL",
+      "Linux",
+      "Office",
+      "Redes",
+      "Ticketing"
+    ],
+    "experiencia": 1,
+    "titulacion": "DAM",
+    "ingles": 1,
+    "ciudades": [
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B335",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "ITIL",
+      "Linux",
+      "Redes",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 0,
+    "titulacion": "DAM",
+    "ingles": 1,
+    "ciudades": [
+      "Valencia",
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B336",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "ITIL",
+      "Redes",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 2,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B337",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "Ticketing",
+      "Windows"
+    ],
+    "experiencia": 3,
+    "titulacion": "Grado",
+    "ingles": 2,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto",
+      "hibrido",
+      "presencial"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B338",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "Hardware",
+      "ITIL",
+      "Linux",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 2,
+    "titulacion": null,
+    "ingles": 1,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B339",
+    "area": "soporte",
+    "skills": [
+      "Active Directory",
+      "ITIL",
+      "Linux",
+      "Office",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 1,
+    "titulacion": "DAW",
+    "ingles": 3,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B340",
+    "area": "soporte",
+    "skills": [
+      "ITIL",
+      "Linux",
+      "Redes",
+      "Ticketing"
+    ],
+    "experiencia": 1,
+    "titulacion": "ASIR",
+    "ingles": 2,
+    "ciudades": [
+      "Barcelona",
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B341",
+    "area": "sistemas",
+    "skills": [
+      "Ansible",
+      "Bash",
+      "Docker",
+      "Linux",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 0,
+    "titulacion": "Grado",
+    "ingles": 1,
+    "ciudades": [
+      "Madrid",
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B342",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Linux",
+      "Windows"
+    ],
+    "experiencia": 7,
+    "titulacion": null,
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B343",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Docker",
+      "Linux",
+      "Redes"
+    ],
+    "experiencia": 2,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B344",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Bash",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 0,
+    "titulacion": "DAW",
+    "ingles": null,
+    "ciudades": [
+      "Madrid",
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B345",
+    "area": "sistemas",
+    "skills": [
+      "Ansible",
+      "Bash",
+      "Docker",
+      "Kubernetes",
+      "Redes"
+    ],
+    "experiencia": 1,
+    "titulacion": "DAM",
+    "ingles": 1,
+    "ciudades": [
+      "Barcelona",
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B346",
+    "area": "sistemas",
+    "skills": [
+      "Bash",
+      "Docker",
+      "Kubernetes",
+      "Linux"
+    ],
+    "experiencia": 3,
+    "titulacion": "ASIR",
+    "ingles": null,
+    "ciudades": [
+      "Valencia",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B347",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Bash",
+      "Kubernetes",
+      "Windows"
+    ],
+    "experiencia": 5,
+    "titulacion": "Grado",
+    "ingles": null,
+    "ciudades": [
+      "Valencia",
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B348",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Bash",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Windows"
+    ],
+    "experiencia": 1,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Valencia",
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B349",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Bash",
+      "Kubernetes",
+      "Linux",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 2,
+    "titulacion": "DAM",
+    "ingles": 2,
+    "ciudades": [
+      "Barcelona",
+      "Valencia",
+      "Madrid"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B350",
+    "area": "sistemas",
+    "skills": [
+      "Bash",
+      "Docker",
+      "Kubernetes",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 0,
+    "titulacion": "ASIR",
+    "ingles": null,
+    "ciudades": [
+      "Madrid",
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B351",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Bash",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Redes"
+    ],
+    "experiencia": 0,
+    "titulacion": "DAW",
+    "ingles": 1,
+    "ciudades": [
+      "Barcelona",
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B352",
+    "area": "sistemas",
+    "skills": [
+      "Ansible",
+      "Linux",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 0,
+    "titulacion": "ASIR",
+    "ingles": null,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B353",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Bash",
+      "Docker",
+      "Linux",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 2,
+    "titulacion": "Grado",
+    "ingles": 3,
+    "ciudades": [
+      "Valencia",
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B354",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Bash",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Redes"
+    ],
+    "experiencia": 3,
+    "titulacion": "Grado",
+    "ingles": null,
+    "ciudades": [
+      "Barcelona",
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B355",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 0,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B356",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Bash",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 0,
+    "titulacion": "DAM",
+    "ingles": 1,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B357",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 1,
+    "titulacion": null,
+    "ingles": 1,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B358",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Bash",
+      "Docker",
+      "Redes",
+      "Windows"
+    ],
+    "experiencia": 1,
+    "titulacion": "DAM",
+    "ingles": 3,
+    "ciudades": [
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B359",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Kubernetes",
+      "Linux",
+      "Windows"
+    ],
+    "experiencia": 7,
+    "titulacion": "Grado",
+    "ingles": null,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B360",
+    "area": "sistemas",
+    "skills": [
+      "AWS",
+      "Ansible",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Windows"
+    ],
+    "experiencia": 5,
+    "titulacion": null,
+    "ingles": null,
+    "ciudades": [
+      "Valencia",
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B361",
+    "area": "ciberseguridad",
+    "skills": [
+      "Linux",
+      "Python",
+      "Respuesta incidentes",
+      "SIEM",
+      "Wireshark"
+    ],
+    "experiencia": 1,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B362",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "IAM",
+      "Linux",
+      "Python",
+      "Redes",
+      "Respuesta incidentes",
+      "SIEM",
+      "Wireshark"
+    ],
+    "experiencia": 7,
+    "titulacion": "DAM",
+    "ingles": 2,
+    "ciudades": [
+      "Madrid",
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "hibrido"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B363",
+    "area": "ciberseguridad",
+    "skills": [
+      "IAM",
+      "Linux",
+      "Python",
+      "Respuesta incidentes",
+      "SIEM",
+      "Wireshark"
+    ],
+    "experiencia": 5,
+    "titulacion": "DAW",
+    "ingles": 2,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B364",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "IAM",
+      "Linux",
+      "Respuesta incidentes",
+      "SIEM",
+      "Wireshark"
+    ],
+    "experiencia": 2,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Madrid",
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B365",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "IAM",
+      "Linux",
+      "Python",
+      "Redes",
+      "Respuesta incidentes",
+      "SIEM"
+    ],
+    "experiencia": 3,
+    "titulacion": "DAM",
+    "ingles": 3,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B366",
+    "area": "ciberseguridad",
+    "skills": [
+      "IAM",
+      "Redes",
+      "Respuesta incidentes",
+      "SIEM",
+      "Wireshark"
+    ],
+    "experiencia": 5,
+    "titulacion": "Grado",
+    "ingles": 2,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B367",
+    "area": "ciberseguridad",
+    "skills": [
+      "IAM",
+      "Linux",
+      "Python",
+      "Redes",
+      "Respuesta incidentes",
+      "SIEM"
+    ],
+    "experiencia": 1,
+    "titulacion": "DAW",
+    "ingles": 2,
+    "ciudades": [
+      "Barcelona",
+      "Madrid",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B368",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "Respuesta incidentes",
+      "SIEM",
+      "Wireshark"
+    ],
+    "experiencia": 5,
+    "titulacion": "DAM",
+    "ingles": 3,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "hibrido",
+      "remoto"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B369",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "Linux",
+      "Redes",
+      "Respuesta incidentes",
+      "Wireshark"
+    ],
+    "experiencia": 1,
+    "titulacion": "ASIR",
+    "ingles": 2,
+    "ciudades": [
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B370",
+    "area": "ciberseguridad",
+    "skills": [
+      "IAM",
+      "Linux",
+      "Python",
+      "Wireshark"
+    ],
+    "experiencia": 5,
+    "titulacion": null,
+    "ingles": null,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B371",
+    "area": "ciberseguridad",
+    "skills": [
+      "Linux",
+      "Redes",
+      "Respuesta incidentes",
+      "Wireshark"
+    ],
+    "experiencia": 1,
+    "titulacion": "Grado",
+    "ingles": null,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "presencial"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B372",
+    "area": "ciberseguridad",
+    "skills": [
+      "IAM",
+      "Python",
+      "Redes",
+      "Respuesta incidentes",
+      "SIEM",
+      "Wireshark"
+    ],
+    "experiencia": 2,
+    "titulacion": "ASIR",
+    "ingles": 3,
+    "ciudades": [
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial",
+      "remoto"
+    ],
+    "salario_min": 18000
+  },
+  {
+    "id": "B373",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "Linux",
+      "Python",
+      "Respuesta incidentes"
+    ],
+    "experiencia": 5,
+    "titulacion": "DAM",
+    "ingles": 2,
+    "ciudades": [
+      "Madrid",
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial"
+    ],
+    "salario_min": 34000
+  },
+  {
+    "id": "B374",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "IAM",
+      "Linux",
+      "Python",
+      "Redes",
+      "Respuesta incidentes",
+      "SIEM",
+      "Wireshark"
+    ],
+    "experiencia": 0,
+    "titulacion": "ASIR",
+    "ingles": 1,
+    "ciudades": [
+      "Barcelona",
+      "Valencia"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto",
+      "presencial"
+    ],
+    "salario_min": 28000
+  },
+  {
+    "id": "B375",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "IAM",
+      "Linux",
+      "Python",
+      "Redes",
+      "Respuesta incidentes",
+      "SIEM",
+      "Wireshark"
+    ],
+    "experiencia": 5,
+    "titulacion": "DAW",
+    "ingles": 3,
+    "ciudades": [
+      "Valencia",
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "hibrido",
+      "remoto"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B376",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "Linux",
+      "Redes",
+      "Respuesta incidentes",
+      "SIEM"
+    ],
+    "experiencia": 7,
+    "titulacion": "DAM",
+    "ingles": 1,
+    "ciudades": [
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B377",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "IAM",
+      "Python",
+      "Redes",
+      "Respuesta incidentes",
+      "SIEM",
+      "Wireshark"
+    ],
+    "experiencia": 3,
+    "titulacion": "DAM",
+    "ingles": 3,
+    "ciudades": [
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B378",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "IAM",
+      "Linux",
+      "Python",
+      "Redes",
+      "Respuesta incidentes",
+      "Wireshark"
+    ],
+    "experiencia": 2,
+    "titulacion": "DAW",
+    "ingles": 1,
+    "ciudades": [
+      "Valencia",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "hibrido",
+      "presencial"
+    ],
+    "salario_min": 22000
+  },
+  {
+    "id": "B379",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "Linux",
+      "Python",
+      "SIEM"
+    ],
+    "experiencia": 0,
+    "titulacion": "DAW",
+    "ingles": null,
+    "ciudades": [
+      "Valencia",
+      "Madrid",
+      "Barcelona"
+    ],
+    "jornadas": [
+      "completa"
+    ],
+    "modalidades": [
+      "presencial"
+    ],
+    "salario_min": null
+  },
+  {
+    "id": "B380",
+    "area": "ciberseguridad",
+    "skills": [
+      "Firewall",
+      "IAM",
+      "Respuesta incidentes",
+      "SIEM",
+      "Wireshark"
+    ],
+    "experiencia": 7,
+    "titulacion": "ASIR",
+    "ingles": null,
+    "ciudades": [
+      "Valencia",
+      "Barcelona",
+      "Madrid"
+    ],
+    "jornadas": [
+      "completa",
+      "parcial"
+    ],
+    "modalidades": [
+      "presencial",
+      "remoto",
+      "hibrido"
+    ],
+    "salario_min": 28000
+  }
+]

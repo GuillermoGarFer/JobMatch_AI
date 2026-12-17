@@ -1,0 +1,57 @@
+[
+  {
+    "etapa": "rag",
+    "estado": "recuperado",
+    "fuentes": [
+      "perfil:P:tecnica:a363a5b9599ace4e",
+      "perfil:P:formacion:0bdd862196589b5d",
+      "perfil:P:preferencias:794a5a8c4c27a6cf",
+      "oferta:O:tecnica:5618f982cf4ae088",
+      "oferta:O:formacion:288572e7501bf785",
+      "oferta:O:condiciones:84cfefde7c4b9d7e"
+    ]
+  },
+  {
+    "etapa": "analisis",
+    "estado": "validado",
+    "metodo": "python_determinista",
+    "resultado": {
+      "cumplidas": [
+        "SQL"
+      ],
+      "faltantes": [
+        "Python"
+      ],
+      "fuentes": [
+        "perfil:P:tecnica:a363a5b9599ace4e",
+        "oferta:O:tecnica:5618f982cf4ae088"
+      ]
+    }
+  },
+  {
+    "etapa": "ml",
+    "estado": "predicho",
+    "resultado": {
+      "compatibilidad": "media",
+      "probabilidades": {
+        "media": 0.8,
+        "alta": 0.1,
+        "baja": 0.1
+      }
+    }
+  },
+  {
+    "etapa": "recomendacion",
+    "intento": 1,
+    "estado": "rechazado",
+    "error": "2 validation errors for Recomendacion\nacciones\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.10/v/missing\nfuentes\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.10/v/missing",
+    "respuesta": "{}"
+  },
+  {
+    "etapa": "recomendacion",
+    "intento": 2,
+    "estado": "rechazado",
+    "error": "2 validation errors for Recomendacion\nacciones\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.10/v/missing\nfuentes\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.10/v/missing",
+    "respuesta": "{}"
+  }
+]

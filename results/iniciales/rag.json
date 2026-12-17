@@ -1,0 +1,56 @@
+[
+  {
+    "pregunta": "¿Qué lenguajes conoce P01?",
+    "owner": "P01",
+    "fuente": "CV01",
+    "esperado": "Python y SQL",
+    "recuperado": true,
+    "hits": [
+      {
+        "id": "CV02",
+        "type": "perfil",
+        "owner": "P01",
+        "section": "formacion",
+        "text": "Perfil ficticio P01: titulación DAM. No consta nivel de inglés.",
+        "score": 0.76794714
+      },
+      {
+        "id": "CV01",
+        "type": "perfil",
+        "owner": "P01",
+        "section": "competencias",
+        "text": "Perfil ficticio P01: conocimientos acreditados de Python y SQL.",
+        "score": 0.76593214
+      }
+    ],
+    "respuesta": "{\"respuesta\": \"Python y SQL\",\"fuentes\":[\"CV01\"]}",
+    "acierto_generacion": null
+  },
+  {
+    "pregunta": "¿Qué nivel de inglés tiene P01?",
+    "owner": "P01",
+    "fuente": "CV02",
+    "esperado": "desconocido",
+    "recuperado": true,
+    "hits": [
+      {
+        "id": "CV02",
+        "type": "perfil",
+        "owner": "P01",
+        "section": "formacion",
+        "text": "Perfil ficticio P01: titulación DAM. No consta nivel de inglés.",
+        "score": 0.84379494
+      },
+      {
+        "id": "CV01",
+        "type": "perfil",
+        "owner": "P01",
+        "section": "competencias",
+        "text": "Perfil ficticio P01: conocimientos acreditados de Python y SQL.",
+        "score": 0.73925894
+      }
+    ],
+    "respuesta": "{\"respuesta\": \"nivel de inglés desconocido\", \"fuentes\": [\"CV02\", \"CV01\"]}",
+    "acierto_generacion": null
+  }
+]

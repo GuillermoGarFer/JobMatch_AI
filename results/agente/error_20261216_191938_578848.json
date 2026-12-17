@@ -1,0 +1,28 @@
+[
+  {
+    "etapa": "rag",
+    "estado": "recuperado",
+    "fuentes": [
+      "perfil:Ue5d7ce03ae28:formacion:cc28e0775fcee609",
+      "perfil:Ue5d7ce03ae28:tecnica:525e4965cfcc7b16",
+      "perfil:Ue5d7ce03ae28:preferencias:33004fb2c5a4ac47",
+      "oferta:BOf378:formacion:ebc4bdda3d46be31",
+      "oferta:BOf378:tecnica:e035c10f7f799599",
+      "oferta:BOf378:condiciones:74a52e7ed47fc26a"
+    ]
+  },
+  {
+    "etapa": "analisis",
+    "intento": 1,
+    "estado": "rechazado",
+    "error": "Competencias incorrectas",
+    "respuesta": "{\"cumplidas\": [\"Docker\", \"Git\"], \"faltantes\": [\"Excel\", \"Hardware\", \"JavaScript\"], \"fuentes\": [\"E2\", \"E5\"]}"
+  },
+  {
+    "etapa": "analisis",
+    "intento": 2,
+    "estado": "rechazado",
+    "error": "Competencias incorrectas",
+    "respuesta": "{\"cumplidas\": [\"Docker\", \"Git\"], \"faltantes\": [\"Excel\", \"Hardware\", \"JavaScript\"], \"fuentes\": [\"E2\", \"E5\"]}"
+  }
+]

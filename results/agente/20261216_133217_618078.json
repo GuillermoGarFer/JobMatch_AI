@@ -1,0 +1,145 @@
+{
+  "perfil_id": "B075",
+  "oferta_id": "BOf280",
+  "prediccion": {
+    "compatibilidad": "media",
+    "probabilidades": {
+      "alta": 0.0003241617129301191,
+      "baja": 0.003497793699133767,
+      "media": 0.996178044587936
+    }
+  },
+  "advertencia": "Modelo experimental: etiquetas sintéticas basadas en reglas; probabilidades no calibradas, no probabilidad de contratación.",
+  "caracteristicas": {
+    "skills_obligatorias": 1.0,
+    "skills_deseables": 0.5,
+    "experiencia_candidato": 1,
+    "experiencia_requerida": 3,
+    "titulacion_compatible": 1,
+    "idiomas_compatibles": 1,
+    "ubicacion_compatible": 1,
+    "jornada_compatible": 1,
+    "modalidad_compatible": 1,
+    "salario_compatible": -1,
+    "requisitos_incumplidos": 1,
+    "requisitos_desconocidos": 0
+  },
+  "analisis": {
+    "cumplidas": [
+      "Redes"
+    ],
+    "faltantes": [],
+    "fuentes": [
+      "perfil:B075:tecnica:06ecf408906c45be",
+      "oferta:BOf280:tecnica:b7014028f53fb5b0"
+    ]
+  },
+  "recomendaciones": [
+    "Acreditar experiencia adicional: constan 1 años frente a 3 solicitados.",
+    "Confirmar salario.",
+    "Revisar los requisitos y condiciones antes de decidir si presentar candidatura."
+  ],
+  "fuentes": [
+    "perfil:B075:formacion:346e2785d6e01c1f",
+    "perfil:B075:tecnica:06ecf408906c45be",
+    "perfil:B075:preferencias:c8c26c47f438afa0",
+    "oferta:BOf280:formacion:7193d853bbe39578",
+    "oferta:BOf280:tecnica:b7014028f53fb5b0",
+    "oferta:BOf280:condiciones:0ea6c629a68d14c0"
+  ],
+  "evidencias": [
+    {
+      "id": "perfil:B075:formacion:346e2785d6e01c1f",
+      "owner": "B075",
+      "type": "perfil",
+      "section": "formacion",
+      "text": "{\"experiencia\": 1, \"ingles\": 2, \"titulacion\": null}",
+      "score": 0.6159925
+    },
+    {
+      "id": "perfil:B075:tecnica:06ecf408906c45be",
+      "owner": "B075",
+      "type": "perfil",
+      "section": "tecnica",
+      "text": "{\"area\": \"soporte\", \"skills\": [\"Active Directory\", \"Hardware\", \"ITIL\", \"Linux\", \"Office\", \"Redes\", \"Ticketing\", \"Windows\"]}",
+      "score": 0.5573101
+    },
+    {
+      "id": "perfil:B075:preferencias:c8c26c47f438afa0",
+      "owner": "B075",
+      "type": "perfil",
+      "section": "preferencias",
+      "text": "{\"ciudades\": [\"Barcelona\", \"Valencia\", \"Madrid\"], \"jornadas\": [\"parcial\"], \"modalidades\": [\"presencial\", \"remoto\", \"hibrido\"], \"salario_min\": 22000}",
+      "score": 0.5514002
+    },
+    {
+      "id": "oferta:BOf280:formacion:7193d853bbe39578",
+      "owner": "BOf280",
+      "type": "oferta",
+      "section": "formacion",
+      "text": "{\"experiencia\": 3, \"ingles\": 2, \"titulaciones\": []}",
+      "score": 0.6370121
+    },
+    {
+      "id": "oferta:BOf280:tecnica:b7014028f53fb5b0",
+      "owner": "BOf280",
+      "type": "oferta",
+      "section": "tecnica",
+      "text": "{\"area\": \"sistemas\", \"deseables\": [\"Docker\", \"Windows\"], \"obligatorias\": [\"Redes\"], \"puesto\": \"Sistemas intermedio\"}",
+      "score": 0.57432246
+    },
+    {
+      "id": "oferta:BOf280:condiciones:0ea6c629a68d14c0",
+      "owner": "BOf280",
+      "type": "oferta",
+      "section": "condiciones",
+      "text": "{\"ciudad\": \"Barcelona\", \"jornada\": \"parcial\", \"modalidad\": \"hibrido\", \"salario\": null}",
+      "score": 0.53095114
+    }
+  ],
+  "traza": [
+    {
+      "etapa": "rag",
+      "estado": "recuperado",
+      "fuentes": [
+        "perfil:B075:formacion:346e2785d6e01c1f",
+        "perfil:B075:tecnica:06ecf408906c45be",
+        "perfil:B075:preferencias:c8c26c47f438afa0",
+        "oferta:BOf280:formacion:7193d853bbe39578",
+        "oferta:BOf280:tecnica:b7014028f53fb5b0",
+        "oferta:BOf280:condiciones:0ea6c629a68d14c0"
+      ]
+    },
+    {
+      "etapa": "analisis",
+      "intento": 1,
+      "estado": "validado",
+      "respuesta": "{\"cumplidas\": [\"Redes\"], \"faltantes\": [], \"fuentes\": [\"E2\", \"E5\"]}"
+    },
+    {
+      "etapa": "ml",
+      "estado": "predicho",
+      "resultado": {
+        "compatibilidad": "media",
+        "probabilidades": {
+          "alta": 0.0003241617129301191,
+          "baja": 0.003497793699133767,
+          "media": 0.996178044587936
+        }
+      }
+    },
+    {
+      "etapa": "recomendacion",
+      "intento": 1,
+      "estado": "rechazado",
+      "error": "Fuentes incompletas o inventadas",
+      "respuesta": "{\"acciones\":[\"experiencia\",\"deseable:Docker\",\"revisar\"],\"fuentes\":[\"E1\",\"E2\",\"E4\",\"E5\",\"E6\"]}"
+    },
+    {
+      "etapa": "recomendacion",
+      "intento": 2,
+      "estado": "validado",
+      "respuesta": "{\"acciones\":[\"experiencia\",\"salario_compatible\",\"revisar\"],\"fuentes\":[\"E1\",\"E2\",\"E3\",\"E4\",\"E5\",\"E6\"]}"
+    }
+  ]
+}

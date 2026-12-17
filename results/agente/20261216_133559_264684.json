@@ -1,0 +1,139 @@
+{
+  "perfil_id": "B282",
+  "oferta_id": "BOf589",
+  "prediccion": {
+    "compatibilidad": "media",
+    "probabilidades": {
+      "alta": 0.0005155964080446298,
+      "baja": 0.002734982813749586,
+      "media": 0.9967494207782058
+    }
+  },
+  "advertencia": "Modelo experimental: etiquetas sintéticas basadas en reglas; probabilidades no calibradas, no probabilidad de contratación.",
+  "caracteristicas": {
+    "skills_obligatorias": 1.0,
+    "skills_deseables": 1.0,
+    "experiencia_candidato": 1,
+    "experiencia_requerida": 2,
+    "titulacion_compatible": 1,
+    "idiomas_compatibles": 1,
+    "ubicacion_compatible": 1,
+    "jornada_compatible": 1,
+    "modalidad_compatible": 1,
+    "salario_compatible": -1,
+    "requisitos_incumplidos": 1,
+    "requisitos_desconocidos": 0
+  },
+  "analisis": {
+    "cumplidas": [
+      "Spring",
+      "SQL",
+      "Java"
+    ],
+    "faltantes": [],
+    "fuentes": [
+      "perfil:B282:tecnica:9833c288c71bcf14",
+      "oferta:BOf589:tecnica:335d8562c3dbbaff"
+    ]
+  },
+  "recomendaciones": [
+    "Acreditar experiencia adicional: constan 1 años frente a 2 solicitados.",
+    "Revisar los requisitos y condiciones antes de decidir si presentar candidatura."
+  ],
+  "fuentes": [
+    "perfil:B282:formacion:d4cb39967c07ce93",
+    "perfil:B282:tecnica:9833c288c71bcf14",
+    "perfil:B282:preferencias:fc7ea3aabaa741ed",
+    "oferta:BOf589:formacion:37da5d8e8b2ca687",
+    "oferta:BOf589:tecnica:335d8562c3dbbaff",
+    "oferta:BOf589:condiciones:a1bdd2b45f39ba8c"
+  ],
+  "evidencias": [
+    {
+      "id": "perfil:B282:formacion:d4cb39967c07ce93",
+      "owner": "B282",
+      "type": "perfil",
+      "section": "formacion",
+      "text": "{\"experiencia\": 1, \"ingles\": 3, \"titulacion\": \"DAM\"}",
+      "score": 0.6387122
+    },
+    {
+      "id": "perfil:B282:tecnica:9833c288c71bcf14",
+      "owner": "B282",
+      "type": "perfil",
+      "section": "tecnica",
+      "text": "{\"area\": \"desarrollo\", \"skills\": [\"Docker\", \"Git\", \"Java\", \"Python\", \"REST\", \"SQL\", \"Spring\"]}",
+      "score": 0.5692798
+    },
+    {
+      "id": "perfil:B282:preferencias:fc7ea3aabaa741ed",
+      "owner": "B282",
+      "type": "perfil",
+      "section": "preferencias",
+      "text": "{\"ciudades\": [\"Madrid\", \"Barcelona\"], \"jornadas\": [\"parcial\"], \"modalidades\": [\"presencial\", \"remoto\", \"hibrido\"], \"salario_min\": 34000}",
+      "score": 0.5478455
+    },
+    {
+      "id": "oferta:BOf589:formacion:37da5d8e8b2ca687",
+      "owner": "BOf589",
+      "type": "oferta",
+      "section": "formacion",
+      "text": "{\"experiencia\": 2, \"ingles\": 2, \"titulaciones\": []}",
+      "score": 0.6377304
+    },
+    {
+      "id": "oferta:BOf589:tecnica:335d8562c3dbbaff",
+      "owner": "BOf589",
+      "type": "oferta",
+      "section": "tecnica",
+      "text": "{\"area\": \"desarrollo\", \"deseables\": [\"REST\", \"Git\"], \"obligatorias\": [\"Spring\", \"SQL\", \"Java\"], \"puesto\": \"Desarrollo intermedio\"}",
+      "score": 0.5667188
+    },
+    {
+      "id": "oferta:BOf589:condiciones:a1bdd2b45f39ba8c",
+      "owner": "BOf589",
+      "type": "oferta",
+      "section": "condiciones",
+      "text": "{\"ciudad\": \"Madrid\", \"jornada\": \"parcial\", \"modalidad\": \"hibrido\", \"salario\": null}",
+      "score": 0.5362656
+    }
+  ],
+  "traza": [
+    {
+      "etapa": "rag",
+      "estado": "recuperado",
+      "fuentes": [
+        "perfil:B282:formacion:d4cb39967c07ce93",
+        "perfil:B282:tecnica:9833c288c71bcf14",
+        "perfil:B282:preferencias:fc7ea3aabaa741ed",
+        "oferta:BOf589:formacion:37da5d8e8b2ca687",
+        "oferta:BOf589:tecnica:335d8562c3dbbaff",
+        "oferta:BOf589:condiciones:a1bdd2b45f39ba8c"
+      ]
+    },
+    {
+      "etapa": "analisis",
+      "intento": 1,
+      "estado": "validado",
+      "respuesta": "{\"cumplidas\": [\"Spring\", \"SQL\", \"Java\"], \"faltantes\": [], \"fuentes\": [\"E2\", \"E5\"]}"
+    },
+    {
+      "etapa": "ml",
+      "estado": "predicho",
+      "resultado": {
+        "compatibilidad": "media",
+        "probabilidades": {
+          "alta": 0.0005155964080446298,
+          "baja": 0.002734982813749586,
+          "media": 0.9967494207782058
+        }
+      }
+    },
+    {
+      "etapa": "recomendacion",
+      "intento": 1,
+      "estado": "validado",
+      "respuesta": "{\"acciones\":[\"experiencia\",\"revisar\"],\"fuentes\":[\"E1\",\"E2\",\"E3\",\"E4\",\"E5\",\"E6\"]}"
+    }
+  ]
+}

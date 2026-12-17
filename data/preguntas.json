@@ -1,0 +1,14 @@
+[
+  {
+    "pregunta": "¿Qué lenguajes conoce P01?",
+    "owner": "P01",
+    "fuente": "CV01",
+    "esperado": "Python y SQL"
+  },
+  {
+    "pregunta": "¿Qué nivel de inglés tiene P01?",
+    "owner": "P01",
+    "fuente": "CV02",
+    "esperado": "desconocido"
+  }
+]

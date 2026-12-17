@@ -1,0 +1,139 @@
+{
+  "perfil_id": "B005",
+  "oferta_id": "BOf565",
+  "prediccion": {
+    "compatibilidad": "media",
+    "probabilidades": {
+      "alta": 0.1341812332357527,
+      "baja": 0.20453490158901977,
+      "media": 0.6612838651752275
+    }
+  },
+  "advertencia": "Modelo experimental: etiquetas sintéticas basadas en reglas; probabilidades no calibradas, no probabilidad de contratación.",
+  "caracteristicas": {
+    "skills_obligatorias": 1.0,
+    "skills_deseables": 1.0,
+    "experiencia_candidato": 7,
+    "experiencia_requerida": 0,
+    "titulacion_compatible": 1,
+    "idiomas_compatibles": 1,
+    "ubicacion_compatible": 1,
+    "jornada_compatible": 1,
+    "modalidad_compatible": 0,
+    "salario_compatible": -1,
+    "requisitos_incumplidos": 0,
+    "requisitos_desconocidos": 0
+  },
+  "analisis": {
+    "cumplidas": [
+      "Git",
+      "REST"
+    ],
+    "faltantes": [],
+    "fuentes": [
+      "perfil:B005:tecnica:0f493c46a465be78",
+      "oferta:BOf565:tecnica:b9f47c2ce71b3432"
+    ]
+  },
+  "recomendaciones": [
+    "Revisar incompatibilidad de modalidad.",
+    "Revisar los requisitos y condiciones antes de decidir si presentar candidatura.",
+    "Confirmar salario."
+  ],
+  "fuentes": [
+    "perfil:B005:formacion:3447776ef8b01119",
+    "perfil:B005:tecnica:0f493c46a465be78",
+    "perfil:B005:preferencias:16552f2e3c942c0e",
+    "oferta:BOf565:formacion:c2479eba9fc37050",
+    "oferta:BOf565:tecnica:b9f47c2ce71b3432",
+    "oferta:BOf565:condiciones:2aa8ed7e8f96bbf5"
+  ],
+  "evidencias": [
+    {
+      "id": "perfil:B005:formacion:3447776ef8b01119",
+      "owner": "B005",
+      "type": "perfil",
+      "section": "formacion",
+      "text": "{\"experiencia\": 7, \"ingles\": 3, \"titulacion\": \"DAW\"}",
+      "score": 0.67465687
+    },
+    {
+      "id": "perfil:B005:tecnica:0f493c46a465be78",
+      "owner": "B005",
+      "type": "perfil",
+      "section": "tecnica",
+      "text": "{\"area\": \"desarrollo\", \"skills\": [\"Docker\", \"Git\", \"Java\", \"REST\"]}",
+      "score": 0.5624441
+    },
+    {
+      "id": "perfil:B005:preferencias:16552f2e3c942c0e",
+      "owner": "B005",
+      "type": "perfil",
+      "section": "preferencias",
+      "text": "{\"ciudades\": [\"Barcelona\", \"Madrid\"], \"jornadas\": [\"completa\", \"parcial\"], \"modalidades\": [\"presencial\", \"remoto\"], \"salario_min\": null}",
+      "score": 0.5505128
+    },
+    {
+      "id": "oferta:BOf565:formacion:c2479eba9fc37050",
+      "owner": "BOf565",
+      "type": "oferta",
+      "section": "formacion",
+      "text": "{\"experiencia\": 0, \"ingles\": 1, \"titulaciones\": []}",
+      "score": 0.6353903
+    },
+    {
+      "id": "oferta:BOf565:tecnica:b9f47c2ce71b3432",
+      "owner": "BOf565",
+      "type": "oferta",
+      "section": "tecnica",
+      "text": "{\"area\": \"desarrollo\", \"deseables\": [\"Docker\", \"Java\"], \"obligatorias\": [\"Git\", \"REST\"], \"puesto\": \"Desarrollo junior\"}",
+      "score": 0.5686396
+    },
+    {
+      "id": "oferta:BOf565:condiciones:2aa8ed7e8f96bbf5",
+      "owner": "BOf565",
+      "type": "oferta",
+      "section": "condiciones",
+      "text": "{\"ciudad\": \"Barcelona\", \"jornada\": \"completa\", \"modalidad\": \"hibrido\", \"salario\": null}",
+      "score": 0.5538523
+    }
+  ],
+  "traza": [
+    {
+      "etapa": "rag",
+      "estado": "recuperado",
+      "fuentes": [
+        "perfil:B005:formacion:3447776ef8b01119",
+        "perfil:B005:tecnica:0f493c46a465be78",
+        "perfil:B005:preferencias:16552f2e3c942c0e",
+        "oferta:BOf565:formacion:c2479eba9fc37050",
+        "oferta:BOf565:tecnica:b9f47c2ce71b3432",
+        "oferta:BOf565:condiciones:2aa8ed7e8f96bbf5"
+      ]
+    },
+    {
+      "etapa": "analisis",
+      "intento": 1,
+      "estado": "validado",
+      "respuesta": "{\"cumplidas\": [\"Git\", \"REST\"], \"faltantes\": [], \"fuentes\": [\"E2\", \"E5\"]}"
+    },
+    {
+      "etapa": "ml",
+      "estado": "predicho",
+      "resultado": {
+        "compatibilidad": "media",
+        "probabilidades": {
+          "alta": 0.1341812332357527,
+          "baja": 0.20453490158901977,
+          "media": 0.6612838651752275
+        }
+      }
+    },
+    {
+      "etapa": "recomendacion",
+      "intento": 1,
+      "estado": "validado",
+      "respuesta": "{\"acciones\":[\"modalidad_compatible\",\"revisar\",\"salario_compatible\"],\"fuentes\":[\"E1\",\"E2\",\"E3\",\"E4\",\"E5\",\"E6\"]}"
+    }
+  ]
+}

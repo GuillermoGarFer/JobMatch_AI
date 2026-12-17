@@ -1,0 +1,30 @@
+[
+  {
+    "id": "CV01",
+    "type": "perfil",
+    "owner": "P01",
+    "section": "competencias",
+    "text": "Perfil ficticio P01: conocimientos acreditados de Python y SQL."
+  },
+  {
+    "id": "CV02",
+    "type": "perfil",
+    "owner": "P01",
+    "section": "formacion",
+    "text": "Perfil ficticio P01: titulación DAM. No consta nivel de inglés."
+  },
+  {
+    "id": "OF01",
+    "type": "oferta",
+    "owner": "O01",
+    "section": "requisitos",
+    "text": "Oferta ficticia de analista junior. Requisitos obligatorios: Python y SQL. Power BI deseable."
+  },
+  {
+    "id": "OF02",
+    "type": "oferta",
+    "owner": "O02",
+    "section": "requisitos",
+    "text": "Oferta ficticia de ingeniería senior. Requiere cinco años de experiencia y AWS."
+  }
+]

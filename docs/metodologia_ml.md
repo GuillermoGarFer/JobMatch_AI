@@ -1,0 +1,9 @@
+# Metodología de clasificación inicial
+
+Se utilizan 900 pares sintéticos con etiquetas provisionales basadas en reglas. El objetivo es reproducir criterios de compatibilidad, no estimar contratación real. Las 12 características de `jobmatch/features.py` se usan en orden explícito; se excluyen identificadores, justificaciones, origen y partición. El valor -1 representa desconocimiento y se conserva como señal numérica; esto puede introducir una relación ordinal artificial.
+
+Particiones preexistentes: 540 entrenamiento, 180 validación, 180 test; 3 clases equilibradas y sin identificadores de perfil u oferta compartidos. Semilla 42. Se ajustan los modelos solo con entrenamiento; StandardScaler se ajusta dentro del pipeline de logística y MLP. Dummy de clase mayoritaria como referencia, árbol limitado a profundidad 5 y hojas de al menos 5 muestras, MLP de 32 y 16 neuronas ocultas. Hiperparámetros iniciales fijados sin búsqueda. Selección por F1 macro de validación; empate resuelto por orden de modelos. Se evalúan todos los modelos fijados en test, sin reajuste posterior. Se conserva el modelo seleccionado entrenado solo con train.
+
+Métricas: accuracy, precisión, recall y F1 macro, informes por clase, matrices de confusión, tiempos de ajuste y predicción. Los tiempos dependen del equipo. Las probabilidades no están calibradas. Ejecutar `python -u entrenar_modelos.py` y `python -m pytest -q`. El HTML comparativo no requiere bibliotecas gráficas adicionales.
+
+Limitaciones: etiquetas derivadas de reglas relacionadas con las características, distribución artificial y posible semejanza entre perfiles sintéticos aunque sus IDs sean distintos. Las métricas no constituyen una validación independiente. Antes de concluir el proyecto, evaluar una muestra nueva etiquetada a ciegas por humanos, documentar desacuerdos y evitar ajustar modelos con el test final. No cargar modelos joblib de fuentes no confiables.
